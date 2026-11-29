@@ -1,8 +1,8 @@
 ---
 linkTitle: AI生命延续学日报
-title: AI生命延续学日报 2026/11/27
+title: AI生命延续学日报 2026/11/28
 breadcrumbs: false
-next: /en/2026-11/2026-11-27
+next: /en/2026-11/2026-11-28
 description: Daily AI + longevity news and insights, tracking aging biology, rejuvenation,
   biological age, lifespan interventions, and related tools and models.
 cascade:
@@ -11,57 +11,66 @@ cascade:
 ## **Today's Summary**
 
 ```
-The biological age advantage for Blue Zone centenarians, once corrected, shrinks to roughly four months — far less than previously assumed.
-A slow, steady rise in blood sugar during your 20s is associated with worse cognitive test scores in middle age, though causation hasn't been established.
-Both findings come from observational studies — they show correlation only and shouldn't be treated as personal intervention guides.
+After intranasal injection of mRNA encoding neurotrophic proteins, aged mice recovered memory to youthful levels.
+A protease secreted by aged immune cells is linked to accelerated multi-organ aging (kidney, liver, heart) in mice.
+Both findings come from mouse studies — whether they replicate in humans remains unknown.
 ```
 
-## **🔥 Today's Top 6 Highlights**
+## **🔥 Today's Top 7 Highlights**
 
-### 1. Blue Zone longevity advantage gets remeasured — and it's down to four months
+### 1. Intranasal mRNA Spray Restores Memory in Aged Mice to Youthful Levels
 
-Researchers built a machine-learning-based epigenetic clock for residents of Costa Rica's Nicoya Blue Zone (a region known for its high centenarian rate) — using DNA methylation patterns to estimate biological age rather than chronological age. Before correcting for prediction bias, Nicoya residents appeared biologically about two years younger than their actual age. But the team found that these clocks have systematic accuracy gaps across different age groups, and once they adjusted for reference population and age distribution, the advantage collapsed to roughly four months. As covered by [News-Medical](https://www.news-medical.net/news/20261126/Do-people-in-blue-zones-really-age-more-slowly.aspx), researchers noted that "selective survival" — where healthier people live longer and stay in the sample — may partly explain the remaining gap, so we still can't conclude that Blue Zone residents actually age more slowly. 🤔
+A University of Sydney team packaged mRNA encoding BDNF (a protein that supports neuron survival and growth) into lipid nanoparticles and delivered it directly into mouse nasal cavities, letting the nasal lining cells produce the protein and ship it to the brain. After weekly dosing for four weeks in naturally aged 18-month-old mice, scores on three tests — novel object recognition, working memory, and spatial memory — jumped significantly, reaching levels comparable to 3-month-old young mice. 🧠 Hippocampal neurogenesis hit 2.4x that of control aged mice, though it still didn't quite catch up to the young mice. In a genetic Alzheimer's mouse model, treatment started when brain pathology was present but memory deficits hadn't yet appeared successfully prevented memory decline — without reducing amyloid plaques. Published in *Advanced Science*, this research per [Lifespan.io's report](https://lifespan.io/nasal-mrna-improves-cognition-in-aging-and-alzheimers-mice/) is currently mouse-only, and whether it can reverse symptoms after onset — or work in humans — still needs to be figured out.
 
-![Blue Zone and biological age research](https://www.news-medical.net/images/news/ImageForNews_852886_17957382919706528.jpg)
+![BDNF Working Memory Test Results](https://lifespan.io/wp-content/uploads/2026/11/BDNF-Working-Memory.png)
+*Aged mice (orange) approached young mice (blue) on working memory tests after BDNF mRNA treatment*
 
-### 2. Blood sugar creeping up in your 20s? Your brain at 55 might feel it 🧠
+### 2. Granzyme K Released by Aged Immune Cells Accelerates Multi-Organ Aging
 
-In a study tracking 2,808 adults over 30 years, researchers found that even when fasting blood sugar stays below the diabetes threshold, a slow and steady rise from a young age correlates with worse memory, executive function, and information processing speed by middle age. Participants who eventually developed diabetes also showed reduced gray matter volume (the brain layer housing neurons responsible for thinking) and more white matter abnormalities on imaging. As covered by [News-Medical](https://www.news-medical.net/news/20261126/What-rising-blood-sugar-in-your-20s-could-mean-for-your-brain-at-55.aspx), this is an observational study — it shows an association between blood sugar trajectory and brain health, but doesn't directly prove causation.
+Aged CD8+ T cells (killer immune cells whose function declines with age) pump out large amounts of a protease called Granzyme K, which accelerates aging in organs well outside the immune system. Mice with Granzyme K knocked out showed noticeably less kidney enlargement, reduced liver and heart fibrosis, and suppressed ventricular wall thickening — while the immune cells' own aging trajectory stayed untouched. 🔬 Interestingly, Granzyme K didn't have much impact on blood inflammatory markers, but at the proteome level, aged mice lacking it carried more proteins associated with youthful function. The researchers also confirmed Granzyme K's presence in publicly available human fibrosis disease datasets. Per [Lifespan.io's report](https://lifespan.io/one-way-that-aged-t-cells-age-the-whole-body/), the conclusion is still from animal studies, so we can't yet say that targeting this protein will have the same effect in humans (published November 19, 2026).
 
-[![Source image: What rising blood sugar in your 20s could mean for your brain at 55](https://www.news-medical.net/images/news/ImageForNews_852879_17957334110328822.jpg)](https://www.news-medical.net/news/20261126/What-rising-blood-sugar-in-your-20s-could-mean-for-your-brain-at-55.aspx)
+[![Source image: One Way That Aged T Cells Age the Whole Body](https://lifespan.io/wp-content/uploads/2026/11/One-Way-That-Aged-T-Cells-Age-the-Whole-Body-262x187.png)](https://lifespan.io/one-way-that-aged-t-cells-age-the-whole-body/)
 
-### 3. One way to boost NAD+ damages bone in mice 🦴
+### 3. Annovis's Oral Alzheimer's Drug Clears Second Safety Review in Phase 3 Trial
 
-NAD+, a key coenzyme in cellular energy metabolism, declines with age, and boosting it is widely thought to benefit multiple systems. Researchers compared mice with the CD38 gene knocked out (CD38 is one of the main proteins that depletes NAD+ in the body) against normal mice. NAD+ levels in the bones of knockout mice were indeed higher — but their bones were thinner in old age, with greater leg bone porosity. Further analysis showed osteoclast activity (the cells that break down bone) outpaced the compensatory rate of osteoblasts (the cells that build it). Meanwhile, mice overexpressing Nampt — a different NAD+-boosting pathway — didn't show the same bone damage. As reported by [Lifespan.io](https://lifespan.io/one-method-of-increasing-nad-harms-bone-in-mice/), researchers haven't pinned down exactly what CD38 does in osteoclasts, and all results come from mice, so this doesn't translate directly to humans.
+DUET-AD, Annovis Bio's Phase 3 clinical trial for Alzheimer's disease (the final trial stage that primarily validates efficacy and safety), received a recommendation from the independent Data Safety Monitoring Board to continue without any modifications after its second review. Six-month efficacy data is expected in March 2027. Per [Longevity.Technology's report](https://longevity.technology/news/annovis-alzheimers-pill-clears-a-second-safety-check-in-phase-3/), clearing a safety review just means the trial can keep going — it doesn't mean efficacy has been proven. ✅
 
-[![Source image: One Method of Increasing NAD+ Harms Bone in Mice](https://lifespan.io/wp-content/uploads/2026/11/HumanAnatomy-262x187.png)](https://lifespan.io/one-method-of-increasing-nad-harms-bone-in-mice/)
+[![Source image: Annovis Alzheimer's pill clears a second safety check in Phase 3](https://longevity.technology/wp-content/uploads/2026/11/annovis-alzheimers-pill-clears-a-second-safety-check-in-phase-3-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/annovis-alzheimers-pill-clears-a-second-safety-check-in-phase-3/)
 
-### 4. Blood NAD+ stays stable with age — but drops when you have hypertension ❤️
+### 4. Research-Use Kit That Detects Six Amyloid Variants from One Blood Draw Hits the Market
 
-A research team in Vilnius, Lithuania collected 1,340 fingertip blood samples from 1,068 adults and measured whole-blood NAD+ levels. In healthy individuals, blood NAD+ doesn't decline with age: it stays stable in men and actually trends slightly upward in women. Among people with hypertension, though, NAD+ levels were noticeably lower in both sexes. As covered by [Longevity.Technology](https://longevity.technology/news/blood-nad-keeps-time-with-the-heart-not-the-calendar/), this is an observational study — it shows a link between NAD+ and cardiovascular status, but can't tell us which direction the causality runs, or whether supplementing NAD+ precursors would actually help.
+C2N Diagnostics launched the C2N-Aβ-MAA (6x) plasma assay on November 17, capable of simultaneously quantifying six variants of Aβ (amyloid beta, the abnormal protein fragment associated with Alzheimer's) from a single blood sample. Per [Longevity.Technology's report](https://longevity.technology/news/c2ns-new-blood-test-counts-six-amyloid-variants/), the tool is currently for research use only and hasn't been approved as a clinical diagnostic. 🧪
 
-[![Source image: Blood NAD keeps time with the heart, not the calendar](https://longevity.technology/wp-content/uploads/2026/11/blood-nad-keeps-time-with-the-heart-not-the-calendar-hero-1200x800-final-1024x683.png)](https://longevity.technology/news/blood-nad-keeps-time-with-the-heart-not-the-calendar/)
+[![Source image: C2N's new blood test counts six amyloid variants](https://longevity.technology/wp-content/uploads/2026/11/c2ns-new-blood-test-counts-six-amyloid-variants-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/c2ns-new-blood-test-counts-six-amyloid-variants/)
 
-### 5. Hemostemix reports heart pumping improvements in Phase 1 stem cell trial 💉
+### 5. Eight-Person Pilot Study Tests NAD+ Supplements on Rare Mitochondrial Disease
 
-Canadian biotech Hemostemix presented Phase 1 data at an investor meeting on November 19, showing that its experimental stem cell therapy produced a reduction in left ventricular enlargement (caused by heart muscle damage after a heart attack), an increase in ejection fraction (the measure of how much blood the heart pumps with each beat), and gains in patients' six-minute walk distance. As covered by [Longevity.Technology](https://longevity.technology/news/hemostemix-reports-improved-heart-function-with-stem-cells/), this Phase 1 trial had no control group and was primarily designed to assess safety — so it's too early to confirm efficacy or extrapolate the proportion of patients who completed the full course of treatment.
+A Cambridge team had 8 adults with rare hereditary mitochondrial disease (a genetic condition affecting cellular energy production) take high-dose Niagen (a common NAD+ precursor supplement — NAD+ is a key molecule in cellular energy metabolism) for four weeks. Results showed good tolerability, with early signals appearing in some subgroups. Published in the peer-reviewed journal *Genome Medicine*, per [Longevity.Technology's report](https://longevity.technology/news/nad-booster-tested-in-rare-mitochondrial-disease/), the sample is simply too small — 8 people over 4 weeks — for the early signals to support any conclusions about efficacy.
 
-### 6. A look at nine types of exercise and what they might do for aging bones 🏋️
+### 6. China Releases Operational Standards for Longevity Clinics, from Assessment to IV Drip
 
-[News-Medical](https://www.news-medical.net/news/20261127/From-lifting-weights-to-Tai-Chi-which-exercises-help-aging-bones.aspx) covers a review assessing nine types of exercise for their potential benefits on bone density in older adults. Resistance training had the most supporting evidence, while the relationship between Tai Chi and fracture prevention remains unclear. Since the available material only includes a headline and short abstract, specific sample sizes, exercise intensity details, and effect size data are still pending verification.
+TimePie and Frost & Sullivan jointly published the *2026 Global Longevity Medicine Intervention and Commercial Implementation Guide*, laying out systematic standards for assessment processes, intervention methods, and evidence thresholds at China's longevity clinics — covering everything from health assessments to intravenous infusions, reading more like a compliance manual than a product catalog. Per [Longevity.Technology's report](https://longevity.technology/news/a-rulebook-for-chinas-longevity-clinics-from-assessment-to-iv-drip/), this is an industry standards document and shouldn't be taken to mean any of the listed interventions have been clinically proven effective. 📋
 
----
+### 7. The Link Between Body Weight and Perimenopause Symptoms
 
-## **🧪 Frontier Research**
-
-### Immune aging in women living with HIV through menopause
-
-As covered by [News-Medical](https://www.news-medical.net/news/20261126/Researcher-explores-menopause-and-immune-health-in-women-aging-with-HIV.aspx), advances in antiretroviral therapy have significantly extended lifespans for women living with HIV — which puts a spotlight on a new research question: how does the intersection of menopause and immune aging play out when the immune system has already been shaped by long-term viral exposure? Specifically, how does declining estrogen alter an immune system already under that chronic burden? The available material is a short abstract; specific study design and data are pending review of the full source.
+A study found that higher BMI (body mass index) is associated with worse physical symptoms during the perimenopause transition (the hormonal fluctuation phase before formal menopause), but anxiety and depression were stronger predictors of overall symptom burden. Per [News-Medical's report](https://www.news-medical.net/news/20261127/How-your-weight-may-shape-your-experience-of-perimenopause.aspx), specific sample size and study design details are pending verification — and correlation isn't causation.
 
 ---
 
-## **◎ Industry Shifts & What They Mean for You**
+## **⌘ Top Open Source Projects**
 
-### The longevity wellness industry is pivoting to measurable biomarkers 📊
+### nopara73/LongevityWorldCup: Biological Age Competition Leaderboard Platform
 
-Designerly consultant Cooper Adwin, as reported by [Longevity.Technology](https://longevity.technology/news/when-wellness-has-to-show-its-working/), points out that consumer and investor expectations for health products are shifting from "feeling better" toward quantifiable proof — think clinically validated biological age clocks and continuous biomarker monitoring. For startups, that means brand storytelling alone no longer holds up as a funding thesis; you need verifiable health outcome data. Worth noting: this piece is industry commentary, and the analysis comes from a company consultant rather than independent academic research.
+This open-source platform built around the concept of a "Longevity World Cup" offers a biological age calculator, athlete profiles, and a public leaderboard where users can compare biological age estimates. Biological age is an estimate of your body's actual functional state derived from blood or other physiological markers — it's different from your chronological age and is an estimate, not a clinical diagnosis. The repo currently has 28 stars; check out the code and feature descriptions at the [GitHub repository](https://github.com/nopara73/LongevityWorldCup). License and operational status depend on the actual repo content. ⭐
+
+### Shrutijha-cs28/NeuroSense-AI: Research Benchmarking Platform for Alzheimer's and Parkinson's Digital Biomarkers
+
+NeuroSense-AI is aimed at researchers and provides a multimodal AI evaluation framework for digital biomarker (disease-relevant signals collected via sensors or digital devices) research on Alzheimer's and Parkinson's disease. It comes with participant-stratified cross-validation, SHAP explainability analysis (a method for explaining what drives model predictions), and a Streamlit interactive interface. Check the [GitHub repository](https://github.com/Shrutijha-cs28/NeuroSense-AI) for input/output formats and examples; the repo currently has 1 star and actual usability depends on repo contents.
+
+---
+
+## **❓ Related Questions**
+
+### Is intranasal mRNA delivery the same technology as COVID vaccines?
+
+The underlying platform is the same: both use lipid nanoparticles to deliver mRNA into cells so they can produce a target protein following the RNA instructions. The difference is in delivery site and target protein. COVID vaccines deliver spike protein instructions via intramuscular injection; this study delivers BDNF instructions via the nasal cavity, using the anatomical pathway between the nose and brain to bypass the blood-brain barrier. The two share the same delivery vehicle, but their targets and routes differ substantially. Intranasal mRNA delivery is still at the animal study stage — see the [original Lifespan.io report](https://lifespan.io/nasal-mrna-improves-cognition-in-aging-and-alzheimers-mice/) for details.
