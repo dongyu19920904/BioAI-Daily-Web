@@ -1,9 +1,9 @@
 ---
 linkTitle: AI生命延续学日报
-title: 'AI生命延续学日报 2026/11/28'
+title: 'AI生命延续学日报 2026/11/29'
 breadcrumbs: false
-next: /2026-11/2026-11-28
-description: '2026-11-28 AI生命延续学日报：鼻腔喷入 mRNA 让老年鼠记忆力恢复到年轻水平；老年免疫细胞释放的 Granzyme K 加速多器官衰老；Annovis 阿尔茨海默病口服药三期试验通过第二次安全审查。聚焦来源、证据阶段和实际应用距离。'
+next: /2026-11/2026-11-29
+description: '2026-11-29 AI生命延续学日报：一款"运动模拟"候选药在23名受试者中显示代谢活跃信号；抗寄生虫药物与死亡风险下降60%相关，研究者提出弓形虫假说；大脑废物清除系统功能越好，死亡与神经退行风险越低。聚焦来源、证据阶段和实际应用距离。'
 cascade:
   type: docs
 ---
@@ -11,66 +11,69 @@ cascade:
 ## **今日摘要**
 
 ```
-鼻腔注射编码神经营养蛋白的mRNA后，老年小鼠记忆力恢复至年轻水平。
-老年免疫细胞分泌的一种蛋白酶，在小鼠中与肾、肝、心多器官加速老化相关。
-两项结论均来自小鼠实验，能否在人体中重现尚不得而知。
+一款“模拟运动”候选药在早期人体试验中显示代谢活跃，尚无人体减重数据。
+抗寄生虫药物使用与全因死亡风险大幅下降相关，属观察性关联而非因果。
+第一项仅为小样本探索性试验，未设衰老或寿命终点，不能视为延缓衰老证据。
 ```
 
-## **🔥 今日焦点 TOP 7**
+## **🔥 今日焦点 TOP 6**
 
-### 1. 鼻腔喷入 mRNA 让老年鼠记忆力恢复到年轻水平
+### 1. 一款"运动模拟"候选药在23名受试者中显示代谢活跃信号
 
-悉尼大学团队将编码 BDNF（一种支持神经元存活和新生的蛋白质）的 mRNA 包裹进脂质纳米颗粒，直接注入小鼠鼻腔，让鼻腔内壁细胞自行生产这种蛋白并送入大脑。对 18 月龄自然衰老小鼠每周一次、连续四周给药后，新物体识别、工作记忆和空间记忆三项测试成绩均显著提升，与 3 月龄年轻鼠相当；海马区新生神经元数量达到对照老年鼠的 2.4 倍，但仍未追上年轻鼠水平。在遗传性阿尔茨海默病模型鼠中，从出现脑病理但尚无记忆障碍时开始用药，可预防记忆缺陷，但不减少淀粉样斑块。这项发表于 *Advanced Science* 的研究据 [Lifespan.io 的报道](https://lifespan.io/nasal-mrna-improves-cognition-in-aging-and-alzheimers-mice/)目前仅在小鼠中观察到效果，症状出现后能否逆转、以及对人体的有效性还待研究。
+Cambrian Bio 的 AMPK 激活剂 ATX-304 完成了一项为期四个月、入组 23 名患者的早期人体探索性试验。AMPK 是细胞感知能量状态的关键开关，随年龄几乎线性下降；激活它在动物模型中可模拟运动效果。在约半个减重剂量下，受试者静息代谢率上升约 8%，脂肪组织代谢活跃度指标脂联素翻倍（高于减重剂量 GLP-1 药物的效果），肝脏脂肪和甘油三酯均出现有统计学意义的下降，安全性与安慰剂相当。在小鼠实验中，ATX-304 单独使用可使体重下降约 20%（与司美格鲁肽相当），且不减少肌肉量；与 GLP-1 联用后减重过快，实验被迫中止。公司计划明年在人体中探索运动耐力效果，药物目前已进入二期临床，尚无人体减重或长期衰老终点数据。据 [Lifespan.io 的访谈报道](https://lifespan.io/james-peyer-on-turning-aging-biology-into-medicine/) 可进一步了解试验设计与创始人对老龄化药物路径的判断。
 
-![BDNF工作记忆测试结果](https://lifespan.io/wp-content/uploads/2026/11/BDNF-Working-Memory.png)
-*老年鼠（橙色）经 BDNF mRNA 治疗后工作记忆测试成绩与年轻鼠（蓝色）接近*
+[![来源配图：James Peyer on Turning Aging Biology Into Medicine](https://lifespan.io/wp-content/uploads/2026/11/James-Peyer-Interview-262x187.png)](https://lifespan.io/james-peyer-on-turning-aging-biology-into-medicine/)
 
-### 2. 老年免疫细胞释放的 Granzyme K 加速多器官衰老
+### 2. 抗寄生虫药物与死亡风险下降60%相关，研究者提出弓形虫假说
 
-研究人员发现，衰老 CD8+ T 细胞（一类随年龄功能下降的杀伤性免疫细胞）大量分泌一种叫 Granzyme K 的蛋白酶，会在免疫系统之外加速其他器官老化。敲除 Granzyme K 的小鼠，肾脏肿大显著减轻，肝脏和心脏纤维化减少，心室壁增厚也得到抑制，而免疫细胞自身的衰老节律并不受影响。出乎意料的是，Granzyme K 对血液中炎症指标的影响并不显著，但在蛋白质组层面，缺失它的老年鼠拥有更多与年轻功能相关的蛋白。研究人员还在公开的人类纤维化疾病数据集中确认了 Granzyme K 的存在，据 [Lifespan.io 的报道](https://lifespan.io/one-way-that-aged-t-cells-age-the-whole-body/)，该结论目前仍来自动物实验，尚不能说明抑制这一靶点对人体有同等效果（发表于 2026 年 11 月 19 日）。
+一项发表于同行评审期刊的多队列药物流行病学研究发现，使用抗原虫药阿托伐醌-氯胍或甲氟喹的人群，全因死亡风险的风险比（HR）为 0.40，即观察到的死亡率约为对照组的四成；痴呆风险 HR 0.52，心衰 HR 0.76，肺癌 HR 0.52，在两个独立数据集中结果一致。研究者提出的假说是：弓形虫（Toxoplasma gondii，一种感染率在全球达 20–80% 的细胞内寄生虫，通常被认为对免疫正常者无害）的长期潜伏可能是慢性炎症的隐性来源。这是相关性研究，作者明确指出更健康、更活跃的人群可能更多接受预防用药，效果大小本身才是值得追问的信号，尚不能推断因果或建议用药。研究细节见 [Fight Aging! 的摘要与评析](https://www.fightaging.org/archives/2026/11/antiprotozoal-drug-use-correlates-with-a-sizable-reduction-in-age-related-mortality-and-disease-risk/)。
 
-[![来源配图：One Way That Aged T Cells Age the Whole Body](https://lifespan.io/wp-content/uploads/2026/11/One-Way-That-Aged-T-Cells-Age-the-Whole-Body-262x187.png)](https://lifespan.io/one-way-that-aged-t-cells-age-the-whole-body/)
+### 3. 大脑废物清除系统功能越好，死亡与神经退行风险越低
 
-### 3. Annovis 阿尔茨海默病口服药三期试验通过第二次安全审查
+脑部有一套"废物清除管道"——胶质淋巴系统，负责在睡眠期间冲走代谢产物（包括与阿尔茨海默病相关的蛋白聚集物），随年龄功能下降。一项纳入 34,268 名 UK Biobank 参与者的前瞻性研究，通过核磁共振测算胶质淋巴功能指数（DTI-ALPS），发现该指数较高者全因死亡 HR 为 0.85，心血管病死亡 HR 0.77，神经退行性疾病死亡 HR 0.56。这是相关性数据，研究未证明提升该指数能直接降低死亡率，且观察期截至 2021 年。研究设计与数据见 [Fight Aging! 的摘要](https://www.fightaging.org/archives/2026/11/better-glymphatic-system-function-correlates-with-lower-mortality-risk/)。
 
-Annovis Bio 的 DUET-AD 是一项针对阿尔茨海默病的三期临床试验（临床试验的最后阶段，主要验证疗效和安全性）。独立数据安全监察委员会第二次审查后，建议试验不作任何修改地继续进行，6 个月疗效数据预计在 2027 年 3 月公布。据 [Longevity.Technology 的报道](https://longevity.technology/news/annovis-alzheimers-pill-clears-a-second-safety-check-in-phase-3/)，安全审查通过只说明试验可继续，不代表已证实疗效。
+### 4. 阿尔茨海默病最早的脑部萎缩发生在杏仁核和内嗅皮层，早于海马体
 
-[![来源配图：Annovis Alzheimer’s pill clears a second safety check in Phase 3](https://longevity.technology/wp-content/uploads/2026/11/annovis-alzheimers-pill-clears-a-second-safety-check-in-phase-3-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/annovis-alzheimers-pill-clears-a-second-safety-check-in-phase-3/)
+记忆力减退长期被视为阿尔茨海默病的首要信号，但两项独立纵向队列（ADNI 与 BIOCARD）的 MRI 和 PET 数据显示，杏仁核与内嗅皮层的萎缩速度早于且快于海马体，萎缩模式与 tau 蛋白沉积的空间分布高度吻合。内嗅皮层是连接感觉输入与记忆存储的中转站，其分层变薄与 tau 病理沉积方式一致，超过 400 例分层重建数据支持这一排序。这一发现对提前识别早期病变区域有参考价值，但目前尚未转化为临床诊断标准。详见 [Fight Aging! 的报道](https://www.fightaging.org/archives/2026/11/the-amygdala-and-entorhinal-cortex-atrophy-before-the-hippocampus-in-early-alzheimers-disease/)。
 
-### 4. 一管血同时检测六种淀粉样蛋白片段的研究用试剂盒上市
+### 5. 耶鲁研究者发现适度限制热量可降低一种与慢性炎症相关的免疫蛋白
 
-C2N Diagnostics 于 11 月 17 日推出 C2N-Aβ-MAA（6x）血浆检测工具，可从单管血液样本中同时定量六种 Aβ（淀粉样蛋白 β，阿尔茨海默病相关的异常蛋白片段）变体。据 [Longevity.Technology 的报道](https://longevity.technology/news/c2ns-new-blood-test-counts-six-amyloid-variants/)，该工具目前仅限研究使用，尚未作为临床诊断手段获批。
+据 [Science Daily 的报道](https://www.sciencedaily.com/releases/2026/11/261128010416.htm)，耶鲁大学研究者发现适度限制热量摄入能降低一种与衰老和慢性炎症相关的免疫蛋白水平，且这一效果表现为独立于体重下降。研究者认为阻断该蛋白或可模拟部分限食的健康效益。目前公开摘要未提供样本量、蛋白质名称及干预结果的详细数据，具体机制和人体适用性待核查。
 
-[![来源配图：C2N’s new blood test counts six amyloid variants](https://longevity.technology/wp-content/uploads/2026/11/c2ns-new-blood-test-counts-six-amyloid-variants-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/c2ns-new-blood-test-counts-six-amyloid-variants/)
+[![来源配图：Yale scientists may have found a shortcut to the anti-aging benefits of eating less](https://www.sciencedaily.com/images/1920/longevity-anti-aging-beauty-skincare.webp)](https://www.sciencedaily.com/releases/2026/11/261128010416.htm)
 
-### 5. 八人小样本研究测试 NAD+ 补充剂对线粒体罕见病的效果
+### 6. 中年是血液白蛋白损伤的加速拐点
 
-剑桥大学团队让 8 名患有罕见遗传性线粒体疾病（一种影响细胞能量产生的遗传病）的成年人服用高剂量 Niagen（一种常见 NAD+ 前体补充剂，NAD+ 是细胞能量代谢的关键分子）四周，结果显示耐受性良好，部分亚组出现早期信号。这项研究发表于同行评审期刊 *Genome Medicine*，据 [Longevity.Technology 的报道](https://longevity.technology/news/nad-booster-tested-in-rare-mitochondrial-disease/)，8 人、4 周的样本规模太小，早期信号尚不能支持有效性结论。
+白蛋白是血液中含量最高的蛋白质，负责维持渗透压和抗氧化防御；随年龄积累的化学修饰会影响其功能，并被认为是老血中的有害因子之一。一项使用串联质谱法对不同年龄人群进行系统分析的研究发现，白蛋白上多个位点的氧化修饰在 60 岁后急剧上升，整体修饰状态在 50 至 60 岁之间发生显著跃变。研究者认为中年是干预的潜在窗口，但目前仅为描述性分析，尚无干预手段被证明能逆转这些修饰。见 [Fight Aging! 的摘要](https://www.fightaging.org/archives/2026/11/assessing-albumin-modifications-finds-a-major-shift-in-middle-age/)。
 
-### 6. 中国出台延寿诊所操作规范，涵盖评估到静脉滴注
+---
 
-TimePie 与 Frost & Sullivan 联合发布《2026 年全球长寿医学干预与商业实施指南》，对中国延寿诊所的评估流程、干预手段和证据门槛作出系统性规定，覆盖从健康评估到静脉注射等操作环节，整体风格接近合规手册而非产品目录。据 [Longevity.Technology 的报道](https://longevity.technology/news/a-rulebook-for-chinas-longevity-clinics-from-assessment-to-iv-drip/)，该指南属于行业规范文件，不能视为其中所列干预措施已获临床证明有效。
+## **🧪 前沿研究**
 
-### 7. 体重与更年期过渡期症状的关联
+### 肠道菌群产生的 N-MNA 分子可提升肠道细胞 NAD 水平
 
-一项研究发现，较高的 BMI（体重指数）与更年期过渡期（正式绝经前的激素波动阶段）躯体症状加重相关，但焦虑和抑郁对整体症状负担的预测力更强。据 [News-Medical 的报道](https://www.news-medical.net/news/20261127/How-your-weight-may-shape-your-experience-of-perimenopause.aspx)，具体样本量和研究设计详情待核查，相关性不等于因果关系。
+NAD 是细胞能量代谢必需的辅酶，补充 NAD 前体（如 NMN、NR）被广泛研究但临床证据尚不充分。据 [Fight Aging! 的报道](https://www.fightaging.org/archives/2026/11/n-mna-produced-by-gut-microbes-increases-nad-levels-in-intestinal-cells/)，研究者发现特定肠道共生菌能产生 N-MNA（一种烟酰胺衍生物），可被肠道上皮细胞吸收并转化为 NAD；炎症性肠病患者粪便中 N-MNA 水平偏低，小鼠补充 N-MNA 后肠道干细胞再生指标改善。研究涵盖果蝇、小鼠和人类细胞，但人体补充效果尚待临床验证。
+
+### 老化肌肉中 COX-前列腺素信号促使细胞衰老积累，抑制该通路可改善肌肉恢复
+
+细胞衰老指细胞停止分裂并分泌促炎因子，在衰老组织中大量积累。据 [Fight Aging! 的报道](https://www.fightaging.org/archives/2026/11/cox-prostaglandin-signaling-promotes-cellular-senescence-in-aging-muscle/)，研究者在老年小鼠废用性萎缩恢复实验中发现，衰老的脂质炎症信号（COX-PGE2 通路）通过旁分泌方式诱导巨噬细胞衰老，从而阻碍肌肉再生；用药物抑制该通路后，小鼠肌肉功能独立于肌肉体积改善而提升，且在老年人制动后也观察到类似脂质变化。目前仅有动物模型疗效数据，人体干预效果未知。
 
 ---
 
 ## **⌘ 开源 TOP 项目**
 
-### nopara73/LongevityWorldCup：生物年龄竞技排行榜平台
+### Gladyshev-Lab/tAge：用转录组数据估算生物年龄的 R 包
 
-这个开源平台以"长寿世界杯"为概念，提供生物年龄计算器、运动员档案和公开排行榜，让用户可以比较生物年龄估算结果。生物年龄是通过血液或其他生理指标估算出的"身体实际状态年龄"，与身份证年龄不同，属于估算指标而非诊断结论。仓库目前有 28 颗星，可在 [GitHub 仓库](https://github.com/nopara73/LongevityWorldCup) 查看代码和功能说明；许可证和运行状态以仓库实际内容为准。
+[tAge](https://github.com/Gladyshev-Lab/tAge) 是哈佛 Gladyshev 实验室开发的 R 语言工具包，用于从基因表达（转录组）数据中估算生物年龄——即根据细胞的基因活动模式推测其"衰老程度"，而非实际年龄。适合有 R 使用经验、手头有 RNA-seq 或类似表达数据的研究者；仓库说明中描述的具体输入格式和分析流程可在 GitHub 页面继续查阅。截至 2026 年 11 月观察到最近活跃，获 30 颗 Stars，许可证情况需在仓库页核查。
 
-### Shrutijha-cs28/NeuroSense-AI：阿尔茨海默症与帕金森病数字生物标志物研究基准平台
+### msbCyricTohoku/BACalc：不依赖特定数据集的生物年龄计算器
 
-这个工具面向研究人员，提供多模态 AI 评测框架，用于阿尔茨海默症和帕金森病的数字生物标志物（通过传感器或数字设备采集的疾病相关信号）研究，内置参与者分组交叉验证、SHAP 可解释性分析（一种解释模型预测依据的方法）和 Streamlit 交互界面。可在 [GitHub 仓库](https://github.com/Shrutijha-cs28/NeuroSense-AI) 查看具体输入输出格式和示例；仓库目前 1 星，实际可用状态以仓库内容为准。
+[BACalc](https://github.com/msbCyricTohoku/BACalc) 的设计目标是"数据集无关"，即不要求使用者的数据与训练集来自同一人群或平台，以减少跨数据集比较时的系统偏差。适合需要在多来源健康数据上计算生物年龄的研究者，具体支持的数据类型和算法细节见仓库说明。截至 2026 年 11 月初观察到最近活跃，Stars 为 1，许可证与运行状态待核查。
 
 ---
 
 ## **❓ 相关问题**
 
-### 鼻腔 mRNA 给药和新冠疫苗用的 mRNA 技术是同一回事吗？
+### ATX-304 的人体试验结果能说明它已经可以延缓衰老吗？
 
-基础平台相同：都用脂质纳米颗粒把 mRNA 递送进细胞，让细胞按照 RNA 指令生产目标蛋白质。区别在于给药部位和目标蛋白不同——新冠疫苗通过肌肉注射递送刺突蛋白指令，这项研究通过鼻腔递送 BDNF 指令，利用鼻腔与大脑的解剖通路绕过血脑屏障。两项技术共享递送载体，但靶点和路径有实质差异，目前鼻腔 mRNA 给药仍处于动物实验阶段，详见 [Lifespan.io 的原文报道](https://lifespan.io/nasal-mrna-improves-cognition-in-aging-and-alzheimers-mice/)。
+还不能。目前完成的是四个月、23 名患者的早期安全性与代谢信号探索，主要观察指标是代谢活跃度和安全性，没有设置衰老或寿命终点。运动耐力的人体研究尚未开始，二期临床针对的是肥胖适应症。将代谢指标改善等同于已证明延缓衰老，超出了现有数据的支持范围。访谈细节见 [Lifespan.io 原文](https://lifespan.io/james-peyer-on-turning-aging-biology-into-medicine/)。
