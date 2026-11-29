@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-11-29",
+  "report_section": "opportunity",
+  "source_page": "/opportunity/2026-11/2026-11-29/",
+  "extraction_note": "机器提取不等于科学或商业核验；所有主推需继续查一手来源与真实需求。",
+  "extraction_status": "candidates_extracted",
+  "opportunities": [
+    {
+      "schema_version": 1,
+      "opportunity_id": "opp_69a33a1eea9172ba",
+      "report_date": "2026-11-29",
+      "report_section": "opportunity",
+      "title": "抗衰公司进展追踪:Cambrian Bio 的 AMPK 激活剂节点,能做成一份轻量企业跟踪资料",
+      "source_urls": [
+        "https://lifespan.io/james-peyer-on-turning-aging-biology-into-medicine/"
+      ],
+      "source_verified": false,
+      "state": "needs_primary_source",
+      "state_reason": "已提取报道链接；尚未核验一手论文、试验或项目来源",
+      "target_user": "关注长寿/抗衰产业动态的中文内容创作者、做健康科技观察的自媒体博主、在微信群或知识星球维护会员的健康科技爱好者社群运营者",
+      "demand_claim": "这类人需要持续有\"值得说的新进展\"来维持更新频率和粉丝黏性,但自己追踪英文源头成本高;结构化的企业进展卡片节省他们的筛选时间。**付费意愿属于假设,未经验证**",
+      "demand_verified": false,
+      "deliverable_hint": "一张 Cambrian Bio 企业跟踪卡(成立背景、主要管线、当前进展阶段、待观察下一步、来源链接),可扩展为\"长寿公司进展追踪 Notion 资料库\"雏形",
+      "suggested_route": "structured_resource",
+      "risk_flags": [
+        "health_claim_review",
+        "commercial_hypothesis"
+      ],
+      "hypotheses": {
+        "success_metric": "7 天内该条内容获得 3 个以上真实追问(\"还有哪些公司在做类似的?\"\"资料在哪里看?\"),或有人主动询价/要资料包,才值得继续扩展为系列",
+        "stop_condition": "发出后 7 天内无人追问、无转发、无索取链接,停止继续做企业跟踪系列,改验证其他选题",
+        "upgrade_path": "单张卡片 → 月度\"长寿公司进展追踪\"资料包 → 付费社群里的定期更新栏目 → 轻咨询(帮其他内容创作者做企业背景调研)"
+      },
+      "primary_source_candidates": []
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "opp_69a33a1eea9172ba:discover_primary_source",
+      "opportunity_id": "opp_69a33a1eea9172ba",
+      "kind": "discover_primary_source",
+      "status": "pending_automation",
+      "description_zh": "自动继续检索一手论文、试验或机构来源",
+      "depends_on": []
+    },
+    {
+      "task_id": "opp_69a33a1eea9172ba:validate_demand",
+      "opportunity_id": "opp_69a33a1eea9172ba",
+      "kind": "validate_demand",
+      "status": "pending_automation",
+      "description_zh": "自动整理真实用户问题与替代方案；缺少行为数据时保持需求未验证",
+      "depends_on": []
+    }
+  ]
+}
