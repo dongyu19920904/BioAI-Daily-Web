@@ -1,8 +1,8 @@
 ---
 linkTitle: AI生命延续学日报
-title: AI生命延续学日报 2026/11/28
+title: AI生命延续学日报 2026/11/29
 breadcrumbs: false
-next: /en/2026-11/2026-11-28
+next: /en/2026-11/2026-11-29
 description: Daily AI + longevity news and insights, tracking aging biology, rejuvenation,
   biological age, lifespan interventions, and related tools and models.
 cascade:
@@ -11,66 +11,69 @@ cascade:
 ## **Today's Summary**
 
 ```
-After intranasal injection of mRNA encoding neurotrophic proteins, aged mice recovered memory to youthful levels.
-A protease secreted by aged immune cells is linked to accelerated multi-organ aging (kidney, liver, heart) in mice.
-Both findings come from mouse studies — whether they translate to humans remains unknown.
+An "exercise mimetic" drug candidate showed metabolic activity signals in an early human trial — no human weight-loss data yet.
+An antiparasitic drug's use correlates with a large drop in all-cause mortality risk — observational association, not causation.
+The first item is a small exploratory trial with no aging or lifespan endpoints — don't read it as evidence of slowing aging.
 ```
 
-## **🔥 Today's Top 7 Highlights**
+## **🔥 Today's Top 6 Picks**
 
-### 1. Intranasal mRNA Spray Restores Aged Mice's Memory to Youthful Levels
+### 1. An "Exercise Mimetic" Drug Candidate Showed Metabolic Activity Signals in 23 Subjects
 
-A University of Sydney team packaged mRNA encoding BDNF (a protein that supports neuron survival and growth) into lipid nanoparticles and delivered it directly into mice's nasal cavities, letting cells in the nasal lining produce the protein and shuttle it into the brain. After weekly dosing for four weeks in naturally aged 18-month-old mice, scores on three tests — novel object recognition, working memory, and spatial memory — improved significantly, reaching levels comparable to 3-month-old young mice. New neuron counts in the hippocampus hit 2.4x those of control aged mice, though still short of young-mouse levels. In a genetic Alzheimer's model, starting treatment when brain pathology was present but memory deficits had not yet emerged prevented memory loss — but didn't reduce amyloid plaques. Published in *Advanced Science*, the study per [Lifespan.io's report](https://lifespan.io/nasal-mrna-improves-cognition-in-aging-and-alzheimers-mice/) has only shown effects in mice so far; whether it can reverse symptoms after onset, or work in humans, is still open. 🧠
+Cambrian Bio's AMPK activator ATX-304 wrapped up a four-month, 23-patient early-stage exploratory human trial. AMPK is a key cellular energy sensor that declines nearly linearly with age; activating it mimics the effects of exercise in animal models. At roughly half the weight-loss dose, subjects saw resting metabolic rate climb ~8%, adiponectin (a marker of fat tissue metabolic activity) double — beating the effect of weight-loss-dose GLP-1 drugs — and statistically significant drops in liver fat and triglycerides, all with a safety profile matching placebo. In mouse studies, ATX-304 alone drove ~20% body weight reduction (comparable to semaglutide) without touching muscle mass; combined with GLP-1, weight loss was so rapid the experiment had to be stopped. The company plans to explore exercise endurance effects in humans next year. The drug is currently in Phase 2, with no human weight-loss or long-term aging endpoint data yet. Check out [Lifespan.io's interview](https://lifespan.io/james-peyer-on-turning-aging-biology-into-medicine/) for more on the trial design and the founder's take on aging drug pathways. 🏃
 
-![BDNF Working Memory Test Results](https://lifespan.io/wp-content/uploads/2026/11/BDNF-Working-Memory.png)
-*Aged mice (orange) approached young-mouse (blue) working memory scores after BDNF mRNA treatment*
+[![Source image: James Peyer on Turning Aging Biology Into Medicine](https://lifespan.io/wp-content/uploads/2026/11/James-Peyer-Interview-262x187.png)](https://lifespan.io/james-peyer-on-turning-aging-biology-into-medicine/)
 
-### 2. Granzyme K Released by Aged Immune Cells Accelerates Multi-Organ Aging
+### 2. Antiparasitic Drug Use Correlates with a 60% Drop in Mortality Risk — Researchers Float a Toxoplasma Hypothesis
 
-Researchers found that aging CD8+ T cells (killer immune cells whose function declines with age) secrete large amounts of a protease called Granzyme K, which accelerates aging in organs beyond the immune system. Mice with Granzyme K knocked out showed significantly less kidney enlargement, reduced liver and heart fibrosis, and suppressed ventricular wall thickening — while the immune cells' own aging trajectory was unaffected. Somewhat surprisingly, Granzyme K had minimal impact on blood-based inflammation markers, but at the proteome level, aged mice lacking it carried more proteins associated with youthful function. The researchers also confirmed Granzyme K's presence in public human fibrosis disease datasets. Per [Lifespan.io's report](https://lifespan.io/one-way-that-aged-t-cells-age-the-whole-body/), the findings remain from animal studies and don't yet establish that targeting Granzyme K would have the same effect in humans (published November 19, 2026). 🧬
+A multi-cohort pharmacoepidemiology study published in a peer-reviewed journal found that people using the antiprotozoal drugs atovaquone-proguanil or mefloquine had an all-cause mortality hazard ratio (HR) of 0.40 — meaning observed death rates were about 40% of the control group's. Dementia HR came in at 0.52, heart failure at 0.76, and lung cancer at 0.52, with consistent results across two independent datasets. The researchers' hypothesis: *Toxoplasma gondii* — an intracellular parasite infecting 20–80% of the global population, generally considered harmless in immunocompetent people — may be a hidden source of chronic inflammation during long-term latency. This is a correlational study, and the authors explicitly note that healthier, more active people may be more likely to receive prophylactic treatment. The effect size itself is the signal worth questioning; no causal inference or drug recommendation is warranted. See [Fight Aging!'s summary and commentary](https://www.fightaging.org/archives/2026/11/antiprotozoal-drug-use-correlates-with-a-sizable-reduction-in-age-related-mortality-and-disease-risk/) for details. 🦠
 
-[![Source image: One Way That Aged T Cells Age the Whole Body](https://lifespan.io/wp-content/uploads/2026/11/One-Way-That-Aged-T-Cells-Age-the-Whole-Body-262x187.png)](https://lifespan.io/one-way-that-aged-t-cells-age-the-whole-body/)
+### 3. Better Brain Waste Clearance Correlates with Lower Mortality and Neurodegeneration Risk
 
-### 3. Annovis's Oral Alzheimer's Drug Clears Its Second Safety Review in Phase 3
+The glymphatic system is the brain's "waste drainage plumbing," flushing out metabolic byproducts — including protein aggregates linked to Alzheimer's — during sleep, with function declining with age. A prospective study of 34,268 UK Biobank participants measured glymphatic function via DTI-ALPS index from MRI scans and found that higher index values correlated with an all-cause mortality HR of 0.85, cardiovascular mortality HR of 0.77, and neurodegenerative disease mortality HR of 0.56. This is correlational data — the study doesn't prove that improving the index directly reduces mortality, and the observation period ends in 2021. See [Fight Aging!'s summary](https://www.fightaging.org/archives/2026/11/better-glymphatic-system-function-correlates-with-lower-mortality-risk/) for study design and data. 🧠
 
-Annovis Bio's DUET-AD — a Phase 3 trial for Alzheimer's disease (the final clinical stage, primarily validating efficacy and safety) — has been recommended to continue without modification after its independent Data Safety Monitoring Board's second review. Six-month efficacy data is expected in March 2027. Per [Longevity.Technology's report](https://longevity.technology/news/annovis-alzheimers-pill-clears-a-second-safety-check-in-phase-3/), clearing a safety review means the trial can proceed — it doesn't confirm efficacy. 💊
+### 4. The Amygdala and Entorhinal Cortex Atrophy Before the Hippocampus in Early Alzheimer's Disease
 
-[![Source image: Annovis Alzheimer's pill clears a second safety check in Phase 3](https://longevity.technology/wp-content/uploads/2026/11/annovis-alzheimers-pill-clears-a-second-safety-check-in-phase-3-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/annovis-alzheimers-pill-clears-a-second-safety-check-in-phase-3/)
+Memory decline has long been treated as the primary early signal of Alzheimer's, but MRI and PET data from two independent longitudinal cohorts (ADNI and BIOCARD) show that the amygdala and entorhinal cortex shrink earlier and faster than the hippocampus, with atrophy patterns tightly matching the spatial distribution of tau protein deposits. The entorhinal cortex acts as a relay station between sensory input and memory storage; its layer-by-layer thinning aligns with how tau pathology accumulates, supported by over 400 cases of layered reconstruction data. This finding has value for identifying early lesion sites sooner, though it hasn't been translated into clinical diagnostic criteria yet. See [Fight Aging!'s coverage](https://www.fightaging.org/archives/2026/11/the-amygdala-and-entorhinal-cortex-atrophy-before-the-hippocampus-in-early-alzheimers-disease/). 🔬
 
-### 4. C2N's New Research Kit Measures Six Amyloid Variants from a Single Blood Draw
+### 5. Yale Researchers Find Moderate Caloric Restriction Can Lower an Immune Protein Tied to Chronic Inflammation
 
-C2N Diagnostics launched the C2N-Aβ-MAA (6x) plasma assay on November 17th — a tool that simultaneously quantifies six Aβ (amyloid beta, the abnormal protein fragments associated with Alzheimer's) variants from a single blood sample. Per [Longevity.Technology's report](https://longevity.technology/news/c2ns-new-blood-test-counts-six-amyloid-variants/), the tool is currently for research use only and has not been approved as a clinical diagnostic. 🔬
+Yale University researchers found that moderate caloric restriction lowers levels of an immune protein associated with aging and chronic inflammation, and that this effect appears independent of weight loss. The researchers think blocking this protein might replicate some of the health benefits of eating less. [Science Daily's report](https://www.sciencedaily.com/releases/2026/11/261128010416.htm) doesn't include sample size, the protein's name, or detailed intervention outcomes in the publicly available abstract — the specific mechanism and human applicability still need verification. 🥗
 
-[![Source image: C2N's new blood test counts six amyloid variants](https://longevity.technology/wp-content/uploads/2026/11/c2ns-new-blood-test-counts-six-amyloid-variants-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/c2ns-new-blood-test-counts-six-amyloid-variants/)
+[![Source image: Yale scientists may have found a shortcut to the anti-aging benefits of eating less](https://www.sciencedaily.com/images/1920/longevity-anti-aging-beauty-skincare.webp)](https://www.sciencedaily.com/releases/2026/11/261128010416.htm)
 
-### 5. An Eight-Person Pilot Study Tests NAD+ Supplements in a Rare Mitochondrial Disease
+### 6. Middle Age Is the Inflection Point Where Blood Albumin Damage Accelerates
 
-A Cambridge University team had 8 adults with rare hereditary mitochondrial disease (a genetic condition affecting cellular energy production) take high-dose Niagen (a common NAD+ precursor supplement — NAD+ being a key molecule in cellular energy metabolism) for four weeks. The results showed good tolerability and some early signals in certain subgroups. Published in the peer-reviewed journal *Genome Medicine*, the study per [Longevity.Technology's report](https://longevity.technology/news/nad-booster-tested-in-rare-mitochondrial-disease/) is too small — 8 people, 4 weeks — for the early signals to support any efficacy conclusion.
+Albumin is the most abundant protein in blood, responsible for maintaining osmotic pressure and antioxidant defense. The chemical modifications it accumulates with age impair its function and are considered one of the harmful factors in aged blood. A study using tandem mass spectrometry to systematically analyze albumin across age groups found that oxidative modifications at multiple sites spike sharply after age 60, with the overall modification state making a significant jump between ages 50 and 60. The researchers see middle age as a potential intervention window, though this is currently descriptive analysis only — no intervention has been shown to reverse these modifications. See [Fight Aging!'s summary](https://www.fightaging.org/archives/2026/11/assessing-albumin-modifications-finds-a-major-shift-in-middle-age/). ⏳
 
-### 6. China Issues Operating Standards for Longevity Clinics, Covering Assessment Through IV Drip
+---
 
-TimePie and Frost & Sullivan jointly released the *2026 Global Longevity Medicine Intervention and Commercial Implementation Guide*, which lays out systematic standards for China's longevity clinics — covering assessment workflows, intervention methods, and evidence thresholds, from health evaluation through intravenous infusion. The overall tone reads closer to a compliance manual than a product catalog. Per [Longevity.Technology's report](https://longevity.technology/news/a-rulebook-for-chinas-longevity-clinics-from-assessment-to-iv-drip/), this is an industry standards document — it shouldn't be read as clinical validation of the interventions it lists.
+## **🧪 Frontier Research**
 
-### 7. BMI and Perimenopause Symptom Severity Are Linked — But Anxiety and Depression Predict More
+### Gut Microbe-Produced N-MNA Boosts NAD Levels in Intestinal Cells
 
-A study found that higher BMI (body mass index) is associated with more severe physical symptoms during perimenopause (the hormonal fluctuation phase before official menopause), but anxiety and depression were stronger predictors of overall symptom burden. Per [News-Medical's report](https://www.news-medical.net/news/20261127/How-your-weight-may-shape-your-experience-of-perimenopause.aspx), specific sample size and study design details are pending verification, and correlation is not causation.
+NAD is an essential coenzyme for cellular energy metabolism, and supplementing NAD precursors (like NMN and NR) has been widely studied but clinical evidence remains thin. [Fight Aging! reports](https://www.fightaging.org/archives/2026/11/n-mna-produced-by-gut-microbes-increases-nad-levels-in-intestinal-cells/) that researchers found certain commensal gut bacteria produce N-MNA (a nicotinamide derivative) that intestinal epithelial cells can absorb and convert to NAD. Fecal N-MNA levels are lower in patients with inflammatory bowel disease, and mice supplemented with N-MNA showed improved intestinal stem cell regeneration markers. The research spans fruit flies, mice, and human cells, but human supplementation effects still need clinical validation.
+
+### COX-Prostaglandin Signaling Drives Cellular Senescence Accumulation in Aging Muscle — Blocking It Improves Recovery
+
+Cellular senescence refers to cells halting division while secreting pro-inflammatory factors, accumulating heavily in aging tissue. [Fight Aging! reports](https://www.fightaging.org/archives/2026/11/cox-prostaglandin-signaling-promotes-cellular-senescence-in-aging-muscle/) that in a disuse atrophy recovery experiment in aged mice, senescent lipid-inflammatory signaling (the COX-PGE2 pathway) induced macrophage senescence via paracrine signaling, blocking muscle regeneration. Pharmacologically inhibiting this pathway improved muscle function independent of muscle volume, and similar lipid changes were also observed in older humans after immobilization. Efficacy data exists only in animal models — human intervention effects are unknown.
 
 ---
 
 ## **⌘ Top Open Source Projects**
 
-### nopara73/LongevityWorldCup: A Competitive Biological Age Leaderboard Platform
+### Gladyshev-Lab/tAge: An R Package for Estimating Biological Age from Transcriptomic Data
 
-This open-source platform takes the "Longevity World Cup" concept and runs with it — offering a biological age calculator, athlete profiles, and a public leaderboard where users can compare bio-age estimates. Biological age is an estimate of your body's actual functional state derived from blood or other physiological markers, distinct from chronological age and an estimation rather than a diagnosis. The repo currently has 28 stars. Check out the code and feature docs at the [GitHub repository](https://github.com/nopara73/LongevityWorldCup); license and running status depend on actual repo contents. ⭐
+[tAge](https://github.com/Gladyshev-Lab/tAge) is an R package from Harvard's Gladyshev Lab that estimates biological age from gene expression (transcriptomic) data — inferring how "aged" cells are based on their gene activity patterns, rather than chronological age. It's suited for researchers with R experience who have RNA-seq or similar expression data on hand. Specific input formats and analysis workflows are described in the GitHub repository. As of November 2026 the repo was recently active, has 30 stars, and license details should be verified on the repo page.
 
-### Shrutijha-cs28/NeuroSense-AI: A Research Benchmarking Platform for Alzheimer's and Parkinson's Digital Biomarkers
+### msbCyricTohoku/BACalc: A Dataset-Agnostic Biological Age Calculator
 
-NeuroSense-AI is built for researchers and provides a multimodal AI evaluation framework for studying digital biomarkers (disease-relevant signals captured via sensors or digital devices) in Alzheimer's and Parkinson's disease. It includes participant-grouped cross-validation, SHAP interpretability analysis (a method for explaining what drives a model's predictions), and a Streamlit interactive interface. See specific input/output formats and examples at the [GitHub repository](https://github.com/Shrutijha-cs28/NeuroSense-AI); currently at 1 star, actual usability depends on repo contents.
+[BACalc](https://github.com/msbCyricTohoku/BACalc) is designed to be "dataset-agnostic" — it doesn't require your data to come from the same population or platform as the training set, reducing systematic bias in cross-dataset comparisons. It's suited for researchers computing biological age across multi-source health data. Specific supported data types and algorithm details are in the repository documentation. As of early November 2026 the repo was recently active with 1 star; license and runtime status need verification.
 
 ---
 
 ## **❓ Related Questions**
 
-### Is the nasal mRNA delivery the same technology as COVID vaccines?
+### Do ATX-304's Human Trial Results Mean It Can Already Slow Aging?
 
-The underlying platform is the same: both use lipid nanoparticles to deliver mRNA into cells, instructing those cells to produce a target protein. The difference is where you deliver it and what protein you're targeting. COVID vaccines are injected into muscle to deliver spike protein instructions; this study delivers BDNF instructions through the nasal cavity, exploiting the anatomical pathway between the nose and brain to bypass the blood-brain barrier. The two share a delivery vehicle but differ substantially in target and route. Nasal mRNA delivery is still at the animal study stage — see the [original Lifespan.io report](https://lifespan.io/nasal-mrna-improves-cognition-in-aging-and-alzheimers-mice/) for details. 🧪
+Not yet. What's been completed is a four-month, 23-patient early-stage safety and metabolic signal exploration, with primary endpoints focused on metabolic activity and safety — no aging or lifespan endpoints were set. Human research on exercise endurance hasn't started, and the Phase 2 trial targets obesity as the indication. Equating improved metabolic markers with proven aging deceleration goes beyond what the current data supports. See the [Lifespan.io original interview](https://lifespan.io/james-peyer-on-turning-aging-biology-into-medicine/) for details.
