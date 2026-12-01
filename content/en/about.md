@@ -12,32 +12,32 @@ AI Longevity Daily is a newsletter platform focused on the intersection of AI an
 
 ### 🎯 What We're About
 
-- **Topic**: AI Longevity Science — covering longevity, life extension, aging, biological age, and rejuvenation
-- **Audience**: Investors, product managers, founders, and students who care about AI + longevity / aging research
-- **Vibe**: Professional but approachable — like getting the latest from a knowledgeable friend in the field
+- **Topic**: AI Longevity Science, covering longevity, life extension, aging, biological age, and rejuvenation
+- **Audience**: Investors, product managers, founders, and students interested in AI + longevity / aging research
+- **Vibe**: Professional but approachable — like a knowledgeable friend sharing what's going on in the field
 
 ### ⭐ What We Cover
 
-AI Longevity Daily automatically rounds up the latest from the field every single day:
+Every day, we automatically pull together the latest from the AI longevity space: 🗞️
 
 #### 🧬 Core Coverage Areas
 
 - **🧬 Longevity Research**: Healthspan, lifespan extension, longevity biology
 - **🕰️ Aging Mechanisms**: Cellular senescence, mitochondria, autophagy, telomeres, epigenetic clocks
-- **💊 Life Extension Interventions**: Anti-aging drugs, senolytic therapies, biological age interventions, rejuvenation strategies
+- **💊 Life Extension Interventions**: Anti-aging drugs, senolytic therapies, biological age intervention, rejuvenation strategies
 - **🤖 AI-Driven Drug Discovery for Longevity**: Drug screening, molecular generation, target prediction, platform models
 - **📊 Biological Age & Biomarkers**: Biological age clocks, age-related biomarkers, aging assessment
-- **🔬 Tools & Platforms**: Data platforms, models, and open-source tools built for longevity / aging research
+- **🔬 Tools & Platforms**: Data platforms, models, and open-source tools serving longevity / aging research
 
-#### 📡 Where We Get Our Content
+#### 📡 Where Our Content Comes From
 
-- 🔥 Industry news and hot takes
+- 🔥 Industry news and hot topics
 - 📦 Open-source project discoveries
 - 📄 Cutting-edge academic papers
-- 💬 Expert opinions from people in the space
+- 💬 Expert opinions from the field
 - 🚀 Product and feature updates
 
-Everything is automatically scraped, generated, and published using **CloudFlare Workers + AI** — so you get timely, comprehensive coverage without the lag.
+All content is automatically fetched, generated, and published by **CloudFlare Workers + AI**, keeping things timely and comprehensive.
 
 ### 🔗 Get in Touch
 
@@ -47,4 +47,4 @@ Everything is automatically scraped, generated, and published using **CloudFlare
 
 ---
 
-**AI Longevity Daily — your fastest way to stay on top of what's new in AI + longevity / life extension / aging research. 🧬**
+**AI Longevity Daily — your fastest way to stay current on AI + longevity / life extension / aging research.** 🧬

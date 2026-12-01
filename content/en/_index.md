@@ -1,79 +1,83 @@
 ---
 linkTitle: AI生命延续学日报
-title: AI生命延续学日报 2026/11/29
+title: AI生命延续学日报 2026/11/30
 breadcrumbs: false
-next: /en/2026-11/2026-11-29
+next: /en/2026-11/2026-11-30
 description: Daily AI + longevity news and insights, tracking aging biology, rejuvenation,
   biological age, lifespan interventions, and related tools and models.
 cascade:
   type: docs
 ---
-## **Today's Summary**
+## **Today's Digest**
 
 ```
-An "exercise mimetic" drug candidate showed metabolic activity in early human trials — no human weight-loss data yet.
-An antiparasitic drug's use correlates with a large drop in all-cause mortality risk — observational association, not causation.
-The first item is a small exploratory trial with no aging or lifespan endpoints — it cannot be treated as evidence of slowing aging.
+An AI tool can spot bladder cancer signals up to five years early in a large retrospective study.
+A faulty gene speeds up harmful brain plaque buildup and cognitive decline in mice.
+The false-positive rate and full data of the bladder cancer AI study remain unverified against the original paper.
 ```
 
-## **🔥 Today's Top 6 Picks**
+## **🔥 Today's Top 10 Focus**
 
-### 1. An "Exercise Mimetic" Drug Candidate Showed Metabolic Activity Signals in 23 Subjects
+### 1. AI tool spots bladder cancer signals five years early in nearly 70,000 patients
 
-ATX-304, an AMPK activator from Cambrian Bio, has completed an early-stage exploratory human trial spanning four months with 23 patients enrolled. AMPK is a key cellular energy-sensing switch that declines nearly linearly with age; activating it mimics the effects of exercise in animal models. At roughly half the weight-loss dose, subjects saw resting metabolic rate climb about 8%, adiponectin (a marker of fat tissue metabolic activity) double — beating the effect of GLP-1 drugs at their weight-loss dose — and statistically significant drops in liver fat and triglycerides, all with a safety profile comparable to placebo. In mouse studies, ATX-304 alone drove about 20% weight loss (on par with semaglutide) without reducing muscle mass; when combined with GLP-1, weight dropped so fast the experiment had to be stopped. The company plans to explore exercise endurance effects in humans next year. The drug is currently in Phase 2, with no human weight-loss or long-term aging endpoint data yet. Check out [the Lifespan.io interview](https://lifespan.io/james-peyer-on-turning-aging-biology-into-medicine/) for more on the trial design and the founder's take on the drug pathway for aging. 🏃
+According to [a Science Daily report](https://www.sciencedaily.com/releases/2026/11/261120075604.htm), an AI tool can pick up subtle imaging or data patterns up to five years before a bladder cancer diagnosis—patterns that traditional screening misses. It identified 85% of cases in a study of nearly 70,000 patients. Catching it early means doctors can step in before the cancer spreads, and it could also cut down on unnecessary invasive tests. Right now, though, only summary-level info is available on the study design, patient enrollment and completion, and false-positive rates; the detailed data awaits verification against the original paper.
 
-[![Source image: James Peyer on Turning Aging Biology Into Medicine](https://lifespan.io/wp-content/uploads/2026/11/James-Peyer-Interview-262x187.png)](https://lifespan.io/james-peyer-on-turning-aging-biology-into-medicine/)
+[![Source image: AI uncovers hidden bladder cancer warning signs years before diagnosis](https://www.sciencedaily.com/images/1920/glowing-urinary-bladder-cancer.webp)](https://www.sciencedaily.com/releases/2026/11/261120075604.htm)
 
-### 2. Antiparasitic Drug Use Correlates with 60% Lower Mortality Risk — Researchers Float a Toxoplasma Hypothesis
+### 2. A faulty Alzheimer's-related gene speeds up harmful brain protein buildup in mice
 
-A multi-cohort pharmacoepidemiology study published in a peer-reviewed journal found that people using the antiprotozoal drugs atovaquone-proguanil or mefloquine had an all-cause mortality hazard ratio (HR) of 0.40 — meaning observed death rates were about 40% of the control group's. Dementia HR came in at 0.52, heart failure at 0.76, and lung cancer at 0.52, with consistent results across two independent datasets. The researchers' hypothesis: long-term latent infection by *Toxoplasma gondii* — a intracellular parasite infecting 20–80% of people worldwide, generally considered harmless in immunocompetent individuals — may be a hidden source of chronic inflammation. This is correlational research, and the authors explicitly note that healthier, more active people may disproportionately receive preventive medication. The effect size is the signal worth asking about; causation cannot be inferred and no drug recommendation follows. See [Fight Aging!'s summary and analysis](https://www.fightaging.org/archives/2026/11/antiprotozoal-drug-use-correlates-with-a-sizable-reduction-in-age-related-mortality-and-disease-risk/) for details. 🔬
+According to [a Science Daily report](https://www.sciencedaily.com/releases/2026/11/261120075600.htm), scientists have identified a gene that helps the brain's immune cells (microglia) keep harmful plaques under control. A core pathological feature of Alzheimer's disease is the abnormal buildup of amyloid plaques in the brain, and immune cells are normally the ones clearing out this debris. In mouse experiments, when this gene went haywire, harmful plaques piled up faster and cognitive ability declined. That points to a potential intervention target, but so far it's animal-only work—whether it holds up in humans is anyone's guess. 🐭
 
-### 3. Better Brain Waste-Clearance Function Correlates with Lower Mortality and Neurodegeneration Risk
+[![Source image: Alzheimer's breakthrough exposes a hidden flaw in the brain's cleanup system](https://www.sciencedaily.com/images/1920/colorful-neurons-in-alzheimers-disease.webp)](https://www.sciencedaily.com/releases/2026/11/261120075600.htm)
 
-The glymphatic system — the brain's "waste clearance plumbing" — flushes out metabolic byproducts during sleep, including protein aggregates associated with Alzheimer's disease, and its function declines with age. A prospective study of 34,268 UK Biobank participants measured glymphatic function via DTI-ALPS index from MRI scans and found that higher index values corresponded to all-cause mortality HR 0.85, cardiovascular mortality HR 0.77, and neurodegenerative disease mortality HR 0.56. This is correlational data — the study does not show that improving the index directly reduces mortality — and the observation period ends at 2021. See [Fight Aging!'s summary](https://www.fightaging.org/archives/2026/11/better-glymphatic-system-function-correlates-with-lower-mortality-risk/) for study design and data. 🧠
+### 3. Osteoporosis gets a push from the "signaling environment" of aging bone
 
-### 4. The Amygdala and Entorhinal Cortex Atrophy Before the Hippocampus in Early Alzheimer's Disease
+A [review published in Frontiers in Endocrinology](https://doi.org/10.3389/fendo.2026.1982491) argues that the core problem in osteoporosis isn't just aging bone cells themselves, but the tissue-wide "senescence secretome"—the mix of signaling molecules secreted by muscle, fat, and senescent cells that tips the balance between bone destruction and rebuilding. Inflammatory signals released by senescent cells (cells that have stopped dividing but keep pumping out inflammatory factors), such as TNF-α and IL-6, are thought to be major amplifiers. Worth noting: an early phase 2 clinical trial aimed at clearing senescent cells came back negative overall, with exploratory signals only in a subgroup of women with high senescent-cell burden. That means each path in this framework still needs independent validation in human bone.
 
-Memory loss has long been seen as the primary early signal of Alzheimer's, but MRI and PET data from two independent longitudinal cohorts (ADNI and BIOCARD) show that the amygdala and entorhinal cortex shrink earlier and faster than the hippocampus, with the atrophy pattern closely matching the spatial distribution of tau protein deposits. The entorhinal cortex acts as a relay station between sensory input and memory storage; its layer-specific thinning aligns with how tau pathology spreads, supported by layered reconstruction data from over 400 cases. This finding has value for identifying early lesion sites sooner, though it hasn't yet translated into clinical diagnostic standards. Full details at [Fight Aging!'s report](https://www.fightaging.org/archives/2026/11/the-amygdala-and-entorhinal-cortex-atrophy-before-the-hippocampus-in-early-alzheimers-disease/). 🔍
+### 4. EEG foundation models pick up Alzheimer's-related signals, but genetic risk prediction stays at chance level
 
-### 5. Yale Researchers Find Moderate Calorie Restriction Can Lower an Immune Protein Linked to Chronic Inflammation
+[This paper](https://papers.cool/arxiv/2611.36759) benchmarks six EEG foundation models (models pretrained on large amounts of unlabeled brain-wave data) on whether they can detect Alzheimer's-related neural dynamics. EEG is a cheap, non-invasive way to record brain activity and has real promise as an early screening tool. The tests found that several models can identify basic brain states and working-memory load across unseen subjects, and can distinguish Alzheimer's patients from healthy controls. But for asymptomatic people carrying ApoE-ε4 (a known Alzheimer's risk gene), every model's predictions hovered near random. In short: EEG models still capture very little of the early, symptom-free genetic risk.
 
-Yale University researchers found that moderate caloric restriction lowers the level of an immune protein associated with aging and chronic inflammation — and that this effect appears independent of weight loss, according to [Science Daily's report](https://www.sciencedaily.com/releases/2026/11/261128010416.htm). The researchers suggest blocking this protein might replicate some of the health benefits of eating less. The publicly available abstract doesn't provide sample size, the protein's name, or detailed intervention outcome data, so the specific mechanism and human applicability still need to be verified. 🥗
+### 5. Speech analysis models try to separate early- and late-stage mild cognitive impairment
 
-[![Source image: Yale scientists may have found a shortcut to the anti-aging benefits of eating less](https://www.sciencedaily.com/images/1920/longevity-anti-aging-beauty-skincare.webp)](https://www.sciencedaily.com/releases/2026/11/261128010416.htm)
+The [HINT-AD paper](https://papers.cool/arxiv/2611.36884) explores using picture-description speech to distinguish the early and late substages of mild cognitive impairment (MCI, the in-between state between normal aging and Alzheimer's). The study drew on 420 recordings in English and Mandarin from 218 participants. On an independent test set, the model hit a ROC-AUC (a classification-performance metric; closer to 1 is better) of 0.77 in English and 0.77 in Mandarin, beating existing speech baselines. Interestingly, rhythmic changes in speech contributed most in English, while semantic features were more decisive in Mandarin. One caveat: the staging labels were transferred indirectly from another dataset rather than rated by independent clinicians, so the model's real clinical predictive value still needs longitudinal data. 🗣️
 
-### 6. Middle Age Is the Inflection Point for Accelerating Albumin Damage in the Blood
+### 6. Low-cost LLMs batch-extract survival curves from aging research papers
 
-Albumin, the most abundant protein in blood, maintains osmotic pressure and antioxidant defense. The chemical modifications it accumulates with age impair its function and are considered one of the harmful factors in aged blood. A study using tandem mass spectrometry to systematically analyze albumin across age groups found that oxidative modifications at multiple sites spike sharply after age 60, with the overall modification state making a significant jump between ages 50 and 60. The researchers see middle age as a potential intervention window, though this is currently descriptive analysis only — no intervention has been shown to reverse these modifications. See [Fight Aging!'s summary](https://www.fightaging.org/archives/2026/11/assessing-albumin-modifications-finds-a-major-shift-in-middle-age/). ⏳
+[This paper](https://papers.cool/arxiv/2611.35839) proposes using vision-language models to automatically read survival-curve figures from published papers (charts showing the proportion of animals or patients surviving over time), pulling together lifespan data scattered across decades of literature for re-analysis. On published lifespan figures from mice, voles, fruit flies, and worms, the extracted results deviated from the original data by about 2% of chart area on average. In a random sample of mammalian aging papers from 1961 to 2021, 97% of survival figures were read correctly, and the remaining 3% of explicit failures were all flagged by the system for human review. The tool is aimed at aging researchers for data aggregation—it doesn't generate new biological findings by itself.
+
+### 7. A molecular MRI anomaly-detection framework hits high detection rates in mice and a small human cohort
+
+[This paper](https://papers.cool/arxiv/2611.35258) proposes an unsupervised anomaly-detection framework that learns the distribution of normal brain tissue on molecular MRI (a form of magnetic resonance imaging that reflects tissue chemistry) and automatically flags abnormalities. Across 82 mice, the framework identified multiple sclerosis, Parkinson's disease, brain cancer, and aging effects, reaching an AUROC of 0.961. Transferred to 36 human subjects across four clinical sites, it detected brain cancer and Alzheimer's with an AUROC of 0.964, with a single acquisition taking under 43 seconds and inference under 6 seconds. The human sample is only 36 people, so the confidence intervals are wide, and the conclusions need validation in larger clinical cohorts.
+
+### 8. Data leakage in an Alzheimer's MRI staging benchmark, fixed and reassessed by a new framework
+
+The [ADD-Net+ paper](https://papers.cool/arxiv/2611.35032) points out that the existing Alzheimer's MRI staging benchmark model ADD-Net applied data augmentation before splitting training and test sets, artificially inflating its test performance—replicating the original pipeline only got 64% accuracy, far below the 98.63% reported in the original paper. The new framework, ADD-Net+, retrains under strict data splitting and reaches 89.69% four-class accuracy, plus it adds interpretability tools. This work is mainly a methodological correction—a fix to an existing benchmark, not a clinical diagnostic tool. 🔍
+
+### 9. A multimodal pretraining framework tries to combine pathology images with gene and protein data for breast cancer subtyping
+
+[This paper](https://papers.cool/arxiv/2611.37768) proposes a staged contrastive pretraining framework that aligns hematoxylin-eosin (H&E) stained pathology images of breast cancer tissue with immunohistochemistry images, transcriptomics (gene-expression data), and proteomics (protein-abundance data). Since no single public dataset provides all four modalities, training was staged across three complementary sources. The core challenge is precise subtyping of HER2-low breast cancer (HER2 is a key protein marker guiding targeted therapy, and low versus high expression calls for different treatment strategies), which is hard to judge from images alone. For now this is a pretraining-stage paper; the downstream clinical impact remains to be evaluated.
+
+### 10. Gene priors beat LLMs at single-cell perturbation prediction, and the new RELAY method pushes further
+
+The [RELAY paper](https://papers.cool/arxiv/2611.37414) tackles how to predict the effects of unseen perturbations (like drugs or gene knockouts) on cellular gene expression—something with real value for drug-target screening. The key finding: using only each gene's "typical response" in the training data as a prior already hits a differential-expression Macro-F1 of 0.88, beating every LLM tested, while LLMs' biological-mechanism reasoning is close to random at the single-gene level. RELAY builds on this by transferring dense response contrasts from the training data, nudging performance up to 0.89 across four cell lines; the code is open-sourced on [GitHub](https://github.com/Cyto-System/Cyto.Perturbation). All these results come from cell experiments, though, so they say nothing direct about drug efficacy in humans.
 
 ---
 
 ## **🧪 Frontier Research**
 
-### Gut Microbe-Produced N-MNA Molecule Boosts NAD Levels in Intestinal Cells
+### The link between local protein synthesis in sensory-neuron axons and aging is still up in the air
 
-NAD is a coenzyme essential for cellular energy metabolism. Supplementing NAD precursors like NMN and NR has been widely studied, but clinical evidence remains thin. Researchers found that specific commensal gut bacteria produce N-MNA (a nicotinamide derivative) that intestinal epithelial cells can absorb and convert to NAD, according to [Fight Aging!'s report](https://www.fightaging.org/archives/2026/11/n-mna-produced-by-gut-microbes-increases-nad-levels-in-intestinal-cells/). Patients with inflammatory bowel disease showed lower N-MNA levels in their stool, and mice supplemented with N-MNA showed improved intestinal stem cell regeneration markers. The research covers fruit flies, mice, and human cells, but human supplementation effects still await clinical validation.
+According to [a Medical Xpress report](https://medicalxpress.com/news/2026-11-boosting-cellular-energy-protein-production.html), researchers are zeroing in on a quirk of sensory neurons: these cells can stretch over a meter long, so the cell body can't supply all proteins to the far end of the axon in time. Instead, they rely on "local axonal translation"—making needed proteins right at the axon tip. The research direction is exploring how aging affects this process, and whether boosting cellular energy metabolism can restore protein production. The specific experimental subjects, sample sizes, and key data all await verification against the original paper.
 
-### COX-Prostaglandin Signaling Drives Cellular Senescence Accumulation in Aging Muscle — Blocking It Improves Recovery
+### SUDOKU, a spatial transcriptomics foundation model, learns how cells arrange themselves in tissue
 
-Cellular senescence refers to cells that stop dividing and secrete pro-inflammatory factors; these cells accumulate in large numbers in aging tissue. In disuse atrophy recovery experiments in aged mice, researchers found that senescent lipid-inflammatory signaling via the COX-PGE2 pathway induces macrophage senescence through paracrine signaling, impeding muscle regeneration, according to [Fight Aging!'s report](https://www.fightaging.org/archives/2026/11/cox-prostaglandin-signaling-promotes-cellular-senescence-in-aging-muscle/). Pharmacologically inhibiting this pathway improved muscle function independent of muscle volume, and similar lipid changes were observed in elderly humans after immobilization. Only animal model efficacy data exist so far — human intervention effects are unknown.
-
----
-
-## **⌘ Open Source Top Projects**
-
-### Gladyshev-Lab/tAge: An R Package for Estimating Biological Age from Transcriptomic Data
-
-[tAge](https://github.com/Gladyshev-Lab/tAge) is an R toolkit developed by Harvard's Gladyshev Lab for estimating biological age from gene expression (transcriptomic) data — essentially inferring how "aged" a cell is based on its gene activity patterns, rather than chronological age. It's aimed at researchers with R experience who have RNA-seq or similar expression data on hand; the specific input formats and analysis workflows described in the repo documentation are available on the GitHub page. Last observed active as of November 2026, with 30 stars — license status should be verified on the repo page.
-
-### msbCyricTohoku/BACalc: A Dataset-Agnostic Biological Age Calculator
-
-[BACalc](https://github.com/msbCyricTohoku/BACalc) is designed to be "dataset-agnostic," meaning it doesn't require your data to come from the same population or platform as the training set, which reduces systematic bias when comparing across datasets. It's suited for researchers who need to calculate biological age across health data from multiple sources; supported data types and algorithm details are in the repo documentation. Last observed active in early November 2026, with 1 star — license and runtime status need to be verified.
+The [SUDOKU paper](https://papers.cool/arxiv/2611.37044) introduces a spatial foundation model that learns tissue cell-arrangement patterns through "spatial discrete denoising." Spatial transcriptomics (ST) is a technique that records both cell location and gene expression at the same time, letting you see which cells cluster together and how they influence each other. SUDOKU was pretrained on data from 12 human and mouse organs totaling 49 million cells, and it outperforms existing baselines on cell-microenvironment retrieval, multiscale clustering, and immune-cell recruitment prediction. It's a computational-tool advance, and doesn't directly produce clinical or intervention conclusions just yet.
 
 ---
 
 ## **❓ Related Questions**
 
-### Do ATX-304's Human Trial Results Mean It Can Already Slow Aging?
+### Can EEG be used to screen for Alzheimer's early?
 
-Not yet. What's been completed is a four-month, 23-patient early-stage safety and metabolic signal exploration. The primary endpoints were metabolic activity and safety — no aging or lifespan endpoints were set. Human research on exercise endurance hasn't started, and the Phase 2 trial targets obesity as its indication. Equating improved metabolic markers with proven aging deceleration goes well beyond what the current data supports. See the [Lifespan.io original interview](https://lifespan.io/james-peyer-on-turning-aging-biology-into-medicine/) for details. 💡
+Not yet for routine clinical screening. The [EEG foundation model benchmark](https://papers.cool/arxiv/2611.36759) shows that some models can already separate Alzheimer's patients from healthy controls, but for high-risk people without symptoms (like ApoE-ε4 carriers), every model's predictions remain near random. EEG signals vary a lot from person to person, current models haven't reached the precision needed for reliable individual screening, and the paper's authors explicitly flag that the next step is further evaluation in early clinical trials. 🧠
