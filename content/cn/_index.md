@@ -1,9 +1,9 @@
 ---
 linkTitle: AI生命延续学日报
-title: 'AI生命延续学日报 2026/12/1'
+title: 'AI生命延续学日报 2026/12/2'
 breadcrumbs: false
-next: /2026-12/2026-12-01
-description: '2026-12-01 AI生命延续学日报：老龄化眼睛中的炎症为何难以平息；AI 用眼底扫描区分三种神经退行性疾病；乳腺癌液体活检的 AI 多智能体平台。聚焦来源、证据阶段和实际应用距离。'
+next: /2026-12/2026-12-02
+description: '2026-12-02 AI生命延续学日报：活细胞有望不再依赖深度冷冻保存；细胞内的 RNA 液滴会随年龄"变硬"；免疫系统老化或与年轻乳腺癌患者的差异有关。聚焦来源、证据阶段和实际应用距离。'
 cascade:
   type: docs
 ---
@@ -11,90 +11,59 @@ cascade:
 ## **今日摘要**
 
 ```
-老年小鼠眼内炎症持续不退，注入年轻鼠免疫细胞后炎症评分有所改善。
-AI分析视网膜扫描可初步区分三种神经退行性疾病，属基准测试阶段。
-两项均为动物实验或小样本基准测试，尚不能用于人体诊断或治疗。
+工程化免疫细胞在实验室中可连续清除多个衰老细胞，小型早期人体试验已启动。
+细胞内RNA液滴老化变硬可能扰乱细胞功能，研究者初步将其与神经退行性疾病关联。
+连续清除数据来自体外实验，人体内的效果与安全性尚未验证。
 ```
 
-## **🔥 今日焦点 TOP 9**
+## **🔥 今日焦点 TOP 6**
 
-### 1. 老龄化眼睛中的炎症为何难以平息
+### 1. 活细胞有望不再依赖深度冷冻保存
 
-[Lifespan.io 的报道](https://lifespan.io/preventing-blindness-by-targeting-inflammation/)描述了一项小鼠实验：研究者在年轻鼠和老年鼠眼中分别触发葡萄膜炎（眼内炎症，是美国约八分之一失明案例的原因）。年轻鼠的炎症在五周内自行消退，老年鼠的炎症则持续不退且视觉功能持续受损。RNA测序发现，老年鼠在五周后仍持续产生一种炎症信号蛋白 IL-6；老年鼠体内的巨噬细胞（免疫清扫细胞）通过 IL-6 抑制了一类能平息炎症的"调节性T细胞"的生成。将年轻鼠的调节性T细胞直接注射到老年鼠体内，七周后其临床评分有所改善。这项研究目前只在小鼠中进行，IL-6 是否可作为人体葡萄膜炎治疗靶点尚需临床研究确认。
+据 [News-Medical 的报道](https://www.news-medical.net/news/20261202/New-CYBORGEL-initiative-seeks-to-simplify-transport-and-storage-of-living-therapeutic-cells.aspx)，Mayo Clinic 的研究人员正参与一项名为 CYBORGEL 的新计划，目标是让用于治疗的活细胞在室温下保存，而不是像现在这样必须深度冷冻。细胞治疗是一类把活细胞当"药"输回体内的疗法，运输和储存的低温要求抬高了成本和门槛。目前这还是一个研究方向，具体保存效果和验证数据尚未公布，离实际应用尚有距离。
 
-![老年与年轻小鼠葡萄膜炎对比](https://lifespan.io/wp-content/uploads/2026/11/Uveitis-in-old-and-young-mice.png)
-*老年鼠（右列）眼部炎症在五周后仍未消退，年轻鼠（左列）已恢复正常。来源：Lifespan.io*
+### 2. 细胞内的 RNA 液滴会随年龄"变硬"
 
----
+据 [媒体报道](https://www.news-medical.net/news/20261202/Researchers-model-structural-aging-of-cellular-RNA-condensates.aspx)，研究人员对细胞内 RNA 凝聚体的结构性老化进行了建模。凝聚体可以理解成细胞里没有膜包裹的"液滴"，许多分子在其中聚集干活；这些液滴老化后会变硬，可能扰乱细胞功能，并与亨廷顿病等神经退行性疾病有关。这是模型层面的发现，具体分子数据和样本情况待核查，还不能说明人体内的因果关系。
 
-### 2. AI 用眼底扫描区分三种神经退行性疾病
+### 3. 免疫系统老化或与年轻乳腺癌患者的差异有关
 
-一项[论文索引/摘要](https://papers.cool/arxiv/2611.40892)显示的研究，对336名受试者的视网膜 OCT 图像（一种扫描视网膜各层厚度的无创成像技术）训练了多种分类模型，目标是区分多发性硬化、帕金森病和阿尔茨海默病患者与健康人。结果发现，视网膜中"神经节细胞层"的厚度图携带主要识别信息，而单独使用神经纤维层时，帕金森病和阿尔茨海默病的分类效果明显下降；最佳模型在三种疾病上的 AUC（模型区分两类样本的能力，满分1.0）分别达到0.82、0.73和0.77。样本量336人，使用严格的交叉验证避免数据泄漏，但这是基准测试阶段，尚不能直接用于临床诊断。
+据 [News-Medical 的报道](https://www.news-medical.net/news/20261201/Immune-aging-may-help-explain-breast-cancer-disparities-in-Black-women.aspx)，Mass General Brigham 癌症研究所与 Dana-Farber 癌症研究所正在合作研究免疫差异，尝试解释为什么黑人女性在较年轻时更容易患侵袭性更强的乳腺癌。免疫老化指免疫系统随年龄功能退化的过程，此前多用于解释老年人群的疾病。目前双方公布的是研究方向，具体免疫指标和队列数据待核查，尚不能得出结论。
 
----
+[![来源配图：Immune aging may help explain breast cancer disparities in Black women](https://www.news-medical.net/images/tags/TagImage-1039-45840826385648151818-620x480.jpg)](https://www.news-medical.net/news/20261201/Immune-aging-may-help-explain-breast-cancer-disparities-in-Black-women.aspx)
 
-### 3. 乳腺癌液体活检的 AI 多智能体平台
+### 4. 一种免疫细胞在实验室里连杀 11 个"僵尸细胞"
 
-[论文索引/摘要](https://papers.cool/arxiv/2611.41288)介绍了 BioMed Harness，一个用于乳腺癌液体活检（通过血液等体液检测肿瘤相关分子，无需手术取样）生物标志物发现的多智能体平台。在三个公开队列共821份样本上，其知识系统的语义理解准确率达92.5%，高于传统知识库的约66.5%；自我改进流程让工作流执行分数在分布内和分布外任务上分别提升约41%和47%。平台还为三组患者队列生成了78份研究报告供医生参考。论文明确指出不声明临床有效性，目前属于方法可行性验证阶段。
+据 [Longevity.Technology 的报道](https://longevity.technology/news/immorta-bios-t-cells-kill-up-to-11-zombie-cells-apiece-in-the-lab/)，Immorta Bio 报告称，在实验室培养皿中，单个工程化 T 细胞最多能连续清除 11 个衰老细胞。僵尸细胞指不再分裂又不死亡的衰老细胞，会持续分泌促炎物质损害组织；T 细胞是免疫系统的"杀伤兵"。该公司称一项小型人体先导研究已经启动，但连续杀伤数据来自体外实验，人体内的效果和安全性尚未验证。
 
----
+![Immorta Bio 的 T 细胞在实验室中连续清除衰老细胞](https://longevity.technology/wp-content/uploads/2026/12/Immorta-Bios-T-cells-kill-up-to-11-zombie-cells-apiece-in-the-lab-hero-1200x800-1-1024x683.png)
 
-### 4. 纵向脑影像与多组学联合分析早期认知损害
+### 5. 减重新药在小鼠中保住肌肉、叠加司美格鲁肽
 
-[论文索引/摘要](https://papers.cool/arxiv/2611.38058)及其[开源代码库](https://github.com/XT2024-OO/STGSCCA)描述了 STGSCCA 框架，针对早期轻度认知损害（介于正常老化与阿尔茨海默病之间的阶段）的分析问题。该框架先用图卷积网络清洗多时间点脑影像序列中的测量噪声，再结合单核苷酸多态性（DNA序列差异）和DNA甲基化数据联合寻找风险相关特征。在 ADNI 纵向队列实验中，早期分类性能优于对比基线模型，并识别出若干已知阿尔茨海默病风险基因及脆弱皮层网络。这是计算方法研究，尚未验证对临床诊断的实际影响。
+据 [Longevity.Technology 的报道](https://longevity.technology/news/dd18-adds-muscle-preserving-angle-to-obesity-treatment/)，D&D Pharmatech 在 ObesityWeek 2026 上公布了候选药 DD18 的临床前结果：在小鼠中减少体脂、保留瘦体重，与司美格鲁肽联用时减重效果更强。保住肌肉是当前减重药的核心痛点之一，因为肌肉量影响长期代谢和老年健康。目前结果只在 mice 中看到，还不能说明对人也有效，人体试验尚未开展。
 
----
+![DD18 在小鼠中的临床前研究结果](https://longevity.technology/wp-content/uploads/2026/12/dd18-adds-muscle-preserving-angle-to-obesity-treatment-hero-1200x800-1-1024x800-1-1024x683.png)
 
-### 5. 可解释深度学习区分阿尔茨海默病与正常脑老化
+### 6. 先读十年膝关节数据，再设计骨关节炎试验
 
-[发表于 Europe PMC](https://europepmc.org/article/MED/43080091) 的这项同行评审研究（审核状态待核查）以人类为研究对象，主题为衰老时钟，使用可解释深度学习分析阿尔茨海默病患者与健康衰老大脑之间与年龄相关的差异。可解释深度学习指模型在给出判断的同时，能指出依据了哪些脑区特征，而非"黑箱"输出。具体样本量、关键结果数字及发表期刊待原文核查；按来源标注发布日期为2026年12月1日。
+据 [Longevity.Technology 的报道](https://longevity.technology/news/cytonics-reads-10-years-of-knee-data-before-a-trial/)，Cytonics 在启动其膝部实验性药物试验前，先分析了美国 NIH 一项近 5000 人、长达 10 年的随访数据，弄清未治疗的膝关节实际以多快速度磨损，以此决定入组人群和测量指标。这种"自然病程数据"能帮助区分药物效果与疾病本身的进展。公司已宣布完成核心分析，正式试验尚未开始招募全部患者，药物本身也未经人体验证。
 
----
-
-### 6. AI 安全模型在生成式药物发现中的证据盲区
-
-[论文索引/摘要](https://papers.cool/arxiv/2611.40288)提出了一个药物安全评估的方法问题：历史上因安全顾虑被淘汰的化合物几乎没有留下结局数据，而生成式 AI 可能重新生成这类结构相似的候选物，导致现有安全预测模型在评估它们时依据不足。论文将这种情况定义为"护栏移位"，并提出 REGARD 框架，用于判断现有证据是否足以支持模型在新流程中的使用。以药物性肝损伤和心脏心律失常为例说明两类典型触发情形。这是方法论框架论文，提出的是评估标准，尚未提供系统性的实验验证数据。
-
----
-
-### 7. 专家引导的贝叶斯优化加速蛋白质配方设计
-
-[论文索引/摘要](https://papers.cool/arxiv/2611.40257)研究了在实验室自动化场景中，大语言模型智能体应如何选择下一个实验方案。研究者提出 EGBO（专家引导的贝叶斯优化），让智能体先选定一个低维设计子空间，再由贝叶斯优化（一种用已有实验结果推断最优参数的统计方法）在其中细化。在两款植物基乳制品的优化中，EGBO 经10轮实验后，经训练评审员评估的产品效用分别提升29%和26%；同等时间内，EGBO 达到效用值0.992，而专业食品科学家达到0.850。任务仅限于蛋白质配方，尚未扩展至其他生物医学设计场景。
-
----
-
-### 8. 饮食模式与大脑老化：地中海饮食获综述支持
-
-[News-Medical 的报道](https://www.news-medical.net/news/20261130/What-you-eat-today-may-shape-how-your-brain-ages-tomorrow.aspx)介绍了2025年 ILSI 老龄化大脑研讨会上呈现的一项国际综述，梳理了营养和生活方式如何通过免疫反应、代谢调节和肠道微生物影响认知功能。综述结论倾向于支持地中海饮食模式（以蔬菜、全谷物、鱼类、橄榄油为主）有益于健康的认知老化，但具体研究设计和样本数量待原文核查。综述同时指出，哪些饮食干预能降低痴呆风险仍需进一步临床研究确认，目前的证据尚不能支持直接的饮食处方建议。
-
-[![来源配图：What you eat today may shape how your brain ages tomorrow](https://www.news-medical.net/images/news/ImageForNews_853059_17960857948598146.jpg)](https://www.news-medical.net/news/20261130/What-you-eat-today-may-shape-how-your-brain-ages-tomorrow.aspx)
-
----
-
-### 9. 皮肤透皮凝胶用于痴呆治疗的早期探索
-
-据 [Longevity.Technology 的媒体报道](https://longevity.technology/news/keiferx-talks-up-a-skin-gel-for-dementia-in-dc/)，乔治城大学衍生公司 KeifeRx 在华盛顿特区的一场约150人峰会上介绍了其在研产品：一款涂抹于皮肤、帮助细胞清除自身废物的痴呆药物凝胶。透皮给药指药物经皮肤吸收进入体循环，可避免口服药物经消化道降解的问题。报道内容来自公司的公开宣讲，目前尚无公开的临床试验数据，具体研究阶段和安全性数据待核查。
-
-[![来源配图：KeifeRx talks up a skin gel for dementia in DC](https://longevity.technology/wp-content/uploads/2026/11/keiferx-skin-gel-dementia-dc-hero-1200x800-1-1024x683.jpg)](https://longevity.technology/news/keiferx-talks-up-a-skin-gel-for-dementia-in-dc/)
-
----
+![Cytonics 分析 NIH 膝关节随访数据以设计试验](https://longevity.technology/wp-content/uploads/2026/12/cytonics-reads-10-years-of-knee-data-before-osteoarthritis-trial-hero-1200x800-1-1024x683.png)
 
 ## **🧪 前沿研究**
 
-### 基因调控网络推断：PSD-GRN 引入细胞发育时序
+### 高脂饮食可能在肝细胞中留下"老化记忆"
 
-[论文索引/摘要](https://papers.cool/arxiv/2611.40324)介绍的 PSD-GRN，尝试解决单细胞基因调控网络推断中的一个痛点：现有方法多依赖静态基因表达特征，而基因调控关系会随细胞发育进程动态变化。PSD-GRN 将细胞按"伪时间"（根据基因表达相似性排列细胞发育顺序的方法）分阶段提取特征，同时预测调控关系的方向和激活/抑制效果。在特发性肺纤维化病例分析中，识别出若干在修复和疾病相关细胞轨迹中发生变化的候选调控因子，部分在独立队列中重现。这是计算方法研究，尚未验证对临床诊断的直接影响。
+据 [News-Medical 的报道](https://www.news-medical.net/news/20261201/High-fat-diets-leave-a-lasting-aging-memory-in-liver-cells.aspx)，研究提出代谢压力可能与肥胖、高脂饮食相关的肝损伤有关，包括脂肪堆积、氧化应激、线粒体功能紊乱和慢性炎症。标题所称的"老化记忆"指这些变化可能在压力消失后仍留在肝细胞中。该报道目前只给出研究方向层面的信息，具体实验设计、样本和恢复数据待核查，不能据此推断逆转方法。
 
----
+## **◎ 行业变化与个人影响**
 
-## **⌘ 开源 TOP 项目**
+### 礼来与 AI 抗体平台达成超 10 亿美元合作
 
-### ai-2070/biomarker-tracker：本地运行的个人生物标志物追踪工具
+据 [GEN 的报道](https://www.genengnews.com/topics/drug-discovery/lilly-biolojic-design-launch-up-to-1b-multi-specific-antibody-collaboration/)，礼来与 Biolojic Design 启动总额最高超 10 亿美元的合作，用后者的 AI 抗体平台设计"多体"（multibody）：一种多特异性抗体，每条臂可以结合两个靶点之一，公司称一个药能像几个药一样在不同条件下起作用。Biolojic 的分拆公司 Aulos 称，其候选药 imneskibart 是首个进入人体试验的计算设计抗体。这些能力描述多来自公司自述，合作未披露具体药物数量和靶点，也不代表已产生获批药物。
 
-[biomarker-tracker](https://github.com/ai-2070/biomarker-tracker) 面向希望长期追踪自己血检结果和身体数据的个人用户。工具完全在本地运行，无需账号或云同步。核心功能包括记录历史化验数据、根据 PhenoAge 算法（一种利用血液指标估算生物年龄的模型，生物年龄是综合生理状态的估算值，与实际年龄可能不同）给出生物年龄估算、为各项指标提供白话解释，以及搜索饮食、补充剂和生活方式相关研究并附来源链接；还有可选的 AI 助手功能，引用经核查的文献。需要注意，生物年龄估算是基于现有数据的统计模型，不能预测个人具体疾病风险。项目目前 Stars 为3，活跃时间较近，许可证和实际运行状态建议在仓库自行核查。
+## **❓ 相关问题**
 
----
+### DD18 减重不减肌，普通人现在能用上吗？
 
-### MineSelf2016/biological_agents_survey：AI 生物研究智能体文献综述的配套仓库
-
-[biological_agents_survey](https://github.com/MineSelf2016/biological_agents_survey) 是2026年发表于 Briefings in Bioinformatics 期刊的综述论文"Artificial Intelligence agents for biological research"的持续更新配套库，当前 Stars 116。该仓库梳理了 AI 智能体在生物研究中的应用进展，可作为了解这一领域方法全貌的入口；想系统了解 AI 智能体如何辅助基因组学、蛋白质组学等生物研究方向的读者，可从仓库内的论文分类索引开始阅读。最后活跃时间为2026年11月25日，不是今日新上线项目。
+不能。据 [Longevity.Technology 的报道](https://longevity.technology/news/dd18-adds-muscle-preserving-angle-to-obesity-treatment/)，DD18 的结果全部来自小鼠临床前研究，刚在学术会议上公布，人体安全性和有效性尚未测试，上市时间无法预估。
