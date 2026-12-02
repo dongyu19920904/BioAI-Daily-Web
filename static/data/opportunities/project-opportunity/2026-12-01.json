@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-12-01",
+  "report_section": "project-opportunity",
+  "source_page": "/project-opportunity/2026-12/2026-12-01/",
+  "extraction_note": "机器提取不等于科学或商业核验；所有主推需继续查一手来源与真实需求。",
+  "extraction_status": "candidates_extracted",
+  "opportunities": [
+    {
+      "schema_version": 1,
+      "opportunity_id": "opp_472d2225566ca618",
+      "report_date": "2026-12-01",
+      "report_section": "project-opportunity",
+      "title": "MineSelf2016/biological_agents_survey",
+      "source_urls": [
+        "https://github.com/MineSelf2016/biological_agents_survey"
+      ],
+      "source_verified": false,
+      "state": "blocked_license_unknown",
+      "state_reason": "未识别明确的代码许可证；自动项目改造已暂停",
+      "target_user": "** 科研学习者、AI+生物方向的自媒体内容创作者、独立开发者",
+      "demand_claim": null,
+      "demand_verified": false,
+      "deliverable_hint": "** 10 行以上的 AI 生物智能体分类对比表,标注类型、用途和原始链接",
+      "suggested_route": "structured_resource",
+      "risk_flags": [],
+      "hypotheses": {
+        "success_metric": "** 24 小时内产出一张可发布的分类表,且每行有原始链接可追溯",
+        "stop_condition": "** 仓库无许可证、内容与期刊论文严重不符、或已超过 3 个月无更新",
+        "upgrade_path": null
+      },
+      "repository_metadata": {
+        "repository": "MineSelf2016/biological_agents_survey",
+        "url": "https://github.com/MineSelf2016/biological_agents_survey",
+        "default_branch": "main",
+        "archived": false,
+        "disabled": false,
+        "pushed_at": "2026-11-25T02:42:14Z",
+        "license_spdx": null,
+        "screening_status": "metadata_found",
+        "data_verified": false,
+        "run_verified": false,
+        "commercial_use_verified": false
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "opp_472d2225566ca618:inspect_repository",
+      "opportunity_id": "opp_472d2225566ca618",
+      "kind": "inspect_repository",
+      "status": "blocked_license_unknown",
+      "description_zh": "自动核查仓库许可证、数据入口、依赖、维护状态和试跑条件",
+      "depends_on": []
+    },
+    {
+      "task_id": "opp_472d2225566ca618:validate_demand",
+      "opportunity_id": "opp_472d2225566ca618",
+      "kind": "validate_demand",
+      "status": "pending_automation",
+      "description_zh": "自动整理真实用户问题与替代方案；缺少行为数据时保持需求未验证",
+      "depends_on": []
+    }
+  ]
+}
