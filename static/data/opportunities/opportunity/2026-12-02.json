@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-12-02",
+  "report_section": "opportunity",
+  "source_page": "/opportunity/2026-12/2026-12-02/",
+  "extraction_note": "机器提取不等于科学或商业核验；所有主推需继续查一手来源与真实需求。",
+  "extraction_status": "candidates_extracted",
+  "opportunities": [
+    {
+      "schema_version": 1,
+      "opportunity_id": "opp_e6ac93d1cb74cb2d",
+      "report_date": "2026-12-02",
+      "report_section": "opportunity",
+      "title": "高脂饮食与肝脏老化记忆:代谢健康内容选题",
+      "source_urls": [
+        "https://www.news-medical.net/news/20261201/High-fat-diets-leave-a-lasting-aging-memory-in-liver-cells.aspx"
+      ],
+      "source_verified": false,
+      "state": "needs_claim_check",
+      "state_reason": "已自动找到可核查的论文 DOI；DOI 存在不等于报道关系或医学结论得到验证",
+      "target_user": "** 关注代谢健康、体脂管理、非酒精性脂肪肝或抗衰议题的中文内容消费者;以及已经在运营健康/长寿账号、需要选题素材的内容创作者",
+      "demand_claim": "** 假设——代谢健康内容受众对\"饮食如何影响细胞级老化\"有持续好奇心,且这类选题在小红书/公众号有较高完读率;但当前无中文用户的询价或付费反馈,付费意愿待验证。",
+      "demand_verified": false,
+      "deliverable_hint": "** 一篇公众号/小红书科普文(框架:饮食史 → 细胞层面的老化机制 → 信息整理,不写疗效建议);或一张\"代谢老化关键词对比表\"作为免费引流内容",
+      "suggested_route": "structured_resource",
+      "risk_flags": [
+        "health_claim_review",
+        "commercial_hypothesis"
+      ],
+      "hypotheses": {
+        "success_metric": "** 7 天内该篇内容的收藏数 ≥ 点赞数的 30%,或收到 3 条以上读者的具体问题(收藏/点赞是兴趣信号,不等于付费意愿)",
+        "stop_condition": "** 发布 7 天后收藏 < 20、无读者主动提问,说明这条选题在当前受众中吸引力不足,不继续做同类延伸资料包",
+        "upgrade_path": "** 若内容反馈合格,可整理成\"代谢与细胞老化\"主题资料包(汇集 5-8 篇同类研究报道 + 信息整理)→ 低价发卡站产品 → 社群内定期更新"
+      },
+      "primary_source_candidates": [
+        {
+          "doi": "10.1111/acel.70769",
+          "url": "https://doi.org/10.1111/acel.70769",
+          "title": "High‐Fat Diet–Induced Metabolic Stress Durably Reprograms the Liver Regenerative Compartment Toward a Senescence‐Like State",
+          "work_type": "journal-article",
+          "discovered_from": "https://www.news-medical.net/news/20261201/High-fat-diets-leave-a-lasting-aging-memory-in-liver-cells.aspx",
+          "relationship_verified": false
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "opp_e6ac93d1cb74cb2d:verify_claims",
+      "opportunity_id": "opp_e6ac93d1cb74cb2d",
+      "kind": "verify_claims",
+      "status": "pending_automation",
+      "description_zh": "自动对照一手来源核查研究类型、对象、结论和局限",
+      "depends_on": []
+    },
+    {
+      "task_id": "opp_e6ac93d1cb74cb2d:validate_demand",
+      "opportunity_id": "opp_e6ac93d1cb74cb2d",
+      "kind": "validate_demand",
+      "status": "pending_automation",
+      "description_zh": "自动整理真实用户问题与替代方案；缺少行为数据时保持需求未验证",
+      "depends_on": []
+    }
+  ]
+}
