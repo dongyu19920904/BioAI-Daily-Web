@@ -1,8 +1,8 @@
 ---
 linkTitle: AI生命延续学日报
-title: AI生命延续学日报 2026/12/2
+title: AI生命延续学日报 2026/12/3
 breadcrumbs: false
-next: /en/2026-12/2026-12-02
+next: /en/2026-12/2026-12-03
 description: Daily AI + longevity news and insights, tracking aging biology, rejuvenation,
   biological age, lifespan interventions, and related tools and models.
 cascade:
@@ -11,59 +11,91 @@ cascade:
 ## **Today's Summary**
 
 ```
-Engineered immune cells cleared up to 11 senescent cells in a row in lab dishes, and a small early-stage human pilot study has launched.
-RNA condensates inside cells may stiffen with age and disrupt cell function; researchers have drawn a preliminary link to neurodegenerative diseases.
-The serial-killing data comes from in vitro experiments — effectiveness and safety in the human body remain unverified.
+Huntington's disease gene therapy clears FDA for first-in-human trial, targeting a new approach to slow disease progression.
+Transplant patients on long-term rapamycin show no survival benefit in observational data.
+The rapamycin finding comes from an uncontrolled retrospective observation — confounders not ruled out.
 ```
 
-## **🔥 Top 6 Stories Today**
+## **🔥 Today's Top 8** 🔥
 
-### 1. Living Therapeutic Cells May No Longer Need Deep-Freeze Storage
+### 1. Huntington's Disease Gene Therapy Enters Human Trials for the First Time
 
-Mayo Clinic researchers are involved in a new initiative called CYBORGEL, which aims to keep living therapeutic cells stable at room temperature instead of requiring deep-freeze conditions, [according to News-Medical](https://www.news-medical.net/news/20261202/New-CYBORGEL-initiative-seeks-to-simplify-transport-and-storage-of-living-therapeutic-cells.aspx). Cell therapy is a treatment approach that puts living cells back into the body as the actual "drug," and the cold-chain requirements for transport and storage drive up both cost and complexity. This is still a research direction — specific preservation results and validation data haven't been published yet, so real-world use is still a ways off. 🧊
+Latus Bio has received FDA clearance to begin human trials for a gene therapy targeting MSH3, a DNA repair protein. The root cause of Huntington's is an abnormal CAG repeat sequence in the genome — and it doesn't stop after birth. It keeps expanding inside neurons, and MSH3 is the key protein driving that expansion. Dialing down MSH3 activity could potentially slow disease progression. This marks the first time this approach has made it into humans, with safety and tolerability data still pending. Check out [Longevity.Technology's coverage](https://longevity.technology/news/latus-bio-takes-its-huntingtons-therapy-into-people/) for more on the trial design.
 
-### 2. RNA Droplets Inside Your Cells Get Stiffer as You Age
+![Latus Bio Huntington's Gene Therapy Enters Human Trials](https://longevity.technology/wp-content/uploads/2026/12/latus-bios-huntingtons-gene-therapy-heads-for-the-clinic-revised-hero-1200x800-1-1024x683.png)
 
-Researchers have built models of the structural aging of RNA condensates inside cells, [according to media reports](https://www.news-medical.net/news/20261202/Researchers-model-structural-aging-of-cellular-RNA-condensates.aspx). Think of condensates as tiny, membrane-free "droplets" where molecules cluster together to do their jobs — as these droplets age and stiffen, they may disrupt normal cell function and have been linked to neurodegenerative diseases like Huntington's. This is a modeling-level finding, so specific molecular data and sample details need further verification before anyone can claim a causal link in humans. 🔬
+---
 
-### 3. Immune Aging May Help Explain Breast Cancer Disparities in Younger Black Women
+### 2. Rapamycin Shows No Survival Benefit in Kidney Transplant Patients
 
-Mass General Brigham's cancer institute and Dana-Farber Cancer Institute are collaborating to study immune differences that could help explain why Black women are more likely to develop aggressive breast cancer at a younger age, [according to News-Medical](https://www.news-medical.net/news/20261201/Immune-aging-may-help-explain-breast-cancer-disparities-in-Black-women.aspx). Immune aging — the gradual decline of immune function over time — has historically been studied in older populations, so applying it here is a fresh angle. What's been announced is the research direction; specific immune markers and cohort data aren't out yet, so no conclusions can be drawn. 🧬
+Rapamycin is arguably the most consistent life-extension drug in mice and one of the most-watched longevity candidates out there — but an analysis of twenty years of U.S. kidney transplant registry data found no detectable survival advantage in patients on long-term rapamycin. This is the largest real-world record of long-term human rapamycin exposure to date. It's an uncontrolled retrospective observation, so confounders like baseline patient health can't be ruled out, but the results suggest animal data doesn't translate directly to humans. Head over to [Longevity.Technology's report](https://longevity.technology/news/whither-rapamycin/) for the data source and analysis details.
 
-[![Source image: Immune aging may help explain breast cancer disparities in Black women](https://www.news-medical.net/images/tags/TagImage-1039-45840826385648151818-620x480.jpg)](https://www.news-medical.net/news/20261201/Immune-aging-may-help-explain-breast-cancer-disparities-in-Black-women.aspx)
+[![Source image: Whither rapamycin?](https://longevity.technology/wp-content/uploads/2026/12/whither-rapamycin-centered-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/whither-rapamycin/)
 
-### 4. One Engineered Immune Cell Took Out 11 "Zombie Cells" in a Row in the Lab
+---
 
-Immorta Bio has reported that a single engineered T cell can serially eliminate up to 11 senescent cells in a lab dish, [according to Longevity.Technology](https://longevity.technology/news/immorta-bios-t-cells-kill-up-to-11-zombie-cells-apiece-in-the-lab/). Zombie cells — the ones that stop dividing but refuse to die — keep pumping out pro-inflammatory signals that damage surrounding tissue, and T cells are the immune system's frontline killers. The company says a small human pilot study has already launched, but that serial-killing number comes from in vitro experiments, and in-body effectiveness and safety are still unproven. 💀
+### 3. AI Model Simulates Protein Folding at Quantum-Level Accuracy 🧬
 
-![Immorta Bio's T cells serially clearing senescent cells in the lab](https://longevity.technology/wp-content/uploads/2026/12/Immorta-Bios-T-cells-kill-up-to-11-zombie-cells-apiece-in-the-lab-hero-1200x800-1-1024x683.png)
+PENNe (Physics-Enhanced Neural Network) is a machine-learning interatomic potential model built to predict molecular energies and forces at near-quantum-mechanical accuracy — but at a fraction of the compute cost of actual quantum chemistry calculations. In an unbiased molecular dynamics simulation folding the miniprotein CLN025, PENNe reproduced the experimentally confirmed structure. On interaction energy benchmarks, its error was several times smaller than comparable models, outperforming the reference method (density functional theory ωB97M-V) used by most of its peers. The model has only been tested on systems of around 100,000 atoms, and whether it scales to larger drug-target systems remains to be seen. The [paper index/abstract](https://papers.cool/arxiv/2612.04288) has the full benchmark and training data details.
 
-### 5. New Weight-Loss Drug Preserves Muscle in Mice and Stacks with Semaglutide
+---
 
-D&D Pharmatech's candidate drug DD18 reduced body fat while preserving lean mass in mice, and produced stronger weight-loss results when combined with semaglutide — preclinical findings presented at ObesityWeek 2026, [according to Longevity.Technology](https://longevity.technology/news/dd18-adds-muscle-preserving-angle-to-obesity-treatment/). Muscle preservation is one of the core pain points with current weight-loss drugs, since muscle mass is critical for long-term metabolism and healthy aging. These results are mouse-only for now, and human trials haven't started, so we can't say it'll work the same way in people. 💪
+### 4. Single-Cell Drug Perturbation Model Zo-1 Swaps Pretraining for Retrieval 🔬
 
-![DD18 preclinical study results in mice](https://longevity.technology/wp-content/uploads/2026/12/dd18-adds-muscle-preserving-angle-to-obesity-treatment-hero-1200x800-1-1024x800-1-1024x683.png)
+Zo-1 predicts how cells respond to drug or genetic perturbations — the kind of prediction that's directly useful for screening drug candidates and understanding side-effect mechanisms. Its core idea is "retrieval + rescaling": it uses a kernel function to weight measurements from similar perturbations, then maps the result to the target cell context. The whole fitting process runs on a CPU in under six seconds, with just 520,000 parameters. It leads on 14 out of 16 unseen-perturbation benchmark columns, and beats published foundation models in 86 out of 92 cross-context comparisons. The model and code are publicly available at the [Zo-Labs/zo-1 repository](https://github.com/Zo-Labs/zo-1). Worth noting: all benchmarks are computational evaluations — no wet-lab validation yet. The [paper index/abstract](https://papers.cool/arxiv/2612.04139) has the full methodology.
 
-### 6. Cytonics Read 10 Years of Knee Data Before Designing Its Osteoarthritis Trial
+---
 
-Before launching its experimental knee drug trial, Cytonics first analyzed a nearly 5,000-person, 10-year NIH follow-up dataset to understand exactly how fast untreated knee joints actually deteriorate — then used that to decide who to enroll and what to measure, [according to Longevity.Technology](https://longevity.technology/news/cytonics-reads-10-years-of-knee-data-before-a-trial/). This kind of natural-history data helps separate a drug's actual effect from the disease's normal progression, which is a smart move. The company has completed its core analysis, but the formal trial hasn't finished enrolling patients yet, and the drug itself hasn't been tested in humans. 🦵
+### 5. Glucokinase Activator HMS1005 Clears Early 48-Person Safety Trial 💊
 
-![Cytonics analyzing NIH knee follow-up data to design its trial](https://longevity.technology/wp-content/uploads/2026/12/cytonics-reads-10-years-of-knee-data-before-osteoarthritis-trial-hero-1200x800-1-1024x683.png)
+HMS1005, an oral once-daily drug from Hua Medicine, works by activating glucokinase — the liver and pancreas "glucose sensor" that loses sensitivity in type 2 diabetes, throwing off blood sugar regulation. In a U.S. early-stage trial with 48 participants, HMS1005 showed good tolerability. These are early safety and tolerability results only — no efficacy data yet, and large-scale effectiveness trials haven't started. See [Longevity.Technology's coverage](https://longevity.technology/news/hua-medicines-once-daily-glucose-sensor-drug-passes-early-test/) for the trial design background.
 
-## **🧪 Cutting-Edge Research**
+[![Source image: Hua Medicine's once-daily glucose sensor drug passes early test](https://longevity.technology/wp-content/uploads/2026/12/hua-medicines-once-daily-glucose-sensor-drug-passes-early-test-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/hua-medicines-once-daily-glucose-sensor-drug-passes-early-test/)
 
-### High-Fat Diets May Leave a Lasting "Aging Memory" in Liver Cells
+---
 
-Research suggests that metabolic stress may be linked to liver damage associated with obesity and high-fat diets — including fat accumulation, oxidative stress, mitochondrial dysfunction, and chronic inflammation, [according to News-Medical](https://www.news-medical.net/news/20261201/High-fat-diets-leave-a-lasting-aging-memory-in-liver-cells.aspx). The "aging memory" in the headline refers to the idea that these changes may persist in liver cells even after the stressor is gone. The report only describes the research direction at this point — specific experimental designs, sample data, and recovery outcomes still need verification before anyone can talk about reversing it. 🫀
+### 6. Deep Learning Takes Aim at DNA Methylation in Stem Cells
 
-## **◎ Industry Moves & What They Mean for You**
+According to [News-Medical's report](https://www.news-medical.net/news/20261202/Deep-learning-aims-to-decode-DNA-methylation-in-stem-cells.aspx), a new study applies deep learning to decode DNA methylation patterns in stem cells. DNA methylation is a chemical tag that doesn't change the genetic sequence itself but controls whether genes get switched on — making it a key target in aging and cell reprogramming research. Coverage is at the abstract level; study subjects, sample size, and specific findings need verification.
 
-### Eli Lilly Partners with an AI Antibody Platform in a Deal Worth Up to $1B+
+---
 
-Eli Lilly and Biolojic Design have launched a collaboration worth up to over $1 billion, using Biolojic's AI platform to design "multibodies" — a type of multi-specific antibody where each arm can bind to one of two different targets, letting a single drug act like several across different conditions, [according to GEN](https://www.genengnews.com/topics/drug-discovery/lilly-biolojic-design-launch-up-to-1b-multi-specific-antibody-collaboration/). Biolojic's spinout Aulos claims its candidate imneskibart is the first computationally designed antibody to enter human trials. Most of these capability claims come from the companies themselves, the deal doesn't disclose specific drug counts or targets, and none of this represents an approved product yet. 🤖
+### 7. NIH Grants $1.2M to Predict Fall Risk in Older Adults Using Smartphones 📱
 
-## **❓ Your Questions Answered**
+NIH has funded a new project exploring the use of smartphone sensor data to predict fall risk in older adults, per [News-Medical's report](https://www.news-medical.net/news/20261202/2412M-NIH-grant-supports-new-project-to-predict-falls-in-older-adults-using-smartphones.aspx). Falls are one of the leading causes of ER visits and deaths among older Americans, accounting for over 3 million emergency visits a year. The project is in its early stages — prediction model accuracy and real-world intervention outcome data haven't been published yet.
 
-### DD18 Sounds Great for Losing Fat Without Losing Muscle — Can People Use It Now?
+---
 
-Nope. DD18's results come entirely from mouse preclinical studies that were just presented at an academic conference, [according to Longevity.Technology](https://longevity.technology/news/dd18-adds-muscle-preserving-angle-to-obesity-treatment/). Human safety and efficacy haven't been tested at all, and there's no way to estimate a timeline to market. ⏳
+### 8. What Women With Exceptional Memory in Their Eighties Do Differently 🧠
+
+A cross-sectional study (a single-point-in-time snapshot that can't track cause and effect) enrolled 225 older women who maintained relatively high physical activity levels in middle age. The "superagers" with outstanding cognitive performance in later life engaged in a wider variety of cognitive activities and recalled more diverse types of midlife exercise — particularly flexibility and mind-body practices. The researchers explicitly noted the differences were small and that these leisure habits can't be confirmed as the cause of better cognitive preservation. See [News-Medical's report](https://www.news-medical.net/news/20261202/What-women-with-exceptional-memory-in-their-eighties-do-differently.aspx) for enrollment criteria and analysis methods.
+
+[![Source image: What women with exceptional memory in their eighties do differently](https://www.news-medical.net/images/news/ImageForNews_853339_17962568344299393.jpg)](https://www.news-medical.net/news/20261202/What-women-with-exceptional-memory-in-their-eighties-do-differently.aspx)
+
+---
+
+## **◎ Industry Shifts & What They Mean for You**
+
+### Liver Dialysis Device Dialive Enters China's Hainan Free Trade Zone Pilot
+
+Cytox Lifesciences, a Yaqrit Discovery company, has signed an agreement with Guorun International Medical to bring Dialive into the Boao Lecheng International Medical Tourism Pilot Zone in Hainan. Dialive is an extracorporeal blood purification system designed for acute liver failure — think kidney dialysis, but built around the liver's toxin-clearing function. The Lecheng zone is China's policy sandbox for importing medical devices not yet fully approved domestically, so entry into the zone is not the same as national medical device approval. See [Longevity.Technology's coverage](https://longevity.technology/news/liver-dialysis-device-heads-to-chinas-hainan-zone/) for agreement details.
+
+---
+
+## **⌘ Top Open Source Projects**
+
+### dayoonkwon/BioAge: Biological Age Estimation via Multiple Biomarker Algorithms
+
+The [BioAge repository](https://github.com/dayoonkwon/BioAge) provides several blood biomarker-based biological age estimation algorithms, well-suited for researchers with a bioinformatics background who want to compare results across different methods. Biological age estimates your body's actual aging state from blood or physiological markers — distinct from chronological age and a standard tool in longevity research. The repo has 198 stars, was last active on 2026-12-03, and has algorithm documentation in the README. No online demo or data upload feature is mentioned; check the repository docs for runtime environment and dependency requirements.
+
+### sisinflab/STABLE-BAG: SHAP-Based Brain Age Gap Decomposition Framework
+
+The [STABLE-BAG repository](https://github.com/sisinflab/STABLE-BAG) provides a stability-aware framework that uses SHAP values (a method for explaining each feature's contribution to a machine learning model's prediction) to decompose the "brain age gap" — the difference between a model's estimated brain age and actual chronological age. The tool is aimed at researchers trying to understand which features most consistently influence brain age estimation. Last active 2026-12-03, currently at 2 stars — an early-stage project. No visualization interface or example dataset is mentioned in the description.
+
+---
+
+## **❓ Related Questions**
+
+### Rapamycin Works in Mice — So Why Doesn't the Human Data Show the Same? 🤔
+
+The conditions between mouse studies and this human dataset are very different. Transplant patients take rapamycin to suppress immune rejection, so the dosing, duration, and baseline health profile are nothing like an anti-aging scenario. On top of that, registry data has no control group, and patient disease severity can skew the analysis. What this data shows is "no survival benefit in this specific population of transplant patients" — not "rapamycin doesn't work for healthy people trying to slow aging." Those are two separate questions that need purpose-built controlled trials to answer. See [Longevity.Technology's report](https://longevity.technology/news/whither-rapamycin/) for the specific limitations of the data source.
