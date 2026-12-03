@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-12-03",
+  "report_section": "opportunity",
+  "source_page": "/opportunity/2026-12/2026-12-03/",
+  "extraction_note": "机器提取不等于科学或商业核验；所有主推需继续查一手来源与真实需求。",
+  "extraction_status": "candidates_extracted",
+  "opportunities": [
+    {
+      "schema_version": 1,
+      "opportunity_id": "opp_15a1a2cb3e2e8c59",
+      "report_date": "2026-12-03",
+      "report_section": "opportunity",
+      "title": "雷帕霉素 20 年数据:用负面证据做一篇“长寿社群最热争议药物”深度内容",
+      "source_urls": [
+        "https://longevity.technology/news/whither-rapamycin/"
+      ],
+      "source_verified": false,
+      "state": "needs_primary_source",
+      "state_reason": "已提取报道链接；尚未核验一手论文、试验或项目来源",
+      "target_user": "** 关注长寿/抗衰的中文内容消费者、在微信群或小红书讨论雷帕霉素自我实验的人、AI 健康账号的粉丝;付费意愿待验证,这类人以免费内容消费为主,但争议选题的阅读完成率和分享率通常较高,可作为涨粉验证",
+      "demand_claim": "** 假设需求:长寿社群里有大量人在讨论雷帕霉素是否值得尝试,负面数据出现后会产生困惑和信息需求。付费意愿待验证,建议先用免费内容测转化",
+      "demand_verified": false,
+      "deliverable_hint": "** 一篇 1200 字以内的公众号/小红书解读文;核心结构:雷帕霉素是什么 → 动物证据很强 → 移植患者 20 年数据没看到生存获益 → 为什么不能直接外推到抗衰 → 现有证据阶段在哪里",
+      "suggested_route": "content",
+      "risk_flags": [
+        "health_claim_review",
+        "commercial_hypothesis"
+      ],
+      "hypotheses": {
+        "success_metric": "** 7 天内阅读量超过账号近 5 篇均值的 1.5 倍,或收到 3 条以上实质性追问/转发;任意一条满足即继续投入",
+        "stop_condition": "** 7 天内阅读量低于账号均值且无追问,说明这个鱼塘目前对此话题冷感,停止在该渠道继续投入雷帕霉素方向",
+        "upgrade_path": "** 阅读量达标后可做“长寿药物证据分级清单”资料包(免费版 → 付费完整版),或在社群里做一次问答直播"
+      },
+      "primary_source_candidates": []
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "opp_15a1a2cb3e2e8c59:discover_primary_source",
+      "opportunity_id": "opp_15a1a2cb3e2e8c59",
+      "kind": "discover_primary_source",
+      "status": "pending_automation",
+      "description_zh": "自动继续检索一手论文、试验或机构来源",
+      "depends_on": []
+    },
+    {
+      "task_id": "opp_15a1a2cb3e2e8c59:validate_demand",
+      "opportunity_id": "opp_15a1a2cb3e2e8c59",
+      "kind": "validate_demand",
+      "status": "pending_automation",
+      "description_zh": "自动整理真实用户问题与替代方案；缺少行为数据时保持需求未验证",
+      "depends_on": []
+    }
+  ]
+}
