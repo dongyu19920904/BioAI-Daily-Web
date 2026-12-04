@@ -1,9 +1,9 @@
 ---
 linkTitle: AI生命延续学日报
-title: 'AI生命延续学日报 2026/12/3'
+title: 'AI生命延续学日报 2026/12/4'
 breadcrumbs: false
-next: /2026-12/2026-12-03
-description: '2026-12-03 AI生命延续学日报：亨廷顿病基因疗法首次在人体开始试验；雷帕霉素在肾移植患者中未见生存获益；AI 模型以量子力学精度模拟蛋白质折叠。聚焦来源、证据阶段和实际应用距离。'
+next: /2026-12/2026-12-04
+description: '2026-12-04 AI生命延续学日报：停药三个月血糖改善仍在，口服药 balomenib 小型试验报告持续效果；狗与人的衰老生物通路高度相似，三种干预共同抑制免疫衰老；AI 从肠癌切片预测基因突变状态，不依赖图像深层特征仍达竞争水平。聚焦来源、证据阶段和实际应用距离。'
 cascade:
   type: docs
 ---
@@ -11,91 +11,89 @@ cascade:
 ## **今日摘要**
 
 ```
-亨廷顿病基因疗法首次获批进入人体试验，瞄准延缓病情的新思路。
-长期服用雷帕霉素的移植患者在观察性数据中未见生存获益。
-雷帕霉素结论来自无对照回顾性观察，混杂因素未排除。
+一种口服糖尿病药物在小型试验中显示，停药三个月后血糖改善仍持续。
+狗与人的衰老基因通路高度重叠，三种不同干预在小样本动物研究中指向共同机制。
+两项结果均来自样本量极小的早期研究，能否推及人类尚待更大规模试验验证。
 ```
 
-## **🔥 今日焦点 TOP 8**
+## **🔥 今日焦点 TOP 9**
 
-### 1. 亨廷顿病基因疗法首次在人体开始试验
+### 1. 停药三个月血糖改善仍在，口服药 balomenib 小型试验报告持续效果
 
-Latus Bio 的基因疗法获 FDA 许可进入人体试验，靶点是一种名为 MSH3 的 DNA 修复蛋白。亨廷顿病的致病根源是基因里一段异常重复序列（CAG 重复），这段序列不会在出生后停止——它在神经细胞里持续变长，而 MSH3 正是推动这种"持续延伸"的关键蛋白，降低它的活性有望减缓病情进展。这是首次将这一思路带入人体，安全性和耐受性数据尚未公布，据 [Longevity.Technology 的报道](https://longevity.technology/news/latus-bio-takes-its-huntingtons-therapy-into-people/)可进一步了解试验设计。
+据 [Longevity.Technology 的报道](https://longevity.technology/news/clywedogs-diabetes-pill-keeps-working-after-the-dosing-stops/)，Clywedog 公司开发的口服药 balomenib 在一项小型试验中显示，受试者停止服药三个月后，血糖相关指标仍好于安慰剂组。大多数糖尿病药物需要每天服用才能维持效果，一旦停药血糖便回升，balomenib 若能在更大规模试验中重复这一发现，将代表一类不同的作用机制。目前这只是一项小型试验结果，样本量和具体人数来源中未披露，能否推广到更广泛人群还需更大规模研究验证。
 
-![Latus Bio 亨廷顿病基因疗法进入人体试验](https://longevity.technology/wp-content/uploads/2026/12/latus-bios-huntingtons-gene-therapy-heads-for-the-clinic-revised-hero-1200x800-1-1024x683.png)
+[![来源配图：Clywedog’s diabetes pill keeps working after the dosing stops](https://longevity.technology/wp-content/uploads/2026/12/clywedog-diabetes-pill-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/clywedogs-diabetes-pill-keeps-working-after-the-dosing-stops/)
 
----
+### 2. 狗与人的衰老生物通路高度相似，三种干预共同抑制免疫衰老
 
-### 2. 雷帕霉素在肾移植患者中未见生存获益
+据 [Lifespan.io 的报道](https://lifespan.io/dogs-and-people-age-in-similar-ways/)，研究人员对 18 只退役警犬分别给予干细胞（cMSC）、NMN（一种 NAD⁺前体，帮助细胞维持能量代谢）和雷帕霉素三种不同干预，尽管作用方式各异，三组共同影响了 106 个基因，研究者将其归纳为"基础抗衰老通路"，核心共同点是抑制免疫衰老——即免疫系统随年龄功能下降的过程。研究还发现这些基因在狗与人之间的保守程度高于小鼠与人，支持伴侣犬作为衰老研究模型的价值。这项研究没有对照组且动物数量少，结果只能作为初步信号，不能直接推论对人体有同等效果。
 
-雷帕霉素（rapamycin）在小鼠实验中是迄今最稳定的延寿药物，也是长寿领域最受关注的候选"抗衰药"，但来自美国二十年肾移植登记数据的分析显示，长期服用雷帕霉素的移植患者未检测到生存优势。这是人类长期暴露于雷帕霉素规模最大的真实世界记录，属于无对照的回顾性观察，无法排除患者基础病情等混杂因素的影响，但结果提示动物数据不能直接推演到人体。据 [Longevity.Technology 的报道](https://longevity.technology/news/whither-rapamycin/)可了解数据来源与分析细节。
+![Canine Intervention Effects](https://lifespan.io/wp-content/uploads/2026/12/Canine-Intervention-Effects.jpg)
 
-[![来源配图：Whither rapamycin?](https://longevity.technology/wp-content/uploads/2026/12/whither-rapamycin-centered-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/whither-rapamycin/)
+### 3. AI 从肠癌切片预测基因突变状态，不依赖图像深层特征仍达竞争水平
 
----
+[论文索引/摘要](https://papers.cool/arxiv/2612.06177)介绍了 ExCellRep，一个用于预测结直肠癌分子标志物的模型。微卫星不稳定性（MSI）和 BRAF、KRAS 基因突变状态决定化疗和靶向治疗方案，传统检测需要分子实验室。ExCellRep 的特别之处在于，它不使用高维图像嵌入，而是用细胞的类型、大小、周围组织构成等"可命名属性"来描述每个细胞核，再通过图神经网络做整张切片的预测。在三个结直肠癌数据集上，MSI 预测的 AUROC（衡量分类准确性的指标，1 为满分）分别为 0.906、0.824 和 0.850，与基于病理大模型的方法持平，在其中一个数据集上更高。可解释的输入使研究者能直接测试"删除某类细胞后预测如何变化"，这是黑箱模型难以做到的。研究为预印本阶段，临床替代分子检测尚待前瞻性验证。
 
-### 3. AI 模型以量子力学精度模拟蛋白质折叠
+### 4. AI 编码智能体用传统计算方法折叠蛋白质结构，接近 AlphaFold 3 但有明显短板
 
-PENNe（Physics-Enhanced Neural Network，物理增强神经网络）是一种机器学习原子间势能模型，目标是用远低于量子化学计算的算力，以接近量子力学的精度预测分子间的能量和作用力。在折叠微型蛋白 CLN025 的无偏分子动力学模拟中，PENNe 还原出了实验确认的结构；在相互作用能量基准测试中，其误差比其他同类模型小数倍，精度超过了多数同类模型所用的参考方法（密度泛函理论 ωB97M-V）。模型目前只在约 10 万原子规模的系统上测试，能否适用于更大的药物靶标体系尚待验证，[论文索引/摘要](https://papers.cool/arxiv/2612.04288)提供了基准测试和训练数据的详情。
+[Dream-Folding-Bench 论文](https://papers.cool/arxiv/2612.05675)评测了 12 个来自 Google、OpenAI 和 Anthropic 的前沿编码智能体，任务是在不调用神经网络的条件下，从氨基酸序列预测蛋白质的三维结构。评测指标 GDT\_TS 衡量预测结构与真实结构的吻合程度（满分 100）。最佳智能体 Fable 5.2 在可访问序列数据库的"开卷"条件下得分 56.9，在无数据库的"闭卷"条件下仅 24.1；对于有近似已知结构可参考的目标，智能体接近 AlphaFold 3，但遇到没有模板的新颖蛋白质，平均得分不到 AlphaFold 3 的一半。这说明通用编码智能体目前能利用已有知识，但在真正需要从头预测结构时仍有较大差距。
 
----
+### 5. 50 岁时血液干细胞中约半数线粒体基因组可能携带突变
 
-### 4. 单细胞药物扰动预测模型 Zo-1 以检索替代预训练
+据 [News-Medical 的报道](https://www.news-medical.net/news/20261203/By-age-50-half-the-mitochondrial-genomes-in-your-blood-stem-cells-could-carry-mutations.aspx)，研究人员发现线粒体 DNA（细胞"能量工厂"线粒体自带的遗传物质，独立于细胞核 DNA）的突变在人一生中持续积累，在血液干细胞中，到 50 岁时约半数线粒体基因组可能已携带突变。自然选择对这些突变的态度随频率变化：突变比例低时会被保留，比例升高后则受到抑制。这一发现同时揭示，随机的突变频率波动会干扰用线粒体 DNA 追踪细胞谱系的可靠性。来源为摘要级，具体样本规模和研究设计待核查。
 
-Zo-1 是一个预测细胞对药物或基因干预后如何响应的模型——这类预测对筛选候选药物、理解副作用机制有直接价值。它的核心思路是"检索+重缩放"：用核函数对已测量过的相似扰动加权，再将结果映射到目标细胞背景，整个拟合过程在 CPU 上六秒内完成，参数量仅 52 万。在 16 项未见扰动的基准列中领先 14 项，在与已发布基础模型的 92 组跨背景对比中胜出 86 组。模型和代码已公开，可在 [Zo-Labs/zo-1 仓库](https://github.com/Zo-Labs/zo-1)查看使用方式；基准测试均为计算评估，尚未经过实验室湿实验验证，[论文索引/摘要](https://papers.cool/arxiv/2612.04139)有详细方法说明。
+[![来源配图：By age 50, half the mitochondrial genomes in your blood stem cells could carry mutations](https://www.news-medical.net/images/news/ImageForNews_853497_17963376783934131.jpg)](https://www.news-medical.net/news/20261203/By-age-50-half-the-mitochondrial-genomes-in-your-blood-stem-cells-could-carry-mutations.aspx)
 
----
+### 6. 肠道细菌代谢物保护造血干细胞免于白血病，同时加速其衰老
 
-### 5. 葡萄糖激酶激活剂 HMS1005 完成 48 人早期安全性试验
+据 [News-Medical 的报道](https://www.news-medical.net/news/20261203/Gut-bacterial-metabolite-protects-blood-stem-cells-from-leukemia-while-accelerating-aging.aspx)，金泽大学等机构在《Stem Cell Reports》发表研究，发现肠道细菌产生的一种代谢物存在生物权衡：它能保护造血干细胞（负责持续生产血液和免疫细胞的"母细胞"）不发展为白血病，但同时会加速这些干细胞自身的衰老。这类权衡提示，单纯抑制某条抗衰老通路可能在其他维度付出代价。来源为摘要级，具体机制和实验模型待核查。
 
-华领医药的 HMS1005 是一种每日一次的口服药，作用原理是激活肝脏和胰腺中的"葡萄糖传感器"——葡萄糖激酶（glucokinase），这个传感器在 2 型糖尿病患者中灵敏度下降，导致血糖调节失常。在 48 名受试者参与的美国早期试验中，HMS1005 耐受性良好。这是安全性和耐受性阶段的初步结果，尚无疗效数据，大规模有效性试验尚未开始，据 [Longevity.Technology 的报道](https://longevity.technology/news/hua-medicines-once-daily-glucose-sensor-drug-passes-early-test/)可了解试验设计背景。
+### 7. 泛癌症基因表达分类框架，梯度归因找回已知组织来源标志物
 
-[![来源配图：Hua Medicine’s once-daily glucose sensor drug passes early test](https://longevity.technology/wp-content/uploads/2026/12/hua-medicines-once-daily-glucose-sensor-drug-passes-early-test-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/hua-medicines-once-daily-glucose-sensor-drug-passes-early-test/)
+[论文索引/摘要](https://papers.cool/arxiv/2612.05830)报告了一个在 TCGA 数据集上训练的卷积注意力模型，使用全部 60,660 个基因的 RNA 测序特征对 33 种肿瘤类型分类，测试准确率达 93.1%。通过梯度×输入归因方法，模型识别出 KLK3（前列腺标志物）、ALB（肝脏标志物）等已知的组织来源基因，支持归因结果具有生物学意义而非仅靠表达量高低。这类可解释框架的价值在于能检验模型"依据什么做出诊断"，而不只是报告准确率数字。研究为预印本阶段，临床诊断应用尚待独立验证。
 
----
+### 8. 手机认知测试项目启动，追踪中年人认知波动以早期识别痴呆风险
 
-### 6. 深度学习用于干细胞 DNA 甲基化解读
+据 [News-Medical 的报道](https://www.news-medical.net/news/20261203/New-2416-million-project-uses-smartphone-tests-to-track-midlife-cognition.aspx)，宾州州立大学、爱因斯坦医学院和威斯康星大学麦迪逊分校共同领衔一项 1600 万美元的多校合作研究，将开发针对中年人的简短手机端认知测试，目标是区分阿尔茨海默症等痴呆的早期变化与正常的日常认知起伏。该项目目前处于开发和研究设计阶段，来源为摘要级，测试工具有效性尚待后续数据验证。
 
-据 [News-Medical 的报道](https://www.news-medical.net/news/20261202/Deep-learning-aims-to-decode-DNA-methylation-in-stem-cells.aspx)，一项研究将深度学习用于解读干细胞中的 DNA 甲基化模式。DNA 甲基化是一种不改变基因序列、但影响基因是否被"开启"的化学标记，在衰老和细胞编程研究中是重要的分析对象。素材为摘要级，研究对象、样本规模和具体发现待核查。
+[![来源配图：New $16 million project uses smartphone tests to track midlife cognition](https://www.news-medical.net/images/tags/TagImage-1241-45296008423622681466-620x480.jpg)](https://www.news-medical.net/news/20261203/New-2416-million-project-uses-smartphone-tests-to-track-midlife-cognition.aspx)
 
----
+### 9. fMRI 脑年龄估计模型可跨不同脑区分辨率迁移，预测误差与年龄相关
 
-### 7. NIH 拨款 120 万美元用手机预测老年人跌倒风险
-
-据 [News-Medical 的报道](https://www.news-medical.net/news/20261202/2412M-NIH-grant-supports-new-project-to-predict-falls-in-older-adults-using-smartphones.aspx)，美国国立卫生研究院（NIH）资助一个新项目，探索用智能手机传感器数据预测老年人跌倒风险。跌倒是美国老年人急诊和死亡的主要原因之一，每年造成逾 300 万次急诊就诊。项目处于启动阶段，预测模型的准确性和实际干预效果数据尚未公布。
+[论文索引/摘要](https://papers.cool/arxiv/2612.04584)介绍了一类称为时空协方差神经网络（STVNN）的模型，用于分析功能磁共振成像（fMRI）数据——即通过血氧水平变化反映脑区活动的脑成像技术。该模型的参数数量不随脑区数量变化，因此可以在一种脑区分辨率下训练后，直接迁移到其他分辨率而无需重新训练。在 Human Connectome Project 的静息态 fMRI 数据中，模型预测误差与年龄的关联在不同分辨率下保持稳定，研究者据此提出其误差可作为候选生物年龄指标。脑年龄估算值与实际年龄的差值属于统计估算，不能直接解读为个人大脑已加速老化；该结果为预印本，尚待同行评审。
 
 ---
 
-### 8. 八十岁仍保持超强记忆的女性有哪些不同
+## **⚡ 产品与功能更新**
 
-一项横断面研究（即某一时间点的快照观察，不能追踪因果变化）纳入 225 名中年时保持较高体力活动水平的老年女性，其中认知能力突出的"超级老人"在晚年从事的认知活动种类更多，回忆中年时的运动类型也更多样，尤其集中在柔韧性和身心运动上。研究者明确指出差异较小，且无法确认这些休闲习惯是否是认知保持良好的原因，据 [News-Medical 的报道](https://www.news-medical.net/news/20261202/What-women-with-exceptional-memory-in-their-eighties-do-differently.aspx)可查阅纳入标准和分析方法。
+### 日本诊所用干电极头戴设备同时采集六人脑电波
 
-[![来源配图：What women with exceptional memory in their eighties do differently](https://www.news-medical.net/images/news/ImageForNews_853339_17962568344299393.jpg)](https://www.news-medical.net/news/20261202/What-women-with-exceptional-memory-in-their-eighties-do-differently.aspx)
+据 [Longevity.Technology 的报道](https://longevity.technology/news/japan-clinic-records-up-to-six-brains-at-once/)，一家日本诊所使用干电极脑电图（EEG）头戴设备，累计完成约 560 次脑波采集，每人准备时间降至 5 至 10 分钟，且最多可同时为六名参与者记录脑电信号。传统脑电图需要隔音室、专业人员和在每个头皮位置涂抹导电胶，干电极设备省去了这一步骤，降低了临床和研究场景的使用门槛。报道未披露设备品牌、采集数据用于何种具体分析，以及信号质量与湿电极的对比数据。
 
 ---
 
-## **◎ 行业变化与个人影响**
+## **🧪 前沿研究**
 
-### 肝脏透析设备 Dialive 进入中国海南自贸区试点
+### 衰老令大脑蛋白质生产和代谢发生广泛变化
 
-Yaqrit Discovery 旗下 Cytox Lifesciences 与国润国际医疗签署协议，将 Dialive 引入海南博鳌乐城国际医疗旅游先行区。Dialive 是一套专为急性肝衰竭设计的体外血液净化系统，原理类似肾透析，但针对肝脏的毒素清除功能。乐城先行区是中国用于引进尚未在境内全面获批的医疗设备的政策试点区域，进入该区不等于全国范围内的医疗器械批准。据 [Longevity.Technology 的报道](https://longevity.technology/news/liver-dialysis-device-heads-to-chinas-hainan-zone/)可了解协议细节。
+据 [News-Medical 的报道](https://www.news-medical.net/news/20261203/Brain-aging-triggers-widespread-changes-in-protein-production-and-metabolism.aspx)，梅奥诊所研究人员在《Neuron》发表研究，使用临床前模型（即动物实验）发现年龄会影响大脑整体的蛋白质变化模式。来源为摘要级，具体动物物种、样本量和关键量化结果待查阅原文核对，动物实验结果不能直接推论对人脑同样成立。
+
+### 血液生物标志物估算生物年龄的机器学习模型系统综述发表
+
+[europepmc 收录的这篇同行评审论文](https://europepmc.org/article/MED/43123756)对利用常规血液检测指标估算生物年龄（即身体实际衰老程度，有别于出生年龄）的机器学习模型进行了系统综述和质量评估。生物年龄时钟是衰老研究的核心工具之一，系统综述能帮助研究者判断现有模型的可靠性和方法差异。具体纳入研究数量、主要质量问题和结论待阅读原文。
 
 ---
 
 ## **⌘ 开源 TOP 项目**
 
-### dayoonkwon/BioAge：用多种生物标志物算法计算生物年龄
+### ismailtatli/BrainAge-XAI：用结构脑 MRI 估算大脑年龄并生成可解释报告
 
-[BioAge 仓库](https://github.com/dayoonkwon/BioAge)提供多套基于血液生物标志物的生物年龄估算算法，适合有生物信息学基础、希望对比不同算法结果的研究者。生物年龄是通过血液或其他生理指标估算的"身体实际老化程度"，与出生年龄不同，是衰老研究中的常用评估工具。仓库有 198 颗星，最近活跃于 2026-12-03，README 中有算法说明；输入未提供在线试用或数据上传功能的说明，具体运行环境和依赖条件需查阅仓库文档。
-
-### sisinflab/STABLE-BAG：基于 SHAP 的脑年龄差分解框架
-
-[STABLE-BAG 仓库](https://github.com/sisinflab/STABLE-BAG)提供一个稳定性感知框架，用 SHAP 值（一种解释机器学习模型预测贡献的方法）分解"脑年龄差"——即模型估算的大脑年龄与实际年龄之间的差值。该工具面向研究者，用于理解哪些特征对脑年龄估算结果的影响最稳定。仓库最近活跃于 2026-12-03，目前 2 颗星，属早期阶段项目，输入未提供可视化界面或示例数据集的说明。
+[BrainAge-XAI 仓库](https://github.com/ismailtatli/BrainAge-XAI)提供了一套基于结构 MRI 图像（即常规磁共振扫描）估算大脑年龄的深度学习工具，采用多视图学习和可解释 AI（XAI）技术，能够校正年龄偏差并输出个人研究报告。大脑年龄估算值与实际年龄的差值是衰老研究中的常用指标，可解释性设计让研究者能追溯模型关注了哪些脑区特征。该工具面向神经科学研究者，仓库描述提到用于"个人研究报告"，许可证和运行环境要求需查阅 README 确认；大脑年龄估算属于统计指标，不能用于个人临床诊断。
 
 ---
 
 ## **❓ 相关问题**
 
-### 雷帕霉素在小鼠中有效，为什么在人体数据里看不到同样结果？
+### balomenib 停药后效果持续，是否意味着它改变了糖尿病的根本病因？
 
-小鼠实验与这份人体数据的条件差别很大：移植患者服用雷帕霉素的目的是抑制免疫排斥，剂量、疗程和基础健康状况都与"抗衰"场景不同，且登记数据没有对照组，患者病情轻重会影响分析结果。这份数据说明的是"在移植患者这一特定人群中未见生存获益"，而不是"雷帕霉素对健康人抗衰无效"。两个问题需要专门设计的对照试验才能分开回答，可参考 [Longevity.Technology 的报道](https://longevity.technology/news/whither-rapamycin/)了解数据来源的具体限制。
+目前不能得出这个结论。据 [Longevity.Technology 的报道](https://longevity.technology/news/clywedogs-diabetes-pill-keeps-working-after-the-dosing-stops/)，试验只观察到停药三个月后血糖标志物仍好于安慰剂，这说明效果持续时间较长，但具体机制来源中未说明。持续效果可能源于多种原因，不一定代表疾病根本改变。这是小型试验的初步结果，样本规模待核查，结论需要更大规模研究验证。
