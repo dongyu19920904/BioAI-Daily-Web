@@ -1,9 +1,9 @@
 ---
 linkTitle: AI生命延续学日报
-title: 'AI生命延续学日报 2026/12/4'
+title: 'AI生命延续学日报 2026/12/5'
 breadcrumbs: false
-next: /2026-12/2026-12-04
-description: '2026-12-04 AI生命延续学日报：停药三个月血糖改善仍在，口服药 balomenib 小型试验报告持续效果；狗与人的衰老生物通路高度相似，三种干预共同抑制免疫衰老；AI 从肠癌切片预测基因突变状态，不依赖图像深层特征仍达竞争水平。聚焦来源、证据阶段和实际应用距离。'
+next: /2026-12/2026-12-05
+description: '2026-12-05 AI生命延续学日报：鼻腔递送 mRNA 在小鼠中逆转了老龄认知衰退；运动产生的细胞外囊泡是记忆保护信号的载体；运动让小鼠迷走神经"放电"更快，乳酸可能是信号中间体。聚焦来源、证据阶段和实际应用距离。'
 cascade:
   type: docs
 ---
@@ -11,89 +11,71 @@ cascade:
 ## **今日摘要**
 
 ```
-一种口服糖尿病药物在小型试验中显示，停药三个月后血糖改善仍持续。
-狗与人的衰老基因通路高度重叠，三种不同干预在小样本动物研究中指向共同机制。
-两项结果均来自样本量极小的早期研究，能否推及人类尚待更大规模试验验证。
+鼻腔递送信使核糖核酸在小鼠中恢复了老龄认知，但尚未在人体中验证。
+运动可能通过血液中的微小囊泡将肌肉信号传递到大脑，起到记忆保护作用。
+认知恢复结果仅来自小鼠实验，血脑屏障差异和长期安全性均未经人体验证。
 ```
 
-## **🔥 今日焦点 TOP 9**
+## **🔥 今日焦点 TOP 7**
 
-### 1. 停药三个月血糖改善仍在，口服药 balomenib 小型试验报告持续效果
+### 1. 鼻腔递送 mRNA 在小鼠中逆转了老龄认知衰退
 
-据 [Longevity.Technology 的报道](https://longevity.technology/news/clywedogs-diabetes-pill-keeps-working-after-the-dosing-stops/)，Clywedog 公司开发的口服药 balomenib 在一项小型试验中显示，受试者停止服药三个月后，血糖相关指标仍好于安慰剂组。大多数糖尿病药物需要每天服用才能维持效果，一旦停药血糖便回升，balomenib 若能在更大规模试验中重复这一发现，将代表一类不同的作用机制。目前这只是一项小型试验结果，样本量和具体人数来源中未披露，能否推广到更广泛人群还需更大规模研究验证。
+悉尼大学团队将编码 BDNF（一种支持神经元存活和新生的蛋白质）的 mRNA 包裹进脂质纳米颗粒，直接注入小鼠鼻腔，让鼻腔内壁细胞自行生产 BDNF 并向大脑输送。在自然老龄（18 月龄）小鼠中，每周一次、连续四周给药后，动物在新物体识别、工作记忆和空间记忆三项测试中的表现恢复至三月龄年轻对照组水平；海马区（与记忆形成密切相关的脑区）新生神经元数量达到老龄对照组的 2.4 倍。在携带五个阿尔茨海默症突变基因的模型鼠中，治疗从病理出现但认知症状尚未发生时开始，治疗期间的记忆测试成绩与同龄健康鼠相近，但大脑中的淀粉样斑块负担并无改变。这些结果仅来自小鼠实验，血脑屏障差异和长期安全性均未在人体中验证，详见 [Lifespan.io 的报道](https://lifespan.io/nasal-mrna-improves-cognition-in-aging-and-alzheimers-mice/)。
 
-[![来源配图：Clywedog’s diabetes pill keeps working after the dosing stops](https://longevity.technology/wp-content/uploads/2026/12/clywedog-diabetes-pill-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/clywedogs-diabetes-pill-keeps-working-after-the-dosing-stops/)
-
-### 2. 狗与人的衰老生物通路高度相似，三种干预共同抑制免疫衰老
-
-据 [Lifespan.io 的报道](https://lifespan.io/dogs-and-people-age-in-similar-ways/)，研究人员对 18 只退役警犬分别给予干细胞（cMSC）、NMN（一种 NAD⁺前体，帮助细胞维持能量代谢）和雷帕霉素三种不同干预，尽管作用方式各异，三组共同影响了 106 个基因，研究者将其归纳为"基础抗衰老通路"，核心共同点是抑制免疫衰老——即免疫系统随年龄功能下降的过程。研究还发现这些基因在狗与人之间的保守程度高于小鼠与人，支持伴侣犬作为衰老研究模型的价值。这项研究没有对照组且动物数量少，结果只能作为初步信号，不能直接推论对人体有同等效果。
-
-![Canine Intervention Effects](https://lifespan.io/wp-content/uploads/2026/12/Canine-Intervention-Effects.jpg)
-
-### 3. AI 从肠癌切片预测基因突变状态，不依赖图像深层特征仍达竞争水平
-
-[论文索引/摘要](https://papers.cool/arxiv/2612.06177)介绍了 ExCellRep，一个用于预测结直肠癌分子标志物的模型。微卫星不稳定性（MSI）和 BRAF、KRAS 基因突变状态决定化疗和靶向治疗方案，传统检测需要分子实验室。ExCellRep 的特别之处在于，它不使用高维图像嵌入，而是用细胞的类型、大小、周围组织构成等"可命名属性"来描述每个细胞核，再通过图神经网络做整张切片的预测。在三个结直肠癌数据集上，MSI 预测的 AUROC（衡量分类准确性的指标，1 为满分）分别为 0.906、0.824 和 0.850，与基于病理大模型的方法持平，在其中一个数据集上更高。可解释的输入使研究者能直接测试"删除某类细胞后预测如何变化"，这是黑箱模型难以做到的。研究为预印本阶段，临床替代分子检测尚待前瞻性验证。
-
-### 4. AI 编码智能体用传统计算方法折叠蛋白质结构，接近 AlphaFold 3 但有明显短板
-
-[Dream-Folding-Bench 论文](https://papers.cool/arxiv/2612.05675)评测了 12 个来自 Google、OpenAI 和 Anthropic 的前沿编码智能体，任务是在不调用神经网络的条件下，从氨基酸序列预测蛋白质的三维结构。评测指标 GDT\_TS 衡量预测结构与真实结构的吻合程度（满分 100）。最佳智能体 Fable 5.2 在可访问序列数据库的"开卷"条件下得分 56.9，在无数据库的"闭卷"条件下仅 24.1；对于有近似已知结构可参考的目标，智能体接近 AlphaFold 3，但遇到没有模板的新颖蛋白质，平均得分不到 AlphaFold 3 的一半。这说明通用编码智能体目前能利用已有知识，但在真正需要从头预测结构时仍有较大差距。
-
-### 5. 50 岁时血液干细胞中约半数线粒体基因组可能携带突变
-
-据 [News-Medical 的报道](https://www.news-medical.net/news/20261203/By-age-50-half-the-mitochondrial-genomes-in-your-blood-stem-cells-could-carry-mutations.aspx)，研究人员发现线粒体 DNA（细胞"能量工厂"线粒体自带的遗传物质，独立于细胞核 DNA）的突变在人一生中持续积累，在血液干细胞中，到 50 岁时约半数线粒体基因组可能已携带突变。自然选择对这些突变的态度随频率变化：突变比例低时会被保留，比例升高后则受到抑制。这一发现同时揭示，随机的突变频率波动会干扰用线粒体 DNA 追踪细胞谱系的可靠性。来源为摘要级，具体样本规模和研究设计待核查。
-
-[![来源配图：By age 50, half the mitochondrial genomes in your blood stem cells could carry mutations](https://www.news-medical.net/images/news/ImageForNews_853497_17963376783934131.jpg)](https://www.news-medical.net/news/20261203/By-age-50-half-the-mitochondrial-genomes-in-your-blood-stem-cells-could-carry-mutations.aspx)
-
-### 6. 肠道细菌代谢物保护造血干细胞免于白血病，同时加速其衰老
-
-据 [News-Medical 的报道](https://www.news-medical.net/news/20261203/Gut-bacterial-metabolite-protects-blood-stem-cells-from-leukemia-while-accelerating-aging.aspx)，金泽大学等机构在《Stem Cell Reports》发表研究，发现肠道细菌产生的一种代谢物存在生物权衡：它能保护造血干细胞（负责持续生产血液和免疫细胞的"母细胞"）不发展为白血病，但同时会加速这些干细胞自身的衰老。这类权衡提示，单纯抑制某条抗衰老通路可能在其他维度付出代价。来源为摘要级，具体机制和实验模型待核查。
-
-### 7. 泛癌症基因表达分类框架，梯度归因找回已知组织来源标志物
-
-[论文索引/摘要](https://papers.cool/arxiv/2612.05830)报告了一个在 TCGA 数据集上训练的卷积注意力模型，使用全部 60,660 个基因的 RNA 测序特征对 33 种肿瘤类型分类，测试准确率达 93.1%。通过梯度×输入归因方法，模型识别出 KLK3（前列腺标志物）、ALB（肝脏标志物）等已知的组织来源基因，支持归因结果具有生物学意义而非仅靠表达量高低。这类可解释框架的价值在于能检验模型"依据什么做出诊断"，而不只是报告准确率数字。研究为预印本阶段，临床诊断应用尚待独立验证。
-
-### 8. 手机认知测试项目启动，追踪中年人认知波动以早期识别痴呆风险
-
-据 [News-Medical 的报道](https://www.news-medical.net/news/20261203/New-2416-million-project-uses-smartphone-tests-to-track-midlife-cognition.aspx)，宾州州立大学、爱因斯坦医学院和威斯康星大学麦迪逊分校共同领衔一项 1600 万美元的多校合作研究，将开发针对中年人的简短手机端认知测试，目标是区分阿尔茨海默症等痴呆的早期变化与正常的日常认知起伏。该项目目前处于开发和研究设计阶段，来源为摘要级，测试工具有效性尚待后续数据验证。
-
-[![来源配图：New $16 million project uses smartphone tests to track midlife cognition](https://www.news-medical.net/images/tags/TagImage-1241-45296008423622681466-620x480.jpg)](https://www.news-medical.net/news/20261203/New-2416-million-project-uses-smartphone-tests-to-track-midlife-cognition.aspx)
-
-### 9. fMRI 脑年龄估计模型可跨不同脑区分辨率迁移，预测误差与年龄相关
-
-[论文索引/摘要](https://papers.cool/arxiv/2612.04584)介绍了一类称为时空协方差神经网络（STVNN）的模型，用于分析功能磁共振成像（fMRI）数据——即通过血氧水平变化反映脑区活动的脑成像技术。该模型的参数数量不随脑区数量变化，因此可以在一种脑区分辨率下训练后，直接迁移到其他分辨率而无需重新训练。在 Human Connectome Project 的静息态 fMRI 数据中，模型预测误差与年龄的关联在不同分辨率下保持稳定，研究者据此提出其误差可作为候选生物年龄指标。脑年龄估算值与实际年龄的差值属于统计估算，不能直接解读为个人大脑已加速老化；该结果为预印本，尚待同行评审。
+![鼻腔mRNA认知实验工作记忆结果图](https://lifespan.io/wp-content/uploads/2026/11/BDNF-Working-Memory.png)
 
 ---
 
-## **⚡ 产品与功能更新**
+### 2. 运动产生的细胞外囊泡是记忆保护信号的载体
 
-### 日本诊所用干电极头戴设备同时采集六人脑电波
+巴西 D'Or 研究所等机构今日在 Nature Aging 发表研究，发现运动对记忆的保护作用可能经由细胞外囊泡传递——细胞外囊泡是细胞释放到血液中的微小颗粒，可携带蛋白质和信号分子。研究鉴定出鸢尾素（irisin，一种由肌肉在运动时分泌的蛋白质）通过这类囊泡转运到脑部的机制。具体实验设计和人体数据详见 [News-Medical 的报道](https://www.news-medical.net/news/20261204/Exercise-boosts-irisin-transport-to-support-brain-health-and-memory.aspx)，原始论文可在 Nature Aging 进一步核查；目前相关报道未提供样本量和完整人体验证数据。
 
-据 [Longevity.Technology 的报道](https://longevity.technology/news/japan-clinic-records-up-to-six-brains-at-once/)，一家日本诊所使用干电极脑电图（EEG）头戴设备，累计完成约 560 次脑波采集，每人准备时间降至 5 至 10 分钟，且最多可同时为六名参与者记录脑电信号。传统脑电图需要隔音室、专业人员和在每个头皮位置涂抹导电胶，干电极设备省去了这一步骤，降低了临床和研究场景的使用门槛。报道未披露设备品牌、采集数据用于何种具体分析，以及信号质量与湿电极的对比数据。
+[![来源配图：Exercise boosts irisin transport to support brain health and memory](https://www.news-medical.net/images/tags/TagImage-570-4584007112839127124-620x480.jpg)](https://www.news-medical.net/news/20261204/Exercise-boosts-irisin-transport-to-support-brain-health-and-memory.aspx)
 
 ---
 
-## **🧪 前沿研究**
+### 3. 运动让小鼠迷走神经"放电"更快，乳酸可能是信号中间体
 
-### 衰老令大脑蛋白质生产和代谢发生广泛变化
+伦敦大学学院团队在 Circulation Research 发表研究，发现持续六周跑轮训练的小鼠，迷走神经（连接大脑与心肺肠道的双向神经干道）神经元在静息状态下每秒放电约 4.6 次，是不运动对照组（2.0 次）的两倍多，神经元恢复放电所需时间也更短。研究还发现，肌肉运动时释放的乳酸可提升神经元放电，且在训练过小鼠的神经元中效果更强（放电增加 115%，不训练组为 30%）。这项研究在小鼠和大鼠中开展，乳酸具体如何从肌肉传递到脑干神经元周围的路径尚未在活体中完整追踪，详见 [Lifespan.io 的报道](https://lifespan.io/exercise-stimulates-vagus-nerve-activity-in-mice/)。
 
-据 [News-Medical 的报道](https://www.news-medical.net/news/20261203/Brain-aging-triggers-widespread-changes-in-protein-production-and-metabolism.aspx)，梅奥诊所研究人员在《Neuron》发表研究，使用临床前模型（即动物实验）发现年龄会影响大脑整体的蛋白质变化模式。来源为摘要级，具体动物物种、样本量和关键量化结果待查阅原文核对，动物实验结果不能直接推论对人脑同样成立。
+[![来源配图：Exercise Stimulates Vagus Nerve Activity in Mice](https://lifespan.io/wp-content/uploads/2026/12/Abstract-262x187.png)](https://lifespan.io/exercise-stimulates-vagus-nerve-activity-in-mice/)
 
-### 血液生物标志物估算生物年龄的机器学习模型系统综述发表
+---
 
-[europepmc 收录的这篇同行评审论文](https://europepmc.org/article/MED/43123756)对利用常规血液检测指标估算生物年龄（即身体实际衰老程度，有别于出生年龄）的机器学习模型进行了系统综述和质量评估。生物年龄时钟是衰老研究的核心工具之一，系统综述能帮助研究者判断现有模型的可靠性和方法差异。具体纳入研究数量、主要质量问题和结论待阅读原文。
+### 4. 心肌细胞"全力收缩"导致心脏几乎无法自我修复
+
+德克萨斯生物医学研究所等机构在新研究中提出并验证了一个机制：心肌细胞（cardiomyocyte）内构成收缩机器的蛋白质复合体（肌节）占据了细胞体积的一半以上，物理上阻碍了细胞分裂，心脏越忙于跳动就越难进入修复状态。研究者用化学遗传学和两种药物（mavacamten、blebbistatin）抑制心肌收缩力后，在人类诱导多能干细胞来源的心肌组织和小鼠中都观察到细胞周期活性上升；恢复收缩后，细胞又重新停止分裂。斑马鱼等物种能高效再生心肌，说明这道障碍原则上可以克服，但在人体中实现安全的再生治疗仍是未解难题，原文见 [Fight Aging! 的报道](https://www.fightaging.org/archives/2026/12/mammalian-heart-muscle-is-poorly-regenerative-because-it-is-constantly-active/)。
+
+---
+
+### 5. 老龄肺部的巨噬细胞随年龄变得更具炎症性
+
+德克萨斯生物医学研究所团队在 Nature Communications 报告，肺泡巨噬细胞（肺内负责清除病原体的核心免疫细胞）会随年龄增长表现出更强的炎症倾向，这可能部分解释了老年人为何更难抵御肺部感染。详细机制和实验数据见 [Medical Xpress 的报道](https://medicalxpress.com/news/2026-12-decoding-dysfunction-aging-lungs.html)；摘要未提供样本量和干预结果，具体数据待查阅原文。
+
+---
+
+### 6. Pharming 公司免疫缺陷药物二期试验报告脾脏缩小
+
+据 [Longevity.Technology 的报道](https://longevity.technology/news/pharming-eyes-bigger-market-for-its-immune-disease-drug/)，Pharming 公司针对常见变异型免疫缺陷病（一种抗体生成障碍导致反复感染的罕见免疫疾病）开展的开放标签二期研究中，19 名受检者中有 17 人出现脾脏缩小，同时报告了肺、肝和血常规指标的改善。这是一项无对照组的小样本开放标签试验，尚不能确认疗效，公司正以此为基础探索扩大适应症。
+
+[![来源配图：Pharming eyes bigger market for its immune disease drug](https://longevity.technology/wp-content/uploads/2026/12/pharming-eyes-bigger-market-for-its-immune-disease-drug-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/pharming-eyes-bigger-market-for-its-immune-disease-drug/)
+
+---
+
+### 7. 意大利政府签约在拉齐奥建设延寿研究园区
+
+据 [Longevity.Technology 的报道](https://longevity.technology/news/italy-signs-up-for-a-silicon-valley-of-longevity/)，12 月 2 日意大利企业部、文化部及拉齐奥大区签署意向备忘录，支持由 Juvenescence 联合创始人 Greg Bailey 牵头的"长寿谷"项目，计划投资额最高达 25 亿欧元，定位为全球最大延寿研究园区。备忘录是意向性协议，不代表资金已落实或项目已开工。
 
 ---
 
 ## **⌘ 开源 TOP 项目**
 
-### ismailtatli/BrainAge-XAI：用结构脑 MRI 估算大脑年龄并生成可解释报告
+### nopara73/LongevityWorldCup：生物年龄运动员公开排行榜平台
 
-[BrainAge-XAI 仓库](https://github.com/ismailtatli/BrainAge-XAI)提供了一套基于结构 MRI 图像（即常规磁共振扫描）估算大脑年龄的深度学习工具，采用多视图学习和可解释 AI（XAI）技术，能够校正年龄偏差并输出个人研究报告。大脑年龄估算值与实际年龄的差值是衰老研究中的常用指标，可解释性设计让研究者能追溯模型关注了哪些脑区特征。该工具面向神经科学研究者，仓库描述提到用于"个人研究报告"，许可证和运行环境要求需查阅 README 确认；大脑年龄估算属于统计指标，不能用于个人临床诊断。
+这个开源项目提供生物年龄计算器（估算身体实际老化程度的指标）、运动员档案和公开排行榜，定位为"长寿运动"的竞技平台，适合对量化自身老化状态感兴趣的开发者和研究者探索。仓库地址：[github.com/nopara73/LongevityWorldCup](https://github.com/nopara73/LongevityWorldCup)。README 自述未经独立验证，计算器采用的具体生物年龄算法待查阅源码确认；生物年龄估算值是参考指标，不能直接解读为个人疾病风险的诊断依据。
 
 ---
 
-## **❓ 相关问题**
+### Shrutijha-cs28/NeuroSense-AI：阿尔茨海默症与帕金森病数字生物标志物评测平台
 
-### balomenib 停药后效果持续，是否意味着它改变了糖尿病的根本病因？
-
-目前不能得出这个结论。据 [Longevity.Technology 的报道](https://longevity.technology/news/clywedogs-diabetes-pill-keeps-working-after-the-dosing-stops/)，试验只观察到停药三个月后血糖标志物仍好于安慰剂，这说明效果持续时间较长，但具体机制来源中未说明。持续效果可能源于多种原因，不一定代表疾病根本改变。这是小型试验的初步结果，样本规模待核查，结论需要更大规模研究验证。
+这个项目是针对神经退行性疾病（以阿尔茨海默症和帕金森病为主）数字生物标志物研究的多模态 AI 评测工具，支持按受试者分组的交叉验证（一种防止同一人数据同时出现在训练集和测试集的评估方法）和 SHAP 可解释性分析，并带有 Streamlit 交互界面。适合研究者评估模型在神经疾病检测任务上的表现，仓库地址：[github.com/Shrutijha-cs28/NeuroSense-AI](https://github.com/Shrutijha-cs28/NeuroSense-AI)。Stars 数为 1，许可证和依赖环境待查阅仓库文件确认。
