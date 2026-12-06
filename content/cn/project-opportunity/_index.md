@@ -2,59 +2,85 @@
 linkTitle: '项目商机'
 title: 'AI生命延续学资讯商机项目'
 breadcrumbs: false
-description: '2026-12-05 AI生命延续学资讯商机项目：LongevityWorldCup（长寿运动平台）；可二次开发方向；值得观察。包含试跑入口、复用资产、维护成本与风险边界。'
+description: '2026-12-06 AI生命延续学资讯商机项目：CosinorAge — 昼夜节律生物钟 Python 包；可二次开发方向；值得观察。包含试跑入口、复用资产、维护成本与风险边界。'
 cascade:
   type: docs
-next: /project-opportunity/2026-12/2026-12-05/
+next: /project-opportunity/2026-12/2026-12-06/
 ---
 
 ## 先看结论（可引用项目判断）
 
-- [nopara73/LongevityWorldCup](<https://github.com/nopara73/LongevityWorldCup>) 是今日唯一有明确活跃信号（2026-12-05 有活动，28 stars，C#）的长寿主题可运行项目线索。今天只能做“收藏 + README 核查”级动作，许可证、数据入口、依赖均待核查，不能写已跑通。README 自述不是任何医学验证。
-- 其余三个仓库（[longevity-lens](<https://github.com/Aikagra-rgb/longevity-lens>)、[NeuroSense-AI](<https://github.com/Shrutijha-cs28/NeuroSense-AI>)、[find-out-your-biological-age](<https://github.com/davidgomadza/find-out-your-biological-age>)）stars 为 1、活跃信号弱或久（最近一次 11 月底），只值得观察，不建议今天投入试跑。素材中的两条 Nature Aging / 小鼠研究属于新闻背景，不是项目机会。
+**CosinorAge**（来源：[<https://github.com/ADAMMA-CDHI-ETH-Zurich/CosinorAge>](<https://github.com/ADAMMA-CDHI-ETH-Zurich/CosinorAge>)）：ETH Zurich ADAMMA-CDHI 实验室维护的 Python 包，自述实现基于昼夜节律（Cosinor）方法的生物年龄预测，最近活跃于 2026-12-05。许可证、数据入口和依赖均待核查。今天能做的是克隆仓库读 README，记录已知和待核查信息，不能将输出用于个人健康判断，不能从 description 推断试跑是否能跑通。适合内容创作者和工具导航维护者收藏，不适合直接包装成面向用户的生物年龄评估服务。
+
+**tAge**（来源：[<https://github.com/Gladyshev-Lab/tAge>](<https://github.com/Gladyshev-Lab/tAge>)）：Gladyshev Lab 发布的 R 包，自述用于转录组生物年龄分析，30 stars，最近活跃于 2026-11-10。许可证、数据入口和依赖均待核查。适合有 R 基础的科研学习者或生物信息内容方向创作者作文献地图条目，不适合无转录组数据的一般读者直接试跑，不能用于个人生物年龄评估。
+
+---
 
 ## 今日优先项目
 
-### LongevityWorldCup（长寿运动平台）
+### CosinorAge — 昼夜节律生物钟 Python 包
 
-素材自述为开源长寿运动平台，含生物学年龄计算器、运动员档案和公开排行榜，方向贴合“可穿戴数据分析 + 健康内容拆解”读者，且当天有活跃信号。
-- 证据来源：项目，GitHub Trending，[nopara73/LongevityWorldCup](<https://github.com/nopara73/LongevityWorldCup>)；最近活跃信号为 2026-12-05 的活动记录（不代表创建或今日上线）
-- 可信度：中（仓库真实存在，但功能仅为 description 自述，未实测）
-- 目标鱼塘：可穿戴用户、长寿内容读者、健康量化爱好者
-- 它解决什么问题：把生物学年龄计算和运动排行做成公开平台；具体计算方法、数据来源待核查
-- 试跑门槛：中。C# 技术栈，依赖和安装流程待核查；无演示入口信息
-- 许可证与数据：许可证待核查；生物学年龄计算所用数据集与授权待核查
-- 维护成本：中。平台型项目，含排行榜后端，长期需要服务器和运营投入
-- 可做成什么：内容拆解（它怎么定义“生物学年龄”）、工具导航条目、对比表素材
-- 可交付物：README 试跑笔记 + 3 条要点 + 1 张“公开生物学年龄计算器对比表”占位行
-- 最低成本验证：今天只读 README，记录许可证、依赖、是否提供公开 demo 三个字段
-- 成功指标：24 小时内能确认许可证类型和是否有可访问的公开实例；确认后值得做完整试跑教程
-- 停止条件：无 LICENSE 文件、无安装说明、计算方法黑箱或仅面向特定闭源数据，任一出现即暂停
-- 二次开发路径：若许可证宽松，可整理成“开源生物学年龄工具导航”资料库条目，或写一篇拆解文章
-- 售后或合规风险：中。生物学年龄计算易被读成健康判断
-- 合规边界：只写“该项目自称提供年龄计算功能”的信息整理，不输出个人健康判断，不承诺抗衰效果
-- 今天最小动作：收藏仓库，读 README，写下许可证 / 依赖 / demo 三个待核查字段的实际情况
+ETH Zurich ADAMMA-CDHI 实验室在 GitHub 维护，2026-12-05 有提交活动，是本批素材中最近活跃、机构来源可查、方向与生命延续学直接相关的项目。昼夜节律与衰老交叉是当前研究活跃方向，该包提供区别于甲基化钟的生物年龄预测路径，具备内容拆解和工具导航两条复用路线。
+
+- **证据来源**：[<https://github.com/ADAMMA-CDHI-ETH-Zurich/CosinorAge>](<https://github.com/ADAMMA-CDHI-ETH-Zurich/CosinorAge>)，GitHub 仓库，最近活跃 2026-12-05，来源类型：项目代码库
+- **可信度**：中（机构背景可查，功能细节、数据和许可证待核查）
+- **目标鱼塘**：长寿内容创作者、生物信息学习者、健康科技独立开发者
+- **它解决什么问题**：自述基于 Cosinor 昼夜节律模型计算生物年龄，提供一条不依赖甲基化数据的生物年龄分析路径
+- **试跑门槛**：中。需要 Python 环境；输入数据格式和是否提供示例数据待核查
+- **许可证与数据**：待核查。商用限制、数据入口和示例数据集均未从 description 确认
+- **维护成本**：中。ETH 实验室背景相对稳定，长期维护频率和依赖版本兼容性待观察
+- **可做成什么**：试跑教程、内容拆解（昼夜节律钟 vs 表观遗传钟对比）、工具导航条目
+- **可交付物**：README 试跑笔记、安装截图、3 条要点整理、工具导航卡片
+- **最低成本验证**：克隆仓库 → 读 README → 记录依赖列表 → 判断有无示例数据 → 写一条"能不能跑通"的观察笔记
+- **成功指标**：能找到示例数据或数据格式说明，`pip install` 无报错，README 覆盖基本用法
+- **停止条件**：无示例数据且无公开数据集可对接；许可证禁止商用且目标方向为付费工具；依赖版本冲突无法解决
+- **二次开发路径**：先做试跑教程 → 再做三方对比表（CosinorAge / tAge / BACalc）→ 长期可发展为生物年龄工具导航页或社群学习资料
+- **售后或合规风险**：中
+- **合规边界**：只能写"研究性工具观察"和"方法拆解"，不能包装成面向个人用户的生物年龄检测或健康评估服务，不能声称预测寿命或指导干预
+- **今天最小动作**：`git clone` 仓库，读 README，记录：①依赖有哪些，②有无示例数据，③许可证是什么，整理成 3 条笔记存入草稿
+
+---
 
 ## 可二次开发方向
 
-- 公开生物学年龄工具对比表：以 LongevityWorldCup 为第一条目，逐步收集其他开源计算器。可交付物：对比表。最低成本验证：今天填 1 行。升级路径：做成工具导航页，加入周更监测。
-- 数字生物标志物研究工具导航：以 [NeuroSense-AI](<https://github.com/Shrutijha-cs28/NeuroSense-AI>) 为起点线索。可交付物：导航条目草稿。最低成本验证：今天只记录仓库链接和自述功能。升级路径：待其 README 与许可证核实后扩展为文献地图 + 工具清单。
+**生物年龄工具三方对比表（CosinorAge / tAge / BACalc）**
+
+三个项目同期出现在 GitHub Trending，分别覆盖昼夜节律、转录组、动态多数据集三条路径，能做成一张有实际信息量的横向比较表。
+
+- **可交付物**：Markdown 表格，列出方法类型 / 语言 / 数据要求 / 许可证 / 活跃度 / 试跑门槛，已知列填写，待核查列明确留空
+- **最低成本验证**：今天只读三个仓库的 README 和 LICENSE 文件，不需要跑代码
+- **后续升级路径**：表格完成后可做试跑教程系列，再后可扩展为"生物年龄计算工具导航"长期条目
+
+**Fight Aging! 周报中文选题池**
+
+[<https://www.fightaging.org/archives/2026/12/fight-aging-newsletter-december-7th-2026/>](<https://www.fightaging.org/archives/2026/12/fight-aging-newsletter-december-7th-2026/>) 是长期运营的订阅制抗衰老研究周报，受众有付费习惯，内容公开可作为话题来源二次整理。
+
+- **可交付物**：从本期周报提取 1-3 条研究线索，整理为中文选题草稿或内容摘要
+- **最低成本验证**：打开页面，读正文，挑 1 条近期研究方向，写一条小红书或朋友圈选题
+- **后续升级路径**：持续追踪形成周报素材库，可做"长寿研究每周热词"监测页
+
+---
 
 ## 值得观察
 
-- [NeuroSense-AI](<https://github.com/Shrutijha-cs28/NeuroSense-AI>)：自述为阿尔茨海默与帕金森数字生物标志物基准平台，方向准但 stars 1、无 README/许可证证据，数据可得性不明，暂不试跑。
-- [Aikagra-rgb/longevity-lens](<https://github.com/Aikagra-rgb/longevity-lens>)：依赖 FastAPI + 外部大模型 API + 向量检索，密钥成本和依赖复杂度待核查，等 README 明确后再评估。
+**tAge（Gladyshev Lab R 包）**（[<https://github.com/Gladyshev-Lab/tAge>](<https://github.com/Gladyshev-Lab/tAge>)）：30 stars 对小众研究包不低，Gladyshev Lab 在衰老钟领域有持续发表记录，方向在科研圈有受众。暂不优先的原因：依赖 R 环境和转录组数据，一般内容创作者试跑门槛高于 Python 包；许可证和数据入口待核查；目标鱼塘限于有生物信息背景的人。等许可证和示例数据条件确认后再评估是否做教程。
+
+**塞浦路斯 AI 失智症陪伴工具**（[<https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMVJwMHVidVJGM3BJcjUxbVVySkg3WmNxVzZaT04yQ2hJUXpEWVlIT3hhQVQyUVpEcjZaci01UXVfMThzNV8wcjZrWFF3ZnJsdkd1Wjh5di12R3ZwdTg0YlZtdnMyVnhsWkdvR0c3S3U1SWxkRDc3a2pkTTNoZU5Db0djVldVVTdzM1F0TFZjR1QwLTFmUm9GeTNqV28xdHhMV29GYjVNT0w?oc=5>](<https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMVJwMHVidVJGM3BJcjUxbVVySkg3WmNxVzZaT04yQ2hJUXpEWVlIT3hhQVQyUVpEcjZaci01UXVfMThzNV8wcjZrWFF3ZnJsdkd1Wjh5di12R3ZwdTg0YlZtdnMyVnhsWkdvR0c3S3U1SWxkRDc3a2pkTTNoZU5Db0djVldVVTdzM1F0TFZjR1QwLTFmUm9GeTNqV28xdHhMV29GYjVNT0w?oc=5>)）：AI 语音用于失智症患者支持，方向与神经退行性疾病交叉，读者关注潜力有，但来源为二次报道，无原始项目仓库或论文链接，研究对象不明，技术实现无法核查。照护场景合规要求高，不适合在来源不清晰时推动内容或工具方向。待一手来源出现后再跟进。
+
+---
 
 ## 今天别碰
 
-- [find-out-your-biological-age](<https://github.com/davidgomadza/find-out-your-biological-age>)：单页 HTML，无说明、无数据来源，属于未经临床验证的个人健康判断工具类，不做拆解也不推荐。
-- 市售迷走神经刺激设备方向（[Lifespan.io 报道](<https://lifespan.io/exercise-stimulates-vagus-nerve-activity-in-mice/>)）：报道本身指出相关产品缺乏证据，且基础研究为小鼠实验，不能转成面向个人的干预建议内容。
-- 谵妄严重度评估标准化（[<https://www.news-medical.net/news/20261204/Standardized-training-enables-consistent-assessment-of-delirium-severity.aspx>](<https://www.news-medical.net/news/20261204/Standardized-training-enables-consistent-assessment-of-delirium-severity.aspx>)）：属临床评估工具方向，面向专业人员，个人账号做拆解合规风险高。
+**BACalc**（[<https://github.com/msbCyricTohoku/BACalc>](<https://github.com/msbCyricTohoku/BACalc>)）：1 star，最近活跃 2026-11-02，description 仅称"动态且数据集无关的生物年龄计算器"，代码质量、数据要求和许可证均无法从现有信息判断，维护信号极弱。与其单独投入时间，不如在三方对比表完成后一并评估是否值得纳入。
+
+**肺泡巨噬细胞衰老研究（Nature Communications）**（[<https://www.news-medical.net/news/20261204/Aging-alters-alveolar-macrophages-and-weakens-lung-immune-defenses.aspx>](<https://www.news-medical.net/news/20261204/Aging-alters-alveolar-macrophages-and-weakens-lung-immune-defenses.aspx>)）：Texas Biomedical Research Institute 发布的基础免疫研究，报告了老龄化对肺部巨噬细胞的影响。这是有价值的研究新闻，但没有可试跑的代码或工具，证据阶段为基础研究，研究对象和人体临床验证情况需查原文确认。可作为生命延续学新闻日报的背景素材，不在今天的项目试跑和工具开发范围内，不能延伸为未经临床验证的个人健康判断工具。
+
+---
 
 ## 今日动作
 
-- 今天先试跑：不试跑任何代码；只阅读 LongevityWorldCup 的 README。
-- 今天先写：3 条要点（许可证、依赖、demo 情况，未知的写待核查）。
-- 今天先收藏：[<https://github.com/nopara73/LongevityWorldCup>](<https://github.com/nopara73/LongevityWorldCup>)、[<https://github.com/Shrutijha-cs28/NeuroSense-AI>](<https://github.com/Shrutijha-cs28/NeuroSense-AI>)。
-- 今天先做表：公开生物学年龄工具对比表，先填 LongevityWorldCup 一行。
-- 今天先避开：任何个人健康判断类小工具，以及需要外部 API 密钥的重依赖项目。
+- **今天先试跑**：克隆 CosinorAge 仓库，读 README，记录依赖列表和有无示例数据
+- **今天先写**：整理"CosinorAge 能不能跑通"3 条观察笔记，作为后续教程草稿第一段
+- **今天先收藏**：tAge 仓库，等许可证和数据条件确认后再决定是否做教程
+- **今天先做表**：三方对比表草稿（CosinorAge / tAge / BACalc），先填"已知"列，待核查列留空
+- **今天先避开**：将任何生物年龄工具包装成面向个人的健康评估或寿命预测服务；以二次报道来源作为技术实现依据
