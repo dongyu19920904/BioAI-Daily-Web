@@ -2,58 +2,59 @@
 linkTitle: '项目商机'
 title: 'AI生命延续学资讯商机项目'
 breadcrumbs: false
-description: '2026-12-04 AI生命延续学资讯商机项目：Prediction-to-Pathway Tracing（转录组分类与通路级可解释性框架）；可二次开发方向；值得观察。包含试跑入口、复用资产、维护成本与风险边界。'
+description: '2026-12-05 AI生命延续学资讯商机项目：LongevityWorldCup（长寿运动平台）；可二次开发方向；值得观察。包含试跑入口、复用资产、维护成本与风险边界。'
 cascade:
   type: docs
-next: /project-opportunity/2026-12/2026-12-04/
+next: /project-opportunity/2026-12/2026-12-05/
 ---
 
 ## 先看结论（可引用项目判断）
 
-- Prediction-to-Pathway Tracing（[素材来源](<https://papers.cool/arxiv/2612.05830>)，Papers.cool q-bio 条目，原始发表日期未知，仅更新于 2026-12-03）：基于 TCGA RNA-seq 公共数据的转录组分类与基因归因框架，论文自述在 33 个肿瘤类型上达到 93.1% 测试准确率。数据入口是公开 TCGA，理论上可本地复现；代码与权重发布情况待核查。适合做文献地图和生物标志物解释方法的资料库条目，不能当作任何人体健康判断或临床验证工具。
-- 今日素材中没有 GitHub 仓库类来源，三个研究条目（ExCellRep、GDRGO、本条）均为论文摘要级别，试跑前必须先确认官方仓库存在。
+- [nopara73/LongevityWorldCup](<https://github.com/nopara73/LongevityWorldCup>) 是今日唯一有明确活跃信号（2026-12-05 有活动，28 stars，C#）的长寿主题可运行项目线索。今天只能做“收藏 + README 核查”级动作，许可证、数据入口、依赖均待核查，不能写已跑通。README 自述不是任何医学验证。
+- 其余三个仓库（[longevity-lens](<https://github.com/Aikagra-rgb/longevity-lens>)、[NeuroSense-AI](<https://github.com/Shrutijha-cs28/NeuroSense-AI>)、[find-out-your-biological-age](<https://github.com/davidgomadza/find-out-your-biological-age>)）stars 为 1、活跃信号弱或久（最近一次 11 月底），只值得观察，不建议今天投入试跑。素材中的两条 Nature Aging / 小鼠研究属于新闻背景，不是项目机会。
 
 ## 今日优先项目
 
-### Prediction-to-Pathway Tracing（转录组分类与通路级可解释性框架）
+### LongevityWorldCup（长寿运动平台）
 
-论文提出的框架用卷积加注意力分类器处理 TCGA 全部 60,660 个注释基因特征的 RNA-seq 数据，并用梯度归因恢复组织起源标志物（KLK3、ALB、TG、SFTPB），再通过功能富集、模型随机化和特征扰动检验归因基因集的生物学相关性。它值得今天看，是因为 TCGA 数据公开可得、概念上可拆解成「基因归因怎么验证」的教程素材，且方法论（归因基因集如何与表达丰度效应区分）对 aging biomarker 分析同样适用。
-- 证据来源：论文 Prediction-to-Pathway Tracing: Explainable Pan-Cancer Classification and Biological Interpretation of Transcriptomic Profiles，Papers.cool q-bio，[素材来源](<https://papers.cool/arxiv/2612.05830>)
-- 可信度：中（论文摘要级，原始发表日期未知，同行评议状态待核查）
-- 目标鱼塘：科研学习者、生信初学者、做 biomarker 内容的长寿读者
-- 它解决什么问题：让转录组分类器的基因级解释能被功能富集和随机化检验验证，而不是只看归因分数
-- 试跑门槛：中。主要门槛是 TCGA 数据下载体积大、需要 GPU 训练分类器；官方代码仓库待核查
-- 许可证与数据：TCGA 数据公开（原始项目数据使用条款需自查）；论文代码许可证待核查
-- 维护成本：低到中。一次性文献整理成本为主，不涉及长期服务
-- 可做成什么：内容拆解 / 数据集整理 / 试跑教程（若代码可得）
-- 可交付物：3 条要点笔记 + 一条「基因归因 ≠ 生物因果」的小红书/朋友圈选题
-- 最低成本验证：今天只读方法部分，整理出归因验证的 4 个步骤（富集、表达对照、模型随机化、特征扰动）
-- 成功指标：能用自己的话说清「为什么 attribution 找到的基因可能只是表达量高的基因」
-- 停止条件：找不到官方仓库、TCGA 下载通道受阻、或发现框架依赖未公开的内部数据
-- 二次开发路径：若代码可得，做一份「从 TCGA RNA-seq 到归因验证」的复现教程；把方法论迁移到 aging 相关转录组数据集的文献地图
-- 售后或合规风险：低（纯信息整理方向）；若迁移到人体数据做个人判断则风险高，不做
-- 合规边界：93.1% 是论文在 TCGA 测试集上的自述数字，属研究素材，不是临床验证；不得引申为个人肿瘤或健康风险判断
-- 今天最小动作：收藏论文链接，写 3 条方法要点，记下一条选题「基因归因怎么验真假」
+素材自述为开源长寿运动平台，含生物学年龄计算器、运动员档案和公开排行榜，方向贴合“可穿戴数据分析 + 健康内容拆解”读者，且当天有活跃信号。
+- 证据来源：项目，GitHub Trending，[nopara73/LongevityWorldCup](<https://github.com/nopara73/LongevityWorldCup>)；最近活跃信号为 2026-12-05 的活动记录（不代表创建或今日上线）
+- 可信度：中（仓库真实存在，但功能仅为 description 自述，未实测）
+- 目标鱼塘：可穿戴用户、长寿内容读者、健康量化爱好者
+- 它解决什么问题：把生物学年龄计算和运动排行做成公开平台；具体计算方法、数据来源待核查
+- 试跑门槛：中。C# 技术栈，依赖和安装流程待核查；无演示入口信息
+- 许可证与数据：许可证待核查；生物学年龄计算所用数据集与授权待核查
+- 维护成本：中。平台型项目，含排行榜后端，长期需要服务器和运营投入
+- 可做成什么：内容拆解（它怎么定义“生物学年龄”）、工具导航条目、对比表素材
+- 可交付物：README 试跑笔记 + 3 条要点 + 1 张“公开生物学年龄计算器对比表”占位行
+- 最低成本验证：今天只读 README，记录许可证、依赖、是否提供公开 demo 三个字段
+- 成功指标：24 小时内能确认许可证类型和是否有可访问的公开实例；确认后值得做完整试跑教程
+- 停止条件：无 LICENSE 文件、无安装说明、计算方法黑箱或仅面向特定闭源数据，任一出现即暂停
+- 二次开发路径：若许可证宽松，可整理成“开源生物学年龄工具导航”资料库条目，或写一篇拆解文章
+- 售后或合规风险：中。生物学年龄计算易被读成健康判断
+- 合规边界：只写“该项目自称提供年龄计算功能”的信息整理，不输出个人健康判断，不承诺抗衰效果
+- 今天最小动作：收藏仓库，读 README，写下许可证 / 依赖 / demo 三个待核查字段的实际情况
 
 ## 可二次开发方向
 
-- 归因方法对比表：把「归因基因集如何与表达丰度区分」整理成一张方法对比表（富集检验 / 随机化 / 扰动各一列）。可交付物：对比表一篇。最低成本验证：今天填 3 行。后续升级路径：扩充成生物标志物解释方法的资料库条目，服务生信初学者。
-- aging 转录组文献地图：以本篇的验证框架为模板，收集 2-3 篇用 TCGA 或 GTEx 做 aging 差异表达分析的方法条目。可交付物：文献地图初稿。最低成本验证：今天只加 1 条并标注研究类型与局限。后续升级路径：做成周报固定栏目。
+- 公开生物学年龄工具对比表：以 LongevityWorldCup 为第一条目，逐步收集其他开源计算器。可交付物：对比表。最低成本验证：今天填 1 行。升级路径：做成工具导航页，加入周更监测。
+- 数字生物标志物研究工具导航：以 [NeuroSense-AI](<https://github.com/Shrutijha-cs28/NeuroSense-AI>) 为起点线索。可交付物：导航条目草稿。最低成本验证：今天只记录仓库链接和自述功能。升级路径：待其 README 与许可证核实后扩展为文献地图 + 工具清单。
 
 ## 值得观察
 
-- ExCellRep（[素材来源](<https://papers.cool/arxiv/2612.06177>)）：从 H&E 病理切片的显式细胞微环境预测 MSI 和 BRAF/KRAS 状态。方向清楚、可解释性强，但目标是结直肠癌分子检测，与 aging 人群重合度低，且病理切片数据获取门槛高、代码待核查，暂不投入，先存档观察其方法是否能迁移到 aging 相关病理分析。
-- GDRGO（[素材来源](<https://papers.cool/arxiv/2612.06059>)）：分布鲁棒的扩散模型微调，实验覆盖蛋白质骨架类别。数学门槛高、依赖预训练扩散模型和算力，试跑重，目标鱼塘（长寿读者/生信初学者）不匹配，仅当后续出现 aging 蛋白设计应用时再评估。
+- [NeuroSense-AI](<https://github.com/Shrutijha-cs28/NeuroSense-AI>)：自述为阿尔茨海默与帕金森数字生物标志物基准平台，方向准但 stars 1、无 README/许可证证据，数据可得性不明，暂不试跑。
+- [Aikagra-rgb/longevity-lens](<https://github.com/Aikagra-rgb/longevity-lens>)：依赖 FastAPI + 外部大模型 API + 向量检索，密钥成本和依赖复杂度待核查，等 README 明确后再评估。
 
 ## 今天别碰
 
-- Clywedog balomenib 糖尿病药物新闻（[素材来源](<https://longevity.technology/news/clywedogs-diabetes-pill-keeps-working-after-the-dosing-stops/>)）：小样本试验的自述结果，缺原始试验注册与同行评议细节。这是药物新闻，不是可交付项目；写成内容也只能做保守信息整理，任何干预效果表述都超界，不碰。
-- Mayo Clinic 脑衰老蛋白研究（[素材来源](<https://www.news-medical.net/news/20261203/Brain-aging-triggers-widespread-changes-in-protein-production-and-metabolism.aspx>)）：临床前模型研究，无代码、无数据入口、无仓库，可做的只是新闻背景，不符合本栏以可交付为先的筛选标准。
+- [find-out-your-biological-age](<https://github.com/davidgomadza/find-out-your-biological-age>)：单页 HTML，无说明、无数据来源，属于未经临床验证的个人健康判断工具类，不做拆解也不推荐。
+- 市售迷走神经刺激设备方向（[Lifespan.io 报道](<https://lifespan.io/exercise-stimulates-vagus-nerve-activity-in-mice/>)）：报道本身指出相关产品缺乏证据，且基础研究为小鼠实验，不能转成面向个人的干预建议内容。
+- 谵妄严重度评估标准化（[<https://www.news-medical.net/news/20261204/Standardized-training-enables-consistent-assessment-of-delirium-severity.aspx>](<https://www.news-medical.net/news/20261204/Standardized-training-enables-consistent-assessment-of-delirium-severity.aspx>)）：属临床评估工具方向，面向专业人员，个人账号做拆解合规风险高。
 
 ## 今日动作
 
-- 今天先试跑：读 Prediction-to-Pathway Tracing 方法部分，整理 4 步归因验证
-- 今天先写：3 条方法要点 + 一条「基因归因怎么验真假」选题
-- 今天先收藏：<https://papers.cool/arxiv/2612.05830> 论文链接；ExCellRep、GDRGO 存观察档
-- 今天先做表：归因验证方法对比表，今天填 3 行
-- 今天先避开：药物效果类内容改写、把论文数字说成临床验证、以及任何面向个人的健康判断工具
+- 今天先试跑：不试跑任何代码；只阅读 LongevityWorldCup 的 README。
+- 今天先写：3 条要点（许可证、依赖、demo 情况，未知的写待核查）。
+- 今天先收藏：[<https://github.com/nopara73/LongevityWorldCup>](<https://github.com/nopara73/LongevityWorldCup>)、[<https://github.com/Shrutijha-cs28/NeuroSense-AI>](<https://github.com/Shrutijha-cs28/NeuroSense-AI>)。
+- 今天先做表：公开生物学年龄工具对比表，先填 LongevityWorldCup 一行。
+- 今天先避开：任何个人健康判断类小工具，以及需要外部 API 密钥的重依赖项目。
