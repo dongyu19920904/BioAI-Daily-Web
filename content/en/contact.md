@@ -14,7 +14,7 @@ Got questions, partnership ideas, or need help with AI tool accounts? Reach out 
 
 ## 📬 Contact Us
 
-### WeChat Customer Service
+### WeChat Customer Support
 
 **WeChat ID: aiwoola**
 
@@ -46,7 +46,7 @@ Head to our site to check out:
 
 ## ⏰ Service Hours
 
-- **Live support hours**: Daily, 9:00 AM – 11:00 PM (GMT+8)
+- **Live support hours**: Daily 9:00 AM - 11:00 PM (GMT+8)
 - **Email response time**: Within 24 hours
 
-We're committed to getting back to you fast and taking good care of every user! 💪
+We're committed to getting back to you quickly and taking care of every user. 💪
