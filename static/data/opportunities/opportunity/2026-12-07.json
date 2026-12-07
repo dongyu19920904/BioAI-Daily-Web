@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-12-07",
+  "report_section": "opportunity",
+  "source_page": "/opportunity/2026-12/2026-12-07/",
+  "extraction_note": "机器提取不等于科学或商业核验；所有主推需继续查一手来源与真实需求。",
+  "extraction_status": "candidates_extracted",
+  "opportunities": [
+    {
+      "schema_version": 1,
+      "opportunity_id": "opp_f5e96617e28bf5c8",
+      "report_date": "2026-12-07",
+      "report_section": "opportunity",
+      "title": "骨骼力学感知与运动抗衰:内容选题 + 中文科普资料包",
+      "source_urls": [
+        "https://www.fightaging.org/archives/2026/12/mechanosensing-by-bone-tissue-acts-to-slow-aging-in-mice/"
+      ],
+      "source_verified": false,
+      "state": "needs_primary_source",
+      "state_reason": "已提取报道链接；尚未核验一手论文、试验或项目来源",
+      "target_user": "** 关注运动抗衰的中文内容消费者(小红书/公众号用户,30-55岁,有健身习惯或开始关注骨密度);健身科普账号的编辑;对肌肉骨骼健康感兴趣的可穿戴设备用户。",
+      "demand_claim": "** 付费意愿待验证。假设是:这类读者已经知道\"运动好\",但想要更有说服力的机制解释来支撑自己的健身动力或向家人推荐。资料包形式的机制科普是否真有付费需求,需要先测试内容反馈。",
+      "demand_verified": false,
+      "deliverable_hint": "** 一篇公众号/小红书图文,主题为\"负重运动影响衰老的可能机制:骨骼感知力学信号研究简报\";配一张对比表(有氧运动 vs. 负重运动在骨密度、肌肉量、潜在系统信号方面的比较,注明数据来源和研究阶段);后续可汇编为\"运动与抗衰研究观察\"资料包。",
+      "suggested_route": "structured_resource",
+      "risk_flags": [
+        "health_claim_review",
+        "commercial_hypothesis"
+      ],
+      "hypotheses": {
+        "success_metric": "** 48 小时内收藏量超过点赞量的 50%(收藏表示信息价值认可),或有 3 条以上真实问题评论;7 天内有 1 次以上私信询问资料出处或更多内容。",
+        "stop_condition": "** 48 小时内互动为零或仅有泛泛点赞、收藏低于 5,则说明该话题对该账号的读者暂无吸引力,不继续投入制作资料包。",
+        "upgrade_path": "** 内容反馈达标后,可汇编\"运动抗衰研究月报\"资料包(低价);进一步可做运动 + 可穿戴数据整合的选题系列;有社群基础后可开轻咨询问答。"
+      },
+      "primary_source_candidates": []
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "opp_f5e96617e28bf5c8:discover_primary_source",
+      "opportunity_id": "opp_f5e96617e28bf5c8",
+      "kind": "discover_primary_source",
+      "status": "pending_automation",
+      "description_zh": "自动继续检索一手论文、试验或机构来源",
+      "depends_on": []
+    },
+    {
+      "task_id": "opp_f5e96617e28bf5c8:validate_demand",
+      "opportunity_id": "opp_f5e96617e28bf5c8",
+      "kind": "validate_demand",
+      "status": "pending_automation",
+      "description_zh": "自动整理真实用户问题与替代方案；缺少行为数据时保持需求未验证",
+      "depends_on": []
+    }
+  ]
+}
