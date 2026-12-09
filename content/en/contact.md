@@ -4,23 +4,23 @@ type: page
 sidebar:
   exclude: true
 ---
-# Contact Aivola
+# Contact Aiwoola
 
-Thanks for visiting the Aivola AI Daily! We'd love to hear your thoughts and feedback.
+Thanks for checking out the Aiwoola AI Daily! We'd love to hear your thoughts and suggestions. 😊
 
-Got questions, partnership ideas, or need help with AI tool accounts? Reach out through any of the channels below.
+Got questions, partnership ideas, or need help with an AI tool account? Here's how to reach us.
 
 ---
 
-## 📬 Contact Us
+## Contact Options
 
-### WeChat Support
+### Customer Service on WeChat
 
 **WeChat ID: aiwoola**
 
-Scan the QR code or search the ID to add our support team and get help with:
-- 🛒 AI tool account purchase inquiries
-- 💡 Technical support for usage questions
+Scan the QR code or search for us to get:
+- 🛒 Advice on buying AI tool accounts
+- 💡 Tech support for usage questions
 - 🤝 Business partnership discussions
 - 📰 Content submissions and suggestions
 
@@ -30,23 +30,23 @@ Scan the QR code or search the ID to add our support team and get help with:
 
 Best for:
 - Detailed technical questions
-- Business partnership proposals
+- Business proposals
 - Bulk purchase inquiries
 
 ### Official Website
 
 **[https://aivora.cn](https://aivora.cn)**
 
-Visit the site to check out:
-- Latest account plan pricing
+Visit our site to find:
+- The latest account plans and pricing
 - Terms of service and guarantees
 - User guides
 
 ---
 
-## ⏰ Support Hours
+## Service Hours
 
-- **Live support**: Daily, 9:00 AM – 11:00 PM (GMT+8)
-- **Email response time**: Within 24 hours
+- **Customer service online**: 9:00 - 23:00 daily (GMT+8)
+- **Email response time**: within 24 hours
 
-We're committed to getting back to you fast and taking good care of every user! 💪
+We promise quick responses and personal care for every user! 💪
