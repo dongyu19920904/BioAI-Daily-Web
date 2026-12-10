@@ -1,9 +1,9 @@
 ---
 linkTitle: AI生命延续学日报
-title: 'AI生命延续学日报 2026/12/8'
+title: 'AI生命延续学日报 2026/12/10'
 breadcrumbs: false
-next: /2026-12/2026-12-08
-description: '2026-12-08 AI生命延续学日报：延长关节细胞端粒，小鼠骨关节炎明显减轻；AI 模型 LURIA 将脑区结构与认知功能挂钩，阿尔茨海默早期检测准确率提升；AI 药物设计模型 LQ-Molecule 以百倍速度模拟蛋白质动态。聚焦来源、证据阶段和实际应用距离。'
+next: /2026-12/2026-12-10
+description: '2026-12-10 AI生命延续学日报：AI编码智能体49小时写出比现有工具快数倍的分子动力学引擎；纳米材料用离子云包围神经元，促进脊髓损伤小鼠功能恢复；语音AI检测认知衰退：Transformer中间层比最终层更有判断力。聚焦来源、证据阶段和实际应用距离。'
 cascade:
   type: docs
 ---
@@ -11,87 +11,89 @@ cascade:
 ## **今日摘要**
 
 ```
-小鼠研究发现延长关节细胞端粒后骨关节炎明显减轻，人体细胞实验也观察到类似改善。
-一个脑部影像AI模型在外部队列中区分早期阿尔茨海默与轻度认知损害的准确率有所提升。
-两项结果均未在真实临床流程中前瞻性验证，从实验室到诊断应用仍有距离。
+AI编码智能体用约49小时重写出速度数倍于现有工具的分子动力学引擎。
+纳米材料在小鼠脊髓损伤实验中观察到神经元存活率和后肢功能有所改善。
+分子动力学引擎结果来自预印本和特定蛋白质体系基准测试，尚未经同行评审。
 ```
 
-## **🔥 今日焦点 TOP 10**
+## **🔥 今日焦点 TOP 9**
 
-### 1. 延长关节细胞端粒，小鼠骨关节炎明显减轻
+### 1. AI编码智能体49小时写出比现有工具快数倍的分子动力学引擎
 
-研究人员用转基因方法让患骨关节炎小鼠的软骨细胞（负责维持关节软骨的细胞）高量表达端粒酶逆转录酶 TERT，端粒酶能延长染色体末端的保护性"帽子"结构端粒。据 [Lifespan.io 的报道](https://lifespan.io/a-telomere-focused-approach-to-arthritis/)，注射胶原酶诱发关节损伤后 42 天，改造鼠的软骨退化程度显著低于对照组，细胞衰老相关的炎症信号（SASP）和氧化性 DNA 损伤也大幅减少。研究组还向人体软骨细胞递送 TERT mRNA，发现衰老标记物同样下降，软骨细胞特有的身份基因 SOX9 得到维持。由于端粒缩短也是细胞自然抑制癌变的机制之一，该疗法若进入人体试验，安全边界需要格外谨慎地评估；目前结果仍停留在小鼠和离体细胞阶段。
+据[论文索引/摘要](https://papers.cool/arxiv/2612.15283)，最多20个AI编码智能体并行工作约49小时，从2009年的ACEMD源码出发，重写出一个GPU分子动力学引擎acemd-engine。分子动力学模拟是药物研发中计算蛋白质与小分子如何运动和结合的核心工具，速度直接决定能筛选多少候选药物。在测试的蛋白质体系中，acemd-engine比OpenMM快3.8至4.4倍，相对结合自由能计算比AToM-OpenMM快6.5至6.8倍，精度在同等标准内。研究者设置了物理验证关卡——智能体两次生成了更快但验证不严格的版本，每次都被新增的物理测试拦下后重来。acemd-engine已以MIT许可证开源，具体基准数据和代码可在论文中核查；这是预印本研究，尚未经过同行评审。
 
-![A Telomere-Focused Approach to Arthritis](https://lifespan.io/wp-content/uploads/2026/12/TERT-262x187.png)
+### 2. 纳米材料用离子云包围神经元，促进脊髓损伤小鼠功能恢复
 
-### 2. AI 模型 LURIA 将脑区结构与认知功能挂钩，阿尔茨海默早期检测准确率提升
+据[GEN的报道](https://www.genengnews.com/topics/translational-medicine/ion-cloud-nanostructures-give-neurons-a-boost-support-functional-recovery-in-mice-with-spinal-cord-injury/)，西北大学团队在《Nature Materials》发表研究，开发出一种由超细肽纤维构成的生物材料，纤维表面能吸附异常密集的正电荷离子云。神经元的正常放电和信号传递依赖钠、钾等离子的持续供应，这种材料相当于在细胞周围建了一个不断补充离子的微型储库。在体外实验中，小鼠和人类神经元长在该材料上后分支更多、网络更成熟、电信号更活跃；在严重脊髓损伤的小鼠实验中，注射该材料后12周内，治疗组的神经元存活率和后肢功能恢复均优于对照组。目前所有结果均来自细胞和动物实验，能否在人体产生同等效果尚不清楚。
 
-预印本介绍了一个名为 LURIA 的脑部 MRI 分析模型，它在学习时同时读取 MRI 解剖信息和认知测评结果，推断时只需 MRI 图像。核心设计是为记忆、执行功能等不同认知域各建一个"认知令牌"，使模型知道哪块脑区对哪种认知最重要。据[论文索引/摘要](https://papers.cool/arxiv/2612.09329)，在外部队列 AIBL 上，LURIA 区分认知正常与轻度认知损害（MCI）的 AUROC 比现有最强 MRI 基础模型高 6.1%，区分 MCI 与阿尔茨海默病高 20.3%。这是在模型不重新训练的条件下测出的外部泛化结果，但仍属回顾性评估，尚未在真实临床流程中前瞻性验证。
+![离子云包围超分子纳米纤维示意图](https://www.genengnews.com/wp-content/uploads/2026/12/Low-Res_ion-cloud2-300x195.jpg)
 
-### 3. AI 药物设计模型 LQ-Molecule 以百倍速度模拟蛋白质动态
+### 3. 语音AI检测认知衰退：Transformer中间层比最终层更有判断力
 
-传统计算机模拟（显式溶剂增强采样）预测蛋白质如何运动极耗资源；[论文索引/摘要](https://papers.cool/arxiv/2612.11317)报告了预印本 LQ-Molecule，一个覆盖蛋白质、蛋白质-配体复合物和核酸的全原子动力学生成模型。它在单张 GPU 上跑出的轨迹速度比对照方法快逾 100 倍，在 262 个系统的五项基准中综合表现为同类最优，生成的构象集合与实验观测值的吻合度也优于静态结构。该模型还能直接生成分子间结合与解离的过渡路径，对发现隐蔽药物口袋有潜在价值；目前结果为计算基准，能否加速真实药物开发仍待实验验证。
+据[论文索引/摘要](https://papers.cool/arxiv/2612.14296)，研究者在DementiaBank Pitt语料库（一个用于痴呆检测研究的标准语音数据集）上，逐层探测wav2vec 2.0这一语音预训练模型的12个Transformer层，分析哪一层的特征最能区分有无认知障碍。结果显示，第6层（中间层）的诊断信号最强，而非通常被直接使用的最后一层；研究者认为中间层携带更多与语言之外相关的声学特征，如停顿节奏等。此外，去除超过0.5秒的沉默片段在逻辑回归探针下略微提升了检测效果，但效果因配置而异。这是在单一语料库上的探索性实验，尚不能说明该方法在临床中能可靠地筛查认知衰退。
 
-### 4. 结构-药物设计框架 Gen-ESNN 大幅减少生成分子的空间碰撞
+### 4. 手腕运动传感器配合预训练模型，尝试区分轻度认知障碍
 
-基于结构的药物设计需要生成的分子不仅化学合理，还得和靶蛋白口袋在三维空间中契合。[预印本](https://papers.cool/arxiv/2612.11198)提出 Gen-ESNN，在等变图神经网络（一种能处理三维旋转对称性的网络结构）中加入"层鞘神经网络"模块，让模型学习原子间传递几何方向信息的方式。在四组实验设置中，该框架将分子内部原子非物理性重叠（立体碰撞）减少了 43%–81%，蛋白质-配体相互作用恢复率和类药性也有改善。全部结果来自计算评测，尚未经过湿实验验证。
+据[论文索引/摘要](https://papers.cool/arxiv/2612.14511)，研究者对150名临床确诊的参与者（认知正常与轻度认知障碍各一组）使用六天手腕加速度计数据，微调了在29,307名公开健康调查参与者上预训练的Pretrained Actigraphy Transformer（PAT）模型。轻度认知障碍（MCI）是痴呆的前驱阶段，患者记忆或认知出现可察觉下降但尚未严重影响日常生活。模型区分两组的AUC约为0.70，与传统手工特征方法相当，但可解释性分析显示，夜间活动增多和白天活动减少这两种模式都指向MCI分类。这是单队列概念验证，样本量小，结果需在更大人群中验证。
 
-### 5. 阿尔茨海默 MRI 纵向研究综述：临床转化的主要障碍是证据质量
+### 5. 足部感觉减退与老年人死亡风险升高存在关联
 
-[预印本综述](https://papers.cool/arxiv/2612.09783)系统梳理了三类方法——脑萎缩定量、疾病进展建模和临床转归预测——如何分头发展却彼此脱节。综述指出，外部队列验证在部分研究中存在但设计不统一，校准和不确定度报告少见，目前尚无研究在常规临床中进行前瞻性评估；主要障碍不是模型不够复杂，而是不同研究之间的队列、终点和评估标准差异过大，难以互相比较。这份综述本身不提供新实验数据，意义在于给该领域指出下一步需要解决的方法论问题。
+据[News-Medical的报道](https://www.news-medical.net/news/20261209/Poor-peripheral-nerve-function-associated-with-increased-mortality-risk-in-older-adults.aspx)，一项针对老年人的新研究发现，足部感觉减退及其他周围神经功能受损的迹象与更早死亡的风险升高相关。周围神经功能是指四肢末端传递触觉、压力和温度信号的神经系统，随年龄增长自然退化。具体样本量、观察时长和风险数值，素材中未给出，需参阅原文核查；这是观察性研究，只能说明关联，不能证明神经退化直接导致死亡。
 
-### 6. 病理切片 AI 工具 HETA 在近四千名癌症患者中验证六项预后指标
+### 6. 一个大模型同时分割三种PET/CT示踪剂的肿瘤病灶
 
-H&E 染色切片是病理诊断的基础，但人工读片难以标准化。[预印本](https://papers.cool/arxiv/2612.11642)在癌症基因组图谱（TCGA）10 种癌型、3,946 名患者的数据中，用 AI 工具 HETA 自动提取免疫浸润、增殖、核异型、坏死、血管化共六项已知预后指标，结果在校正年龄、性别和分期后仍与生存预后相关，并与转录组和基因组数据方向一致。合并多项指标比单项指标更能区分高危患者。研究使用的是回顾性公开数据集，工具在临床诊断中的实际性能还需前瞻性研究确认。
+据[论文索引/摘要](https://papers.cool/arxiv/2612.13994)，MM-PET-AI是一个用2,814例全身PET/CT扫描训练的分割模型，能在不预先告知所用示踪剂的情况下，同时处理FDG、DOTATATE和PSMA三种放射性示踪剂的扫描图像。全身PET/CT扫描通过注射示踪剂检测肿瘤病灶，不同示踪剂针对不同肿瘤类型，以往往往需要分别建模。在532例测试集上，MM-PET-AI的Dice相似系数为0.602，优于nnU-Net的0.537；扫描级别病灶检出敏感性为89.0%。模型权重和一行命令推理工具已开源，仓库地址见[MM-PET-AI](https://github.com/NIH-MIP/MM-PET-AI)；目前为预印本，所有结果均为分割精度评测，不代表临床诊断能力。
 
-### 7. 口服 GLP-1 药片 aleniglipron 进入 3 期试验，2028 年读出结果
+### 7. 阿尔茨海默症研究用LLM辅助因果图发现：在NACC数据集上方向性F1从0.133升至0.400
 
-GLP-1 是一种能抑制食欲、降低血糖的肠道激素；目前市场上的相关药物多为注射剂。据 [Longevity.Technology 的报道](https://longevity.technology/news/oral-glp-1-pill-heads-for-2028-readout-as-costs-triple/)，Structure Therapeutics 于 2026 年 8 月启动 aleniglipron 的 3 期试验 ACCOMPLISH，计划纳入最多 4,700 名受试者与安慰剂对照，预计 2028 年公布结果。此前长期随访数据显示该药可使体重下降最高 16.2%。同时运行两项大型试验使该公司季度研发开支大幅增加；3 期结果尚未出炉，目前的体重数据不能直接代表长期健康获益。
+据[论文索引/摘要](https://papers.cool/arxiv/2612.14201)，研究者测试了一种混合流程：先用统计算法从数据确定因果方向，对数据无法判断的变量对再让大语言模型（LLM）依据文献给出方向，构建阿尔茨海默症相关因素的因果图。在NACC队列上，这一混合流程使因果方向的F1分数从0.133提升至0.400，但置信区间包含零，统计不确定性较大；研究者还用"变量顺序互换"测试发现，部分方向判断随变量列出顺序改变，提示LLM存在位置偏差。在ADNI队列上，数据本身已能决定所有变量对的方向，LLM几乎没有介入空间。这是两个真实阿尔茨海默症队列上的探索性评测，结果不能外推为LLM能可靠推断疾病因果机制。
 
-[![来源配图：Oral GLP-1 pill heads for 2028 readout as costs triple](https://longevity.technology/wp-content/uploads/2026/12/weight-loss-pill-aleniglipron-enters-phase-3-trials-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/oral-glp-1-pill-heads-for-2028-readout-as-costs-triple/)
+### 8. 骨关节炎三年研究：功能状态并非只会持续下降
 
-### 8. 哥本哈根团队在糖尿病小鼠中用免疫疗法靶向基因组内古老病毒序列
+据[News-Medical的报道](https://www.news-medical.net/news/20261210/Osteoarthritis-doesne28099t-have-to-mean-a-steady-decline-in-mobility.aspx)，一项历时三年的研究挑战了骨关节炎（关节软骨磨损导致疼痛和活动受限的常见老年病）必然持续恶化的假设，在不同年龄组和不同基线功能水平的患者中，均观察到功能改善的情况。具体样本量、改善幅度和干预方式，素材中未提供，需查阅原文核查；观察到改善不等于所有患者都能改善，也不能直接推断特定干预的效果。
 
-人类基因组中埋藏着远古逆转录病毒留下的 DNA 片段（内源性逆转录病毒，HERV），通常处于沉默状态，但在某些疾病状态下会被激活。据 [Longevity.Technology 的报道](https://longevity.technology/news/ancient-viral-dna-targeted-in-diabetic-mice/)，哥本哈根一支团队训练免疫系统识别其中一段序列，在重度 2 型糖尿病小鼠模型中观察到血糖控制改善。这是一条少见的研究路径——将自身基因组中的"病毒遗迹"作为免疫干预靶点。目前仅在小鼠中测试，机制和人体安全性均待进一步研究。
+[![来源配图：Osteoarthritis doesn’t have to mean a steady decline in mobility](https://www.news-medical.net/images/news/ImageForNews_854029_17968988626424550.jpg)](https://www.news-medical.net/news/20261210/Osteoarthritis-doesne28099t-have-to-mean-a-steady-decline-in-mobility.aspx)
 
-[![来源配图：Ancient viral DNA targeted in diabetic mice](https://longevity.technology/wp-content/uploads/2026/12/ancient-viral-dna-targeted-in-diabetic-mice-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/ancient-viral-dna-targeted-in-diabetic-mice/)
+### 9. FDA同意Annovis合并两项试验安全数据，推进buntanetap新药申请
 
-### 9. 从 T1 加权 MRI 预测脑白质连接图：BrainGraphFormer 可处理常规扫描
+据[Longevity.Technology的报道](https://longevity.technology/news/fda-agrees-to-combine-annovis-alzheimers-and-parkinsons-data/)，Annovis Bio宣布FDA同意其将阿尔茨海默症和帕金森病临床试验的安全性数据合并入同一数据库，用于buntanetap的新药申请（NDA）。buntanetap是一种在研口服日服一次的药物，同时针对这两种神经退行性疾病。这一步骤是提交完整新药申请前的监管流程确认，仍需等待DUET-AD试验数据，不代表该药已证明临床疗效或获得批准。
 
-脑结构连接组（大脑各区域之间白质纤维束的全局图谱）通常需要扩散 MRI 才能获取，而扩散 MRI 在常规临床中并不总是可得。[预印本](https://papers.cool/arxiv/2612.11648)报告了 BrainGraphFormer（BGF），一个从标准 T1 加权 MRI 直接预测连接图的模型，在人类连接组项目（HCP）1,040 名受试者上训练。在 AAL3 图谱下，BGF 根据预测连接组识别出 84% 受试者的个体身份，而最强对照基线仅为 3.8%；剔除模型最不确定的一半连接后，预测误差下降 20.5%。结果基于 HCP 健康成人数据，在神经或精神疾病患者中的性能仍待验证。
-
-### 10. Generation Lab 宣称两种已批准药物组合可系统性重置衰老，计划直接启动 2 期试验
-
-据 [Longevity.Technology 的报道](https://longevity.technology/news/generation-lab-says-systemic-reset-for-aging-is-coming/)，Generation Lab 的 Alina Su 和 Irina Conboy 博士在播客中表示，他们认为两种已获 FDA 批准的药物联合使用可实现全身性衰老重置，并计划跳过 1 期直接进入 2 期临床试验。报道来自播客访谈，尚无同行评审数据公开；FDA 已批准不代表该组合用于抗衰老已获批，直接启动 2 期的可行性也需监管机构确认。
-
-[![来源配图：Generation Lab says ‘systemic reset’ for aging is coming](https://longevity.technology/wp-content/uploads/2026/12/Podcast-hero-45-1024x683.jpg)](https://longevity.technology/news/generation-lab-says-systemic-reset-for-aging-is-coming/)
-
----
-
-## **⚡ 产品与功能更新**
-
-### AI 设计细胞特异性 DNA 开关，有望提升基因疗法靶向性
-
-激活特定细胞类型的基因同时让其他细胞保持沉默，是基因疗法精准性的核心难题。据 [News-Medical 的报道](https://www.news-medical.net/news/20261207/New-AI-method-designs-custom-DNA-switches-for-specific-cells.aspx)，研究人员开发了一种 AI 方法，可针对指定细胞类型设计定制化"DNA 开关"（即启动子或调控元件）。报道为摘要级，具体模型架构、验证细胞类型和测试数量等数据待核查原文。
+[![来源配图：FDA agrees to combine Annovis’ Alzheimer’s and Parkinson’s data](https://longevity.technology/wp-content/uploads/2026/12/fda-agrees-to-combine-annovis-alzheimers-and-parkinsons-data-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/fda-agrees-to-combine-annovis-alzheimers-and-parkinsons-data/)
 
 ---
 
 ## **🧪 前沿研究**
 
-### 同时读取 MRI 和 PET 图像，三分类阿尔茨海默诊断准确率达 75.5%
+### 病理图像跨数据集细胞分类：CellUDA无监督迁移框架
 
-大多数深度学习方法只用单一脑影像模态诊断阿尔茨海默病，而 MRI 反映脑结构萎缩，PET 反映代谢活动，两者携带的信息不完全重叠。[预印本](https://papers.cool/arxiv/2612.09029)提出 Multimodal-DFG 框架，用预训练视觉 Transformer 分别提取两种图像特征后融合，再经 INCA 特征选择筛出最具信息量的维度。在 ADNI 数据集患者级别 5 折交叉验证下，三分类（阿尔茨海默、轻度认知损害、认知正常）平均准确率 75.5%，平均 AUC 0.93，优于单用 MRI（68.7%）或 PET（60.3%）的基线。研究基于回顾性公开数据，尚不能说明在临床实际场景下的诊断性能。
+据[论文索引/摘要](https://papers.cool/arxiv/2612.15465)，CellUDA是一个轻量级无监督域适应框架，解决的问题是：深度学习模型在一个医院的病理切片图像上训练后，换到另一家医院的图像（染色、扫描设备不同）时分类性能下降。框架基于"均值教师"范式，对细胞实例的特征向量做增强并过滤伪标签，无需病理科医生在新域重新标注。在CoNSeP等多个公开基准上，宏F1分数最高提升5.6%，训练速度至少提高5倍，GPU显存使用减少10至40 GB。代码已开源于[CellUDA仓库](https://github.com/hp10086/CellUDA)；结果为基准测试数据，尚未在临床部署场景中验证泛化能力。
 
-### 智能鞋垫监测痴呆患者步态与跌倒风险的早期系统
+### DrugLens：药物发现中针对不同蛋白靶点学习专属评分标准
 
-痴呆患者步态异常会大幅增加跌倒风险，但腕带、挂件等可穿戴设备常因病患抵触而被遗弃。[预印本](https://papers.cool/arxiv/2612.08467)报告了一款内嵌惯性测量单元和 16 点足底压力阵列的智能鞋垫，并公开了采集自六类临床相关动作的标注数据集。在分类测试中，混合卷积-循环神经网络表现最优。系统设计兼顾隐私保护，本文为初期阶段，仍需在更大规模的痴呆人群中验证实际跌倒预测效果。
+据[论文索引/摘要](https://papers.cool/arxiv/2612.14272)，现有蛋白质-配体亲和力排序模型普遍对所有蛋白靶点共用同一打分标准，DrugLens在此基础上引入轻量级的靶点条件适配，使同一表示空间内为不同靶点学习专属评分方式。在亲和力排序基准上达到当前最优，且在只有5个已标注配体时仍能适配未见过的新靶点。这是基准评测结果，从计算打分到真实药物活性之间还需实验验证。
 
 ---
 
 ## **◎ 行业变化与个人影响**
 
-### 体力劳动者健康损耗加速，研究者呼吁为延迟退休政策补上支持措施
+### 基因治疗生产质量标准：美国药典发布病毒载体参考材料指南
 
-随着各国退休年龄延后，长期从事体力劳动的工人面临的健康压力被系统性低估。据 [News-Medical 的报道](https://www.news-medical.net/news/20261208/Physically-demanding-jobs-chip-away-at-workers-health-over-time.aspx)，加拿大研究者指出，大量体力劳动者在达到法定退休年龄之前就已难以坚持工作。报道为摘要级，具体队列规模、追踪时长和干预建议待核查原文；与延寿政策讨论的关联在于：单纯延长工作年限若不配套职业健康措施，可能加快而非减缓劳动者的健康衰退。
+据[GEN的报道](https://www.genengnews.com/resources/ebooks/measuring-what-matters-in-viral-vector-production/)，美国药典（USP）发布电子书，聚焦腺相关病毒（AAV）和慢病毒载体这两类常用基因治疗递送工具的生产质控问题。参考标准是一种经过充分表征的基准材料，实验室用它判断自己的检测方法是否可靠、不同时间和地点的结果是否可比。指南涵盖基因组拷贝数定量、空壳与满壳AAV颗粒区分、残余质粒DNA检测等关键质控步骤。这是行业技术指南，目的是帮助制造商减少批次间差异和监管审查中的不确定性，不代表现有基因疗法疗效有新进展。
+
+[![来源配图：Measuring What Matters in Viral Vector Production](https://www.genengnews.com/wp-content/uploads/2026/12/GEN-USP-Cover-10.26-232x300.jpg)](https://www.genengnews.com/resources/ebooks/measuring-what-matters-in-viral-vector-production/)
 
 ---
+
+## **⌘ 开源 TOP 项目**
+
+### ai-2070/biomarker-tracker：本地运行的生物标志物追踪与生物年龄估算工具
+
+[biomarker-tracker](https://github.com/ai-2070/biomarker-tracker) 是一个本地优先、不联网、不需要注册账号的个人健康数据管理工具，帮助用户整理多年的血液检验结果和身体数据，并基于 PhenoAge 算法估算生物年龄。PhenoAge 是一种利用多项血液指标综合估算生理衰老程度的评分方法，与实际年龄的差值属于估算指标，不能直接解读为个人健康已改善或风险已确定变化。工具还提供各项指标的通俗解释，以及带引用来源的饮食、补充剂和生活方式相关研究查询，以及可选的 AI 助手。仓库描述未说明操作系统要求和依赖安装方式，许可证信息待查阅仓库核实；目前 Stars 为 3，处于早期阶段。
+
+---
+
+## **❓ 相关问题**
+
+### acemd-engine 比现有工具快这么多，是否意味着药物研发会大幅提速？
+
+速度提升主要体现在分子动力学模拟这一计算步骤上，这是药物研发中筛选候选分子时的重要环节，更快的模拟意味着同等时间内能评估更多化合物。但从计算结果到确认药效，还需经过细胞实验、动物实验和多阶段临床试验，模拟速度只影响其中一个环节。[论文](https://papers.cool/arxiv/2612.15283)报告的是在特定蛋白质体系上的基准测试数据，尚未覆盖所有常见药物发现场景，这是预印本，结论待同行评审确认。
