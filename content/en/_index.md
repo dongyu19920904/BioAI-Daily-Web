@@ -1,8 +1,8 @@
 ---
 linkTitle: AI生命延续学日报
-title: AI生命延续学日报 2026/12/8
+title: AI生命延续学日报 2026/12/11
 breadcrumbs: false
-next: /en/2026-12/2026-12-08
+next: /en/2026-12/2026-12-11
 description: Daily AI + longevity news and insights, tracking aging biology, rejuvenation,
   biological age, lifespan interventions, and related tools and models.
 cascade:
@@ -11,85 +11,89 @@ cascade:
 ## **Today's Summary**
 
 ```
-Mouse study finds that extending joint cell telomeres significantly reduces osteoarthritis; similar improvements observed in human cell experiments.
-A brain imaging AI model shows improved accuracy in distinguishing early Alzheimer's from mild cognitive impairment in an external cohort.
-Neither result has been prospectively validated in real clinical workflows — there's still a long way to go from lab to diagnostic application.
+A weight-loss drug outperformed existing competitors in clinical trials, but its discontinuation rate due to side effects is roughly double.
+Epigenome editing showed early signals of muscle improvement in initial human trials, but no control group exists yet.
+The weight-loss trial is still in clinical stages and not yet approved; results don't confirm efficacy.
 ```
 
-## **🔥 Today's Top 10 Highlights**
+## **🔥 Today's Top 9 Highlights**
 
-### 1. Extending Joint Cell Telomeres Significantly Reduces Osteoarthritis in Mice
+### 1. Silencing One Protein Preserved Hearing in Mice Before High-Frequency Loss Hit
 
-Researchers used a transgenic approach to make chondrocytes (the cells responsible for maintaining joint cartilage) in osteoarthritic mice highly express telomerase reverse transcriptase TERT — an enzyme that extends the protective "cap" structures at chromosome ends, known as telomeres. According to [a report by Lifespan.io](https://lifespan.io/a-telomere-focused-approach-to-arthritis/), 42 days after collagenase-induced joint damage, modified mice showed significantly less cartilage degradation than controls, with major reductions in senescence-associated inflammatory signaling (SASP) and oxidative DNA damage. The team also delivered TERT mRNA into human chondrocytes, finding that senescence markers similarly declined and that SOX9 — a key identity gene for chondrocytes — was maintained. Since telomere shortening is also one of the body's natural mechanisms for suppressing cancer, the safety boundaries of this therapy would need extremely careful assessment before human trials; for now, results remain at the mouse and ex vivo cell stage. 🦴
+Researchers confirmed, per a [report](https://lifespan.io/a-promising-target-for-preserving-hearing/) on Lifespan.io, that heat shock protein Hspa13 — a molecule that helps maintain proper protein folding under cellular stress, residing in the endoplasmic reticulum — is highly activated in the inner ears of rapidly-deafening DBA/2J mice. By week 8, inner ear hair cells and conducting neurons die off in sync, matching the timing of Hspa13 upregulation. Researchers silenced it before hearing loss occurred using an AAV (adeno-associated virus, a common gene delivery vector), and treated mice could hear high-frequency sounds that control mice couldn't. The key caveat: these experiments were done only in rapidly-deafening inbred mice, so whether this works in normal mice or humans remains unknown. The protein family also functions differently across tissues, so silencing it could affect other stress-response pathways. 🧬
 
-![A Telomere-Focused Approach to Arthritis](https://lifespan.io/wp-content/uploads/2026/12/TERT-262x187.png)
+[![A Promising Target for Preserving Hearing](https://lifespan.io/wp-content/uploads/2026/12/DNA-262x187.png)](https://lifespan.io/a-promising-target-for-preserving-hearing/)
 
-### 2. LURIA Links Brain Structure to Cognitive Function, Boosting Early Alzheimer's Detection Accuracy
+### 2. Eli Lilly's New Weight-Loss Drug Retatrutide Beat Its Own Zepbound in an 80-Week Head-to-Head
 
-A preprint introduces LURIA, a brain MRI analysis model that learns from both MRI anatomical data and cognitive assessment results during training, but only needs MRI images at inference time. Its core design builds a separate "cognitive token" for each domain like memory and executive function, teaching the model which brain regions matter most for which cognitive abilities. According to the [paper index/abstract](https://papers.cool/arxiv/2612.09329), on the external cohort AIBL, LURIA's AUROC for distinguishing cognitively normal individuals from mild cognitive impairment (MCI) was 6.1% higher than the best existing MRI foundation model, and 20.3% higher for distinguishing MCI from Alzheimer's disease. These are external generalization results obtained without retraining the model, though they remain retrospective evaluations — no prospective validation in real clinical workflows yet. 🧠
+Eli Lilly put its investigational drug retatrutide directly up against its own existing weight-loss drug Zepbound (tirzepatide), and according to a [Longevity.Technology report](https://longevity.technology/news/lillys-retatrutide-beats-its-own-zepbound-head-on/), after 80 weeks the retatrutide group lost an average of 25.7% body weight versus 20.3% for Zepbound. Both drugs target incretin receptors that regulate appetite and metabolism, but retatrutide activates three receptors simultaneously while Zepbound hits only two. The trade-off is a discontinuation rate due to side effects roughly double that of Zepbound. Retatrutide is still in clinical trials and hasn't been approved yet. 💊
 
-### 3. AI Drug Design Model LQ-Molecule Simulates Protein Dynamics 100x Faster
+[![Lilly's retatrutide beats its own Zepbound head-on](https://longevity.technology/wp-content/uploads/2026/12/lillys-retatrutide-beats-its-own-zepbound-head-on-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/lillys-retatrutide-beats-its-own-zepbound-head-on/)
 
-Traditional computational simulations (explicit solvent enhanced sampling) are extremely resource-intensive for predicting protein movement. A [paper index/abstract](https://papers.cool/arxiv/2612.11317) reports LQ-Molecule, a preprint describing an all-atom dynamics generative model covering proteins, protein-ligand complexes, and nucleic acids. It runs trajectories on a single GPU over 100x faster than the reference method, achieves state-of-the-art performance across five benchmarks on 262 systems, and generates conformational ensembles that agree with experimental observations better than static structures. The model can also directly generate transition pathways for intermolecular binding and unbinding, which is potentially valuable for discovering cryptic drug pockets. Current results are computational benchmarks only — whether this actually accelerates real drug development still needs experimental validation. ⚡
+### 3. Epigenome Editing's First Open U.S. Clinical Study Reported Six-Month Data
 
-### 4. Structure-Based Drug Design Framework Gen-ESNN Drastically Reduces Steric Clashes in Generated Molecules
+Epigenome editing doesn't cut DNA — it switches genes on or off by adding or removing chemical tags (methylation) at specific sites. Epicrispr Biotechnologies' EPI-321, currently the only open clinical study of an epigenetic editing therapy in the U.S., targets FSHD muscular dystrophy. Per a [GEN report](https://www.genengnews.com/topics/genome-editing/epigenomics-hits-the-mark/), the first 6 of 12 enrolled patients showed improvements in muscle volume and strength after six months, along with a drop in DUX4-related biomarkers. That said, this is open-label preliminary data with no control group, so drawing efficacy conclusions isn't warranted yet. In the same space, nChroma Bio's chronic hepatitis B epigenetic silencing therapy CRMA-1001 announced enrollment termination and restructuring in November 2026. 🧪
 
-Structure-based drug design requires generated molecules to be not just chemically reasonable, but to fit a target protein's binding pocket in 3D space. A [preprint](https://papers.cool/arxiv/2612.11198) proposes Gen-ESNN, which adds a "layer-sheath neural network" module to an equivariant graph neural network (a network architecture that handles 3D rotational symmetry), teaching the model how atoms pass geometric directional information to each other. Across four experimental settings, the framework reduced non-physical atomic overlaps (steric clashes) by 43%–81%, with improvements in protein-ligand interaction recovery rate and drug-likeness as well. All results come from computational evaluation and have not yet been wet-lab validated. 🔬
+[![Epigenomics Hits the Mark](https://www.genengnews.com/wp-content/uploads/2026/12/Labant_Epigenome_Epicrispr-1-scaled.jpg)](https://www.genengnews.com/topics/genome-editing/epigenomics-hits-the-mark/)
 
-### 5. Review of Longitudinal Alzheimer's MRI Studies: The Main Barrier to Clinical Translation Is Evidence Quality
+### 4. FragMCTS, an AI-Assisted Molecular Generation Framework, Hit State-of-the-Art on Protein Binding Design
 
-A [preprint review](https://papers.cool/arxiv/2612.09783) systematically maps three research streams — brain atrophy quantification, disease progression modeling, and clinical outcome prediction — showing how they've developed in parallel but remain disconnected from each other. The review notes that while some studies include external cohort validation, the designs are inconsistent; calibration and uncertainty reporting are rare; and no studies have prospectively evaluated these tools in routine clinical settings. The main barrier isn't model complexity — it's that cohorts, endpoints, and evaluation standards vary too much across studies to compare meaningfully. This review contributes no new experimental data; its value is in pointing the field toward the methodological problems that need solving next. 📋
+The preprint [FragMCTS](https://papers.cool/arxiv/2612.16789) proposes combining large language models (LLMs) with Monte Carlo Tree Search (MCTS — a search algorithm that repeatedly simulates choices to find optimal paths) for drug molecule design that satisfies multiple property constraints simultaneously. Unlike existing methods that rely on fixed fragment libraries, FragMCTS continuously expands its fragment library with newly generated molecules during the search process. It hit state-of-the-art scores on dual-target and multi-property benchmarks, and structural analysis shows generated fragments participate in predicted protein-ligand interactions — though this is a computational benchmark result only, with no experimental validation yet. 🤖
 
-### 6. Pathology AI Tool HETA Validates Six Prognostic Indicators Across Nearly 4,000 Cancer Patients
+### 5. RhoVER Machine Learning Framework Predicted Protein Electron Density at Near-Quantum Accuracy
 
-H&E stained slides are the foundation of pathological diagnosis, but manual reading is hard to standardize. A [preprint](https://papers.cool/arxiv/2612.11642) uses AI tool HETA to automatically extract six known prognostic indicators — immune infiltration, proliferation, nuclear atypia, necrosis, and vascularization — from The Cancer Genome Atlas (TCGA) data covering 10 cancer types and 3,946 patients. After adjusting for age, sex, and stage, results remained associated with survival prognosis and were directionally consistent with transcriptomic and genomic data. Combining multiple indicators outperformed any single indicator for identifying high-risk patients. The study uses retrospective public datasets; real-world clinical diagnostic performance still needs prospective confirmation. 🔭
+The preprint [RhoVER](https://papers.cool/arxiv/2612.17340) proposes a machine learning framework that directly predicts electron density of molecules and proteins from atomic coordinates. Electron density determines a molecule's chemical properties, but traditional quantum chemistry calculations are extremely expensive. RhoVER hit chemical accuracy on over 99% of equilibrium structures and successfully reproduced non-covalent interactions at the binding site between antiviral drug lenacapavir and the HIV capsid protein — something ordinary superimposed atomic models can't do. The paper claims it can handle systems with billions of atoms, though generalization on large biological systems still needs independent validation. ⚛️
 
-### 7. Oral GLP-1 Pill Aleniglipron Enters Phase 3 Trial, with Results Expected in 2028
+### 6. Human-AI Collaboration Reached the Top Tier in a Blind Drug Activity Prediction Contest
 
-GLP-1 is a gut hormone that suppresses appetite and lowers blood sugar — but most drugs in this class are injectable. According to [a report by Longevity.Technology](https://longevity.technology/news/oral-glp-1-pill-heads-for-2028-readout-as-costs-triple/), Structure Therapeutics launched the ACCOMPLISH Phase 3 trial for aleniglipron in August 2026, planning to enroll up to 4,700 participants against a placebo, with results expected in 2028. Prior long-term follow-up data showed the drug can produce up to 16.2% weight loss. Running two large trials simultaneously has significantly increased the company's quarterly R&D spending. Phase 3 results aren't in yet, and current weight data can't be directly equated with long-term health benefits. 💊
+The preprint [QSAR blind study case study](https://papers.cool/arxiv/2612.15914) documents a team using an LLM-driven agent plus human strategic guidance to compete in the OpenADMET nuclear receptor PXR induction potency prediction contest (PXR is a protein that regulates drug metabolism; its activation affects how quickly drugs break down in the body) — all within about 12 days. They ranked 13th out of 100 teams, landing in the Tier 1 top-performing statistical group, with a mean absolute error of 0.4221 across 260 compounds. The paper notes humans handled problem framing and final submission approval while the agent handled implementation and debugging. The authors think this hybrid workflow is competitive for scientific machine learning tasks, though the applicable scope and human effort ratio need further study. 🏆
 
-[![Source image: Oral GLP-1 pill heads for 2028 readout as costs triple](https://longevity.technology/wp-content/uploads/2026/12/weight-loss-pill-aleniglipron-enters-phase-3-trials-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/oral-glp-1-pill-heads-for-2028-readout-as-costs-triple/)
+### 7. Proteomics Tech Is Racing to Go Beyond Detection — Toward Actually Reading What's There
 
-### 8. Copenhagen Team Targets Ancient Viral Sequences in the Genome Using Immunotherapy in Diabetic Mice
+The proteome (all proteins a cell is actually making at a given moment) carries far more health information than the genome alone, but large-scale direct protein sequencing has always been a challenge. Per a [GEN review](https://www.genengnews.com/topics/omics/proteomics-decoding-the-unread-layer/), Pumpkinseed is using Raman spectroscopy to read single-protein sequences one amino acid at a time, currently reaching about 30 amino acids in length with a near-term target of 50. Portal Biotech is extending nanopore sequencing from DNA to full proteins, using machine learning to interpret the electrical signals generated as proteins pass through the nanopore. Alamar Biosciences' NULISAseq platform has launched a panel covering roughly 340 immune-related proteins. All three approaches are in early commercialization or R&D stages — high-throughput direct sequencing of the full proteome isn't here yet. 🔬
 
-Human genomes contain DNA fragments left behind by ancient retroviruses (endogenous retroviruses, HERVs), which are normally silenced but can be activated in certain disease states. According to [a report by Longevity.Technology](https://longevity.technology/news/ancient-viral-dna-targeted-in-diabetic-mice/), a Copenhagen team trained the immune system to recognize one such sequence, observing improved blood glucose control in a severe type 2 diabetic mouse model. This is an unusual research approach — using "viral remnants" embedded in the body's own genome as immune intervention targets. Testing has only been done in mice so far; both the mechanism and human safety profile need further investigation. 🧬
+[![Proteomics Decoding the Unread Layer](https://www.genengnews.com/wp-content/uploads/2026/12/Wiegel_JenDionne_Pumpkinseed_headshot._alt-300x300.jpg)](https://www.genengnews.com/topics/omics/proteomics-decoding-the-unread-layer/)
 
-[![Source image: Ancient viral DNA targeted in diabetic mice](https://longevity.technology/wp-content/uploads/2026/12/ancient-viral-dna-targeted-in-diabetic-mice-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/ancient-viral-dna-targeted-in-diabetic-mice/)
+### 8. IVGT, a Fine-Tuning Framework for Discrete Diffusion Models, Got Competitive Results on DNA and Protein Sequence Design
 
-### 9. BrainGraphFormer Predicts White Matter Connectivity Maps from Standard T1-Weighted MRI
+The preprint [IVGT (Iterative Value-Guided Tilting)](https://papers.cool/arxiv/2612.17203) proposes a fine-tuning algorithm for discrete diffusion models (generative models that gradually build sequences from noise) that doesn't need gradients from a reward function. Instead, it repeatedly learns a "value function" from black-box scoring to steer generation toward high-reward distributions. It performs comparably to existing methods on DNA sequence design, protein inverse folding (inferring amino acid sequences from a given structure), and text generation. Results are computational benchmarks for now — actual biological effectiveness still needs experimental validation.
 
-Brain structural connectomes — global maps of white matter fiber tracts between brain regions — normally require diffusion MRI to obtain, which isn't always available in routine clinical settings. A [preprint](https://papers.cool/arxiv/2612.11648) reports BrainGraphFormer (BGF), a model trained on 1,040 subjects from the Human Connectome Project (HCP) that directly predicts connectome maps from standard T1-weighted MRI. Under the AAL3 atlas, BGF identified 84% of subjects by their individual identity based on predicted connectomes, while the strongest baseline only reached 3.8%; discarding the half of connections the model was least certain about reduced prediction error by 20.5%. Results are based on HCP healthy adult data — performance in patients with neurological or psychiatric conditions still needs validation. 🗺️
+### 9. Cognitive Zeitgeist, a Framework Paper, Synthesized 160+ Studies Tracking How Tech Tools Shape Thinking Across Age Groups
 
-### 10. Generation Lab Claims Two Approved Drugs Combined Can Systemically Reset Aging, Plans to Jump Straight to Phase 2
-
-According to [a report by Longevity.Technology](https://longevity.technology/news/generation-lab-says-systemic-reset-for-aging-is-coming/), Generation Lab's Dr. Alina Su and Dr. Irina Conboy stated in a podcast that they believe combining two FDA-approved drugs can achieve a systemic aging reset, and they plan to skip Phase 1 and go directly to Phase 2 clinical trials. The report comes from a podcast interview with no peer-reviewed data publicly available yet. FDA approval of the individual drugs doesn't mean this combination has been approved for anti-aging use, and the feasibility of jumping straight to Phase 2 also needs regulatory confirmation. 🚀
-
-[![Source image: Generation Lab says 'systemic reset' for aging is coming](https://longevity.technology/wp-content/uploads/2026/12/Podcast-hero-45-1024x683.jpg)](https://longevity.technology/news/generation-lab-says-systemic-reset-for-aging-is-coming/)
+The preprint [Cognitive Zeitgeist](https://papers.cool/arxiv/2612.17326) integrates analysis of over 160 papers and proposes a multi-dimensional framework for measuring how tools — from writing and calculators to LLMs and brain-computer interfaces — affect cognition, covering dimensions like time, attention, augmentation, and atrophy. It also introduces an interactive tool called KChart for visual tracking. The paper spans populations from students to Alzheimer's patients. It hasn't been peer-reviewed yet, and the framework is review-based rather than providing original experimental data on cognitive change. 🧠
 
 ---
 
 ## **⚡ Product & Feature Updates**
 
-### AI Designs Cell-Specific DNA Switches That Could Improve Gene Therapy Targeting
+### Kernel Flow 2e: A Wearable That Reads Brain Waves and Blood Oxygen Simultaneously
 
-Getting a gene to activate in one specific cell type while staying silent in all others is one of the core precision challenges of gene therapy. According to [a report by News-Medical](https://www.news-medical.net/news/20261207/New-AI-method-designs-custom-DNA-switches-for-specific-cells.aspx), researchers have developed an AI method that designs custom "DNA switches" (i.e., promoters or regulatory elements) for specified cell types. The report is summary-level; specific model architecture, validated cell types, and test numbers require checking the original paper. 🎯
-
----
-
-## **🧪 Frontier Research**
-
-### Combining MRI and PET Achieves 75.5% Accuracy on Three-Class Alzheimer's Diagnosis
-
-Most deep learning approaches use a single brain imaging modality to diagnose Alzheimer's disease, but MRI captures structural atrophy while PET reflects metabolic activity — the two carry non-overlapping information. A [preprint](https://papers.cool/arxiv/2612.09029) proposes the Multimodal-DFG framework, which uses pretrained vision Transformers to extract features from both image types before fusing them, then applies INCA feature selection to filter out the most informative dimensions. On ADNI dataset patient-level 5-fold cross-validation, the three-class task (Alzheimer's, mild cognitive impairment, cognitively normal) achieved an average accuracy of 75.5% and average AUC of 0.93, outperforming MRI-only (68.7%) and PET-only (60.3%) baselines. The study uses retrospective public data and can't yet speak to diagnostic performance in real clinical scenarios.
-
-### Smart Insole System for Early Monitoring of Gait and Fall Risk in Dementia Patients
-
-Gait abnormalities in dementia patients dramatically increase fall risk, but wearables like wristbands and pendants are often abandoned due to patient resistance. A [preprint](https://papers.cool/arxiv/2612.08467) reports a smart insole embedding an inertial measurement unit and a 16-point plantar pressure array, along with a publicly released annotated dataset collected across six clinically relevant motion types. In classification tests, a hybrid convolutional-recurrent neural network performed best. The system is designed with privacy protection in mind. This is early-stage work and still needs validation of actual fall prediction performance in a larger dementia population. 👟
+Kernel's Flow 2e headset combines EEG (electroencephalography, which detects neural activity via scalp electrodes) with optical brain imaging (measuring blood oxygen in brain regions via light signals). Per a [Longevity.Technology report](https://longevity.technology/news/kernel-headset-reads-brain-waves-and-blood-oxygen/), the company plans to build an open dataset covering adults from age 18 to 80+. Kernel's goal is to make brain measurement as routine as taking blood pressure. What's publicly known so far is the dataset plan and device feature description — specific research design, data access terms, and clinical applications weren't detailed in the report. 🧠
 
 ---
 
 ## **◎ Industry Shifts & Personal Impact**
 
-### Physical Workers' Health Deteriorates Faster — Researchers Call for Support Measures to Accompany Delayed Retirement Policies
+### NIH FY2026 Funding Rankings: 26 Institutions Dropped Year-over-Year Amid Ongoing Federal Budget Deadlock
 
-As countries push back retirement ages, the health burden on workers in physically demanding jobs is being systematically underestimated. According to [a report by News-Medical](https://www.news-medical.net/news/20261208/Physically-demanding-jobs-chip-away-at-workers-health-over-time.aspx), Canadian researchers point out that many physical laborers struggle to continue working before they even reach the statutory retirement age. The report is summary-level; specific cohort size, follow-up duration, and intervention recommendations require checking the original paper. The connection to longevity policy discussions is straightforward: simply extending working years without pairing that with occupational health measures could accelerate rather than slow health decline among workers. 💼
+Among the top 50 NIH-funded institutions in fiscal year 2026 (through September 30, 2026), 26 saw funding increases and 24 saw decreases, per a [GEN report](https://www.genengnews.com/industry-news/top-50-nih-funded-institutions-of-fy-2026/). The biggest drops hit Vanderbilt (−17.1%), Fred Hutchinson (−13.6%), and Duke (−13.0%). The Trump administration proposed an 11% NIH budget cut earlier this year (from $46.5B down to $41.5B), while the House Appropriations Committee recommended holding steady with a small $100M increase — but the FY2027 budget still hasn't passed, and the December 11 deadline may well slip again. For aging and life sciences research institutions that depend on NIH funding, the direct impact of these fluctuations is project continuity uncertainty. Final appropriations are still up to Congress. 📉
+
+---
+
+## **⌘ Top Open Source Projects**
+
+### dayoonkwon/BioAge: Calculating Biological Age with Multiple Biomarker Algorithms
+
+[BioAge](https://github.com/dayoonkwon/BioAge) is an R package implementing multiple published algorithms for estimating biological age from blood biochemistry markers. Biological age estimates aging based on actual physical condition rather than birthdate, and different algorithms use different combinations of biomarkers so results will vary. It's a good fit for researchers with R experience who need to compare different biological age algorithms across cohort data. The repository README explains the source and usage of each algorithm, which is the best place to dig into specifics. The project has 199 stars and was last active on December 9, 2026 — check the license terms before using it. 🧬
+
+### pxsa/Digital-Biomarkers: A Curated Academic Journey Through Digital Biomarker Research
+
+[Digital-Biomarkers](https://github.com/pxsa/Digital-Biomarkers) is a repository the author describes as two years of accumulated academic research on digital biomarkers — signals collected from sensors or wearables to track health status. Documentation is sparse and it has 4 stars, so you'd need to actually browse the repo to see what data, code, or literature it contains. It's aimed at readers interested in a literature overview of digital biomarker research directions, not something to plug directly into production.
+
+---
+
+## **❓ Related Questions**
+
+### What's the Difference Between Epigenome Editing and Regular Gene Editing, and Can EPI-321's Early Data Tell Us Whether It Works?
+
+Regular gene editing (like CRISPR-Cas9) directly cuts or replaces DNA sequences — the change is permanent. Epigenome editing leaves the DNA sequence itself untouched, instead adding or removing chemical tags at specific sites to switch a gene on or off. EPI-321's published data covers the first 6 of 12 enrolled patients, who showed signals of improved muscle volume and strength after six months of open-label observation — but with no control group, you can't rule out placebo effects or natural fluctuation. Per the [GEN report](https://www.genengnews.com/topics/genome-editing/epigenomics-hits-the-mark/), this is early exploratory data, and drawing efficacy conclusions from it isn't justified yet. 🔬
