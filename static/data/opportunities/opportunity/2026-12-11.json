@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-12-11",
+  "report_section": "opportunity",
+  "source_page": "/opportunity/2026-12/2026-12-11/",
+  "extraction_note": "机器提取不等于科学或商业核验；所有主推需继续查一手来源与真实需求。",
+  "extraction_status": "candidates_extracted",
+  "opportunities": [
+    {
+      "schema_version": 1,
+      "opportunity_id": "opp_6242f7b66f42307b",
+      "report_date": "2026-12-11",
+      "report_section": "opportunity",
+      "title": "生物年龄算法开源项目群:能变成一份对比导航资料包",
+      "source_urls": [
+        "https://github.com/dayoonkwon/BioAge",
+        "https://github.com/lucascamillomd/pyaging",
+        "https://github.com/biomarkersParkinson/paradigma"
+      ],
+      "source_verified": false,
+      "state": "needs_repository_check",
+      "state_reason": "已提取仓库链接；尚未核验许可证、数据和可运行性",
+      "target_user": "关注生物年龄话题的中文健康内容创作者、想了解抗衰检测底层原理的健康爱好者、在做 AI + 健康工具导航的一人公司运营者。",
+      "demand_claim": "这类读者有需求了解\"市面上流行的生物年龄算法到底有几种、有什么区别\",但自行阅读英文 GitHub README 的门槛较高。付费意愿为假设,需通过内容反馈验证。",
+      "demand_verified": false,
+      "deliverable_hint": "三个项目的中文对比表(算法类型 / 语言 / 数据要求 / 适用场景 / 局限),可作为免费文章或低价资料包的基础素材。",
+      "suggested_route": "open_source_adaptation",
+      "risk_flags": [
+        "commercial_hypothesis"
+      ],
+      "hypotheses": {
+        "success_metric": "7 天内该草稿获得 ≥50 次阅读且有 ≥3 条真实评论或私信询问,或微信群有 ≥3 人主动追问工具获取渠道。",
+        "stop_condition": "发布后 7 天内阅读量低于 30,且无任何询价或资料索取行为,则停止继续投入制作深度版本。",
+        "upgrade_path": "免费对比表 → 附带使用入门教程的低价资料包 → 社群内定期更新\"衰老工具库\"会员服务。"
+      },
+      "repository_metadata": null
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "opp_6242f7b66f42307b:inspect_repository",
+      "opportunity_id": "opp_6242f7b66f42307b",
+      "kind": "inspect_repository",
+      "status": "pending_automation",
+      "description_zh": "自动核查仓库许可证、数据入口、依赖、维护状态和试跑条件",
+      "depends_on": []
+    },
+    {
+      "task_id": "opp_6242f7b66f42307b:validate_demand",
+      "opportunity_id": "opp_6242f7b66f42307b",
+      "kind": "validate_demand",
+      "status": "pending_automation",
+      "description_zh": "自动整理真实用户问题与替代方案；缺少行为数据时保持需求未验证",
+      "depends_on": []
+    }
+  ]
+}
