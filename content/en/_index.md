@@ -1,8 +1,8 @@
 ---
 linkTitle: AI生命延续学日报
-title: AI生命延续学日报 2026/12/11
+title: AI生命延续学日报 2026/12/12
 breadcrumbs: false
-next: /en/2026-12/2026-12-11
+next: /en/2026-12/2026-12-12
 description: Daily AI + longevity news and insights, tracking aging biology, rejuvenation,
   biological age, lifespan interventions, and related tools and models.
 cascade:
@@ -11,89 +11,73 @@ cascade:
 ## **Today's Summary**
 
 ```
-A weight-loss drug outperformed existing competitors in clinical trials, but its discontinuation rate due to side effects is roughly double.
-Epigenome editing showed early signals of muscle improvement in initial human trials, but no control group exists yet.
-The weight-loss trial is still in clinical stages and not yet approved; results don't confirm efficacy.
+Suppressing a brain inflammation pathway improved both memory and amyloid plaques in aged mice.
+Two low-dose drugs that failed individually restored memory in Alzheimer's mice when combined.
+Both results come from mouse studies — whether they translate to humans awaits clinical trials.
 ```
 
-## **🔥 Today's Top 9 Highlights**
+## **🔥 Top 7 Today**
 
-### 1. Silencing One Protein Preserved Hearing in Mice Before High-Frequency Loss Hit
+### 1. Suppressing a Brain Inflammation Pathway Improves Memory and Amyloid Plaques in Aged Mice
 
-Researchers confirmed, per a [report](https://lifespan.io/a-promising-target-for-preserving-hearing/) on Lifespan.io, that heat shock protein Hspa13 — a molecule that helps maintain proper protein folding under cellular stress, residing in the endoplasmic reticulum — is highly activated in the inner ears of rapidly-deafening DBA/2J mice. By week 8, inner ear hair cells and conducting neurons die off in sync, matching the timing of Hspa13 upregulation. Researchers silenced it before hearing loss occurred using an AAV (adeno-associated virus, a common gene delivery vector), and treated mice could hear high-frequency sounds that control mice couldn't. The key caveat: these experiments were done only in rapidly-deafening inbred mice, so whether this works in normal mice or humans remains unknown. The protein family also functions differently across tissues, so silencing it could affect other stress-response pathways. 🧬
+A new study published in Nature found that cGAS-STING, an inflammatory signaling pathway in microglia (the brain's resident immune cells), stays persistently activated during aging and Alzheimer's progression, blunting the cells' ability to clear amyloid plaques. The research team analyzed gene expression across more than 700,000 cell nuclei from 100 mice and found that in 13–14-month-old mice already showing memory impairment, injecting a STING inhibitor three times a week through 17–18 months of age improved object-location memory and reduced plaque area and volume. The same molecular signature shifts showed up in post-mortem brain tissue donated by Alzheimer's patients. These results are still confined to animal models, and translation to human therapy will need further validation — check out [the Lifespan.io write-up](https://lifespan.io/blocking-inflammation-improves-amyloid-clearance-in-mice/) for details on the experimental design and molecular mechanisms. 🧠
 
-[![A Promising Target for Preserving Hearing](https://lifespan.io/wp-content/uploads/2026/12/DNA-262x187.png)](https://lifespan.io/a-promising-target-for-preserving-hearing/)
-
-### 2. Eli Lilly's New Weight-Loss Drug Retatrutide Beat Its Own Zepbound in an 80-Week Head-to-Head
-
-Eli Lilly put its investigational drug retatrutide directly up against its own existing weight-loss drug Zepbound (tirzepatide), and according to a [Longevity.Technology report](https://longevity.technology/news/lillys-retatrutide-beats-its-own-zepbound-head-on/), after 80 weeks the retatrutide group lost an average of 25.7% body weight versus 20.3% for Zepbound. Both drugs target incretin receptors that regulate appetite and metabolism, but retatrutide activates three receptors simultaneously while Zepbound hits only two. The trade-off is a discontinuation rate due to side effects roughly double that of Zepbound. Retatrutide is still in clinical trials and hasn't been approved yet. 💊
-
-[![Lilly's retatrutide beats its own Zepbound head-on](https://longevity.technology/wp-content/uploads/2026/12/lillys-retatrutide-beats-its-own-zepbound-head-on-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/lillys-retatrutide-beats-its-own-zepbound-head-on/)
-
-### 3. Epigenome Editing's First Open U.S. Clinical Study Reported Six-Month Data
-
-Epigenome editing doesn't cut DNA — it switches genes on or off by adding or removing chemical tags (methylation) at specific sites. Epicrispr Biotechnologies' EPI-321, currently the only open clinical study of an epigenetic editing therapy in the U.S., targets FSHD muscular dystrophy. Per a [GEN report](https://www.genengnews.com/topics/genome-editing/epigenomics-hits-the-mark/), the first 6 of 12 enrolled patients showed improvements in muscle volume and strength after six months, along with a drop in DUX4-related biomarkers. That said, this is open-label preliminary data with no control group, so drawing efficacy conclusions isn't warranted yet. In the same space, nChroma Bio's chronic hepatitis B epigenetic silencing therapy CRMA-1001 announced enrollment termination and restructuring in November 2026. 🧪
-
-[![Epigenomics Hits the Mark](https://www.genengnews.com/wp-content/uploads/2026/12/Labant_Epigenome_Epicrispr-1-scaled.jpg)](https://www.genengnews.com/topics/genome-editing/epigenomics-hits-the-mark/)
-
-### 4. FragMCTS, an AI-Assisted Molecular Generation Framework, Hit State-of-the-Art on Protein Binding Design
-
-The preprint [FragMCTS](https://papers.cool/arxiv/2612.16789) proposes combining large language models (LLMs) with Monte Carlo Tree Search (MCTS — a search algorithm that repeatedly simulates choices to find optimal paths) for drug molecule design that satisfies multiple property constraints simultaneously. Unlike existing methods that rely on fixed fragment libraries, FragMCTS continuously expands its fragment library with newly generated molecules during the search process. It hit state-of-the-art scores on dual-target and multi-property benchmarks, and structural analysis shows generated fragments participate in predicted protein-ligand interactions — though this is a computational benchmark result only, with no experimental validation yet. 🤖
-
-### 5. RhoVER Machine Learning Framework Predicted Protein Electron Density at Near-Quantum Accuracy
-
-The preprint [RhoVER](https://papers.cool/arxiv/2612.17340) proposes a machine learning framework that directly predicts electron density of molecules and proteins from atomic coordinates. Electron density determines a molecule's chemical properties, but traditional quantum chemistry calculations are extremely expensive. RhoVER hit chemical accuracy on over 99% of equilibrium structures and successfully reproduced non-covalent interactions at the binding site between antiviral drug lenacapavir and the HIV capsid protein — something ordinary superimposed atomic models can't do. The paper claims it can handle systems with billions of atoms, though generalization on large biological systems still needs independent validation. ⚛️
-
-### 6. Human-AI Collaboration Reached the Top Tier in a Blind Drug Activity Prediction Contest
-
-The preprint [QSAR blind study case study](https://papers.cool/arxiv/2612.15914) documents a team using an LLM-driven agent plus human strategic guidance to compete in the OpenADMET nuclear receptor PXR induction potency prediction contest (PXR is a protein that regulates drug metabolism; its activation affects how quickly drugs break down in the body) — all within about 12 days. They ranked 13th out of 100 teams, landing in the Tier 1 top-performing statistical group, with a mean absolute error of 0.4221 across 260 compounds. The paper notes humans handled problem framing and final submission approval while the agent handled implementation and debugging. The authors think this hybrid workflow is competitive for scientific machine learning tasks, though the applicable scope and human effort ratio need further study. 🏆
-
-### 7. Proteomics Tech Is Racing to Go Beyond Detection — Toward Actually Reading What's There
-
-The proteome (all proteins a cell is actually making at a given moment) carries far more health information than the genome alone, but large-scale direct protein sequencing has always been a challenge. Per a [GEN review](https://www.genengnews.com/topics/omics/proteomics-decoding-the-unread-layer/), Pumpkinseed is using Raman spectroscopy to read single-protein sequences one amino acid at a time, currently reaching about 30 amino acids in length with a near-term target of 50. Portal Biotech is extending nanopore sequencing from DNA to full proteins, using machine learning to interpret the electrical signals generated as proteins pass through the nanopore. Alamar Biosciences' NULISAseq platform has launched a panel covering roughly 340 immune-related proteins. All three approaches are in early commercialization or R&D stages — high-throughput direct sequencing of the full proteome isn't here yet. 🔬
-
-[![Proteomics Decoding the Unread Layer](https://www.genengnews.com/wp-content/uploads/2026/12/Wiegel_JenDionne_Pumpkinseed_headshot._alt-300x300.jpg)](https://www.genengnews.com/topics/omics/proteomics-decoding-the-unread-layer/)
-
-### 8. IVGT, a Fine-Tuning Framework for Discrete Diffusion Models, Got Competitive Results on DNA and Protein Sequence Design
-
-The preprint [IVGT (Iterative Value-Guided Tilting)](https://papers.cool/arxiv/2612.17203) proposes a fine-tuning algorithm for discrete diffusion models (generative models that gradually build sequences from noise) that doesn't need gradients from a reward function. Instead, it repeatedly learns a "value function" from black-box scoring to steer generation toward high-reward distributions. It performs comparably to existing methods on DNA sequence design, protein inverse folding (inferring amino acid sequences from a given structure), and text generation. Results are computational benchmarks for now — actual biological effectiveness still needs experimental validation.
-
-### 9. Cognitive Zeitgeist, a Framework Paper, Synthesized 160+ Studies Tracking How Tech Tools Shape Thinking Across Age Groups
-
-The preprint [Cognitive Zeitgeist](https://papers.cool/arxiv/2612.17326) integrates analysis of over 160 papers and proposes a multi-dimensional framework for measuring how tools — from writing and calculators to LLMs and brain-computer interfaces — affect cognition, covering dimensions like time, attention, augmentation, and atrophy. It also introduces an interactive tool called KChart for visual tracking. The paper spans populations from students to Alzheimer's patients. It hasn't been peer-reviewed yet, and the framework is review-based rather than providing original experimental data on cognitive change. 🧠
+![Microglia](https://lifespan.io/wp-content/uploads/2026/12/Microglia-262x187.png)
 
 ---
 
-## **⚡ Product & Feature Updates**
+### 2. Harvard Aging Scientist Lays Out 124 Positions on "What Aging Actually Is"
 
-### Kernel Flow 2e: A Wearable That Reads Brain Waves and Blood Oxygen Simultaneously
+Vadim Gladyshev, a Harvard geroscientist, published a position paper in PNAS titled "Simply aging" as his first National Academy of Sciences member article after his election. The paper systematically lays out 124 specific arguments on how aging should be defined, when it starts, what drives it, and whether it's reversible — and openly invites the field to point out where he's wrong. The backdrop is a 2024 study he led in PNAS Nexus showing that the geroscience community still hasn't reached consensus on the most basic questions about aging. This isn't an experimental study; it's a theoretical framework aimed at giving a long-divided field a testable common starting point. [Longevity.Technology's coverage](https://longevity.technology/news/slowing-aging-but-which-bit/) breaks down the main points of disagreement and how the paper is structured. 📋
 
-Kernel's Flow 2e headset combines EEG (electroencephalography, which detects neural activity via scalp electrodes) with optical brain imaging (measuring blood oxygen in brain regions via light signals). Per a [Longevity.Technology report](https://longevity.technology/news/kernel-headset-reads-brain-waves-and-blood-oxygen/), the company plans to build an open dataset covering adults from age 18 to 80+. Kernel's goal is to make brain measurement as routine as taking blood pressure. What's publicly known so far is the dataset plan and device feature description — specific research design, data access terms, and clinical applications weren't detailed in the report. 🧠
+![Aging Theory Framework](https://longevity.technology/wp-content/uploads/2026/12/slowing-aging-but-which-bit-life-course-revised-hero-1200x800-1-1024x683.png)
 
 ---
 
-## **◎ Industry Shifts & Personal Impact**
+### 3. Two Low-Dose Drugs Combined Restore Memory in Alzheimer's Mice
 
-### NIH FY2026 Funding Rankings: 26 Institutions Dropped Year-over-Year Amid Ongoing Federal Budget Deadlock
+Annovis Bio published a mouse study showing that buntanetap, its investigational drug, and dulaglutide, a GLP-1 receptor agonist already used for diabetes, each failed to improve memory at low doses on their own — but combining the two at those same low doses restored memory function in mice with an Alzheimer's-like disease. GLP-1 drugs have been getting attention for neuroprotection lately, and this study probes their synergistic potential alongside a dedicated neuroprotective compound. Results are still from animal experiments and haven't entered human clinical trials yet — specific data and trial design are covered in [Longevity.Technology's report](https://longevity.technology/news/two-weak-doses-restore-memory-in-alzheimers-mice-annovis-says/). 💊
 
-Among the top 50 NIH-funded institutions in fiscal year 2026 (through September 30, 2026), 26 saw funding increases and 24 saw decreases, per a [GEN report](https://www.genengnews.com/industry-news/top-50-nih-funded-institutions-of-fy-2026/). The biggest drops hit Vanderbilt (−17.1%), Fred Hutchinson (−13.6%), and Duke (−13.0%). The Trump administration proposed an 11% NIH budget cut earlier this year (from $46.5B down to $41.5B), while the House Appropriations Committee recommended holding steady with a small $100M increase — but the FY2027 budget still hasn't passed, and the December 11 deadline may well slip again. For aging and life sciences research institutions that depend on NIH funding, the direct impact of these fluctuations is project continuity uncertainty. Final appropriations are still up to Congress. 📉
+[![Source image: Two weak doses restore memory in Alzheimer's mice, Annovis says](https://longevity.technology/wp-content/uploads/2026/12/two-weak-doses-restore-memory-in-alzheimers-mice-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/two-weak-doses-restore-memory-in-alzheimers-mice-annovis-says/)
+
+---
+
+### 4. Eye Tracking Is Being Used to Tell Whether Brain Drugs Are Actually Working
+
+NeuraLight, a neurotechnology company, reported detecting a treatment signal using eye-tracking technology in a small ALS (amyotrophic lateral sclerosis, a disease that damages motor neurons) study, and a South Korean pharma company has already signed on to use the tool for evaluating one of its own investigational drugs in clinical trials. Traditionally, figuring out whether a brain drug is doing anything has meant relying on questionnaires — time-consuming and subjective. Eye movement offers an objective, continuous measure of neurological function. This is still an early clinical signal, and the sample size and specific data need verification — [Longevity.Technology's coverage](https://longevity.technology/news/your-eyes-are-becoming-a-test-for-brain-drugs/) has more context. 👁️
+
+---
+
+### 5. A Compound Banned in the 1930s After Causing Deaths Has Been Reworked and Is Now in a Phase 2 Liver Disease Trial
+
+Rivus Pharmaceuticals announced it has completed enrollment in its Phase 2 clinical trial for dinifedriton, an oral once-daily drug that converts in the body into an analog of 2,4-dinitrophenol (DNP). DNP was used as a weight-loss drug in the 1930s — it works by making the body dump energy as heat — but was declared unfit for human use by US authorities in 1938 following multiple deaths. Rivus's approach is to design it as a prodrug that releases in a controlled fashion inside the body, targeting metabolic dysfunction-associated steatotic liver disease (MASLD). Completing Phase 2 enrollment doesn't mean the therapy is approved; safety and efficacy data are still pending — see [Longevity.Technology's report](https://longevity.technology/news/a-1930s-diet-danger-is-being-retooled-for-the-liver/) for details. ⚗️
+
+---
+
+### 6. Dogs Share Core Aging Pathways with Humans — 18 Retired Police Dogs, Three Intervention Groups
+
+A study covered by [Lifespan.io](https://lifespan.io/dogs-and-people-age-in-similar-ways/) enrolled 18 retired police dogs split into three groups receiving stem cells, NMN (an NAD⁺ precursor — NAD⁺ is a key molecule for cellular energy metabolism), and rapamycin respectively, with no control group. All three interventions improved three cardiovascular and inflammatory markers, and gene expression analysis found 106 genes shifting in the same direction across groups. The researchers argue these genes represent shared pathways for suppressing immunosenescence (the age-related decline in immune function), and that these genes are more conserved between dogs and humans than between mice and humans. Without a control group and with an extremely small sample, this study is only really useful as proof-of-concept that dogs are a viable aging model — it doesn't tell us any of these interventions work in people. 🐕
+
+![Comparison of effects across three interventions](https://lifespan.io/wp-content/uploads/2026/12/Canine-Intervention-Effects.jpg)
+
+---
+
+### 7. Limited Access to Early Alzheimer's Diagnosis Remains a Bottleneck for Clinical Trials
+
+According to [Medical Xpress](https://medicalxpress.com/news/2026-12-alzheimer-breakthroughs-early-diagnosis-broader.html), the article uses one patient's four-year wait for a cognitive screening as its opening example, then argues that insufficient early diagnosis and high clinical trial enrollment thresholds are the main barriers slowing Alzheimer's research. The specific survey data and policy recommendations are worth verifying against the original article. 🏥
 
 ---
 
 ## **⌘ Top Open Source Projects**
 
-### dayoonkwon/BioAge: Calculating Biological Age with Multiple Biomarker Algorithms
+### PKUDigitalHealth/PPG-age: Estimating Cardiovascular Biological Age from Photoplethysmography
 
-[BioAge](https://github.com/dayoonkwon/BioAge) is an R package implementing multiple published algorithms for estimating biological age from blood biochemistry markers. Biological age estimates aging based on actual physical condition rather than birthdate, and different algorithms use different combinations of biomarkers so results will vary. It's a good fit for researchers with R experience who need to compare different biological age algorithms across cohort data. The repository README explains the source and usage of each algorithm, which is the best place to dig into specifics. The project has 199 stars and was last active on December 9, 2026 — check the license terms before using it. 🧬
-
-### pxsa/Digital-Biomarkers: A Curated Academic Journey Through Digital Biomarker Research
-
-[Digital-Biomarkers](https://github.com/pxsa/Digital-Biomarkers) is a repository the author describes as two years of accumulated academic research on digital biomarkers — signals collected from sensors or wearables to track health status. Documentation is sparse and it has 4 stars, so you'd need to actually browse the repo to see what data, code, or literature it contains. It's aimed at readers interested in a literature overview of digital biomarker research directions, not something to plug directly into production.
+This open-source project from a Peking University team, published in Communications Medicine (2025), offers an AI model that takes a PPG signal (photoplethysmography — the pulse waveform captured by the optical sensor in a smartwatch or pulse oximeter) and estimates a "biological age" tied to cardiovascular health. Biological age here is an estimated metric reflecting how your cardiovascular system's functional state compares to peers of the same chronological age — it shouldn't be read as proof that your heart has aged faster or improved. The repo is at [github.com/PKUDigitalHealth/PPG-age](https://github.com/PKUDigitalHealth/PPG-age), where you can find the model architecture and a link to the original paper. License and runtime dependencies aren't mentioned in the description, so check those before diving in. 📊
 
 ---
 
 ## **❓ Related Questions**
 
-### What's the Difference Between Epigenome Editing and Regular Gene Editing, and Can EPI-321's Early Data Tell Us Whether It Works?
+### What Do the STING Inhibitor Mouse Results Actually Mean for Human Alzheimer's Patients?
 
-Regular gene editing (like CRISPR-Cas9) directly cuts or replaces DNA sequences — the change is permanent. Epigenome editing leaves the DNA sequence itself untouched, instead adding or removing chemical tags at specific sites to switch a gene on or off. EPI-321's published data covers the first 6 of 12 enrolled patients, who showed signals of improved muscle volume and strength after six months of open-label observation — but with no control group, you can't rule out placebo effects or natural fluctuation. Per the [GEN report](https://www.genengnews.com/topics/genome-editing/epigenomics-hits-the-mark/), this is early exploratory data, and drawing efficacy conclusions from it isn't justified yet. 🔬
+Right now, all they tell us is that suppressing this inflammatory pathway in aged mice with existing memory impairment can improve memory and reduce plaques. The research team also observed the same molecular signature in donated human brain tissue, which provides some human-relevance evidence — but getting from mouse results to proven human efficacy still requires a full human clinical trial. Full study details are in [the original Lifespan.io report](https://lifespan.io/blocking-inflammation-improves-amyloid-clearance-in-mice/), which includes notes on experiments using human stem cell-derived microglia. 🔬
