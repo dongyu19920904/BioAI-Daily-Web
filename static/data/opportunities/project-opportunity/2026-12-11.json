@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-12-11",
+  "report_section": "project-opportunity",
+  "source_page": "/project-opportunity/2026-12/2026-12-11/",
+  "extraction_note": "机器提取不等于科学或商业核验；所有主推需继续查一手来源与真实需求。",
+  "extraction_status": "candidates_extracted",
+  "opportunities": [
+    {
+      "schema_version": 1,
+      "opportunity_id": "opp_2c5fabedc84d339d",
+      "report_date": "2026-12-11",
+      "report_section": "project-opportunity",
+      "title": "dayoonkwon/BioAge — 多算法生物年龄计算 R 仓库",
+      "source_urls": [
+        "https://github.com/dayoonkwon/BioAge"
+      ],
+      "source_verified": false,
+      "state": "needs_repository_check",
+      "state_reason": "已提取仓库链接；尚未核验许可证、数据和可运行性",
+      "target_user": "有 R 基础的研究学习者;做健康数据内容的自媒体作者;关注生物年龄概念的健康管理从业者",
+      "demand_claim": null,
+      "demand_verified": false,
+      "deliverable_hint": "README 试跑笔记 / 对比表(算法名称、所需生化指标、原始论文引用)/ 资料库条目",
+      "suggested_route": "structured_resource",
+      "risk_flags": [
+        "health_claim_review"
+      ],
+      "hypotheses": {
+        "success_metric": "能整理出至少 3 种算法名称、各自所需血液指标和原始论文引用,表格可直接发布",
+        "stop_condition": "许可证禁止商用且内容用途不明确;示例数据需要上传个人健康数据才能运行;依赖安装失败且近期无 issue 回应",
+        "upgrade_path": null
+      },
+      "repository_metadata": null
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "opp_2c5fabedc84d339d:inspect_repository",
+      "opportunity_id": "opp_2c5fabedc84d339d",
+      "kind": "inspect_repository",
+      "status": "pending_automation",
+      "description_zh": "自动核查仓库许可证、数据入口、依赖、维护状态和试跑条件",
+      "depends_on": []
+    },
+    {
+      "task_id": "opp_2c5fabedc84d339d:validate_demand",
+      "opportunity_id": "opp_2c5fabedc84d339d",
+      "kind": "validate_demand",
+      "status": "pending_automation",
+      "description_zh": "自动整理真实用户问题与替代方案；缺少行为数据时保持需求未验证",
+      "depends_on": []
+    }
+  ]
+}
