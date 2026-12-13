@@ -1,9 +1,9 @@
 ---
 linkTitle: AI生命延续学日报
-title: 'AI生命延续学日报 2026/12/12'
+title: 'AI生命延续学日报 2026/12/13'
 breadcrumbs: false
-next: /2026-12/2026-12-12
-description: '2026-12-12 AI生命延续学日报：抑制脑内炎症通路，老年小鼠记忆和淀粉样斑块均改善；哈佛衰老科学家用 124 条立场梳理"衰老究竟是什么"；两种低剂量药物联用在阿尔茨海默小鼠中恢复记忆。聚焦来源、证据阶段和实际应用距离。'
+next: /2026-12/2026-12-13
+description: '2026-12-13 AI生命延续学日报：镰状细胞病患者每月换血，住院和死亡率减半；运动激活迷走神经或靠乳酸传信号，目前仅在小鼠中验证；葡萄糖胺补充剂与痴呆进展风险相关，机制待查。聚焦来源、证据阶段和实际应用距离。'
 cascade:
   type: docs
 ---
@@ -11,73 +11,53 @@ cascade:
 ## **今日摘要**
 
 ```
-抑制脑内一条炎症通路后，老年小鼠的记忆和淀粉样斑块均有改善。
-两种低剂量药物单独无效，联用后阿尔茨海默小鼠记忆出现初步恢复迹象。
-两项结果均来自小鼠实验，能否在人体复现仍待临床试验验证。
+一项三期随机试验显示，高风险镰状细胞病患者每月换血可使住院与死亡综合事件减少三成。
+小鼠研究发现运动后乳酸可能通过迷走神经传递信号，但能否在人体复现尚不清楚。
+换血试验规模尚不足以评估对总体生存期的影响，结论仍需更大样本和更长随访验证。
 ```
 
-## **🔥 今日焦点 TOP 7**
+## **🔥 今日焦点 TOP 4**
 
-### 1. 抑制脑内炎症通路，老年小鼠记忆和淀粉样斑块均改善
+### 1. 镰状细胞病患者每月换血，住院和死亡率减半
 
-发表于 Nature 的新研究发现，小胶质细胞（大脑的驻留免疫细胞）中一条叫 cGAS-STING 的炎症信号通路会随衰老和阿尔茨海默病进展持续激活，使它们清除淀粉样蛋白斑块的能力下降。研究团队对 100 只小鼠的超过 70 万个细胞核进行了基因表达分析，发现在已出现记忆障碍的 13-14 月龄小鼠中，每周三次注射 STING 抑制剂直至 17-18 月龄，能改善物体位置记忆，并缩小斑块面积和体积。在阿尔茨海默病患者死后捐献的脑组织中，也观察到同样的分子特征变化。目前这些结果仍限于动物模型，能否转化为人体疗法还需进一步验证，可在 [Lifespan.io 的报道](https://lifespan.io/blocking-inflammation-improves-amyloid-clearance-in-mice/)中了解实验设计和分子机制细节。
+一项发表于《新英格兰医学杂志》的三期随机对照试验显示，对伴有肺动脉高压或早期慢性肾病的成年镰状细胞病患者，每月进行一次红细胞置换（用机器将患者异常红细胞换成健康捐献者红细胞），可使非计划住院、急诊和死亡的综合事件减少 34%。试验纳入 23 个医疗中心的 173 名患者，治疗 12 个月后，置换组的年住院与死亡率为每人 0.86 次，标准治疗组为 1.84 次；试验结束时置换组存活率 46%，标准治疗组为 24%。这是首个在此类高风险成年患者中证明预防性月度换血有效的随机试验。接受置换的患者中有 10 人产生了针对捐献者红细胞的抗体，属于需要权衡的风险。据 [GEN 的报道](https://www.genengnews.com/topics/genome-editing/red-wave-new-study-shows-blood-exchange-benefits-adults-with-sickle-cell-disease/)，本次试验规模尚不足以评估对总体生存期的影响，还需要更大样本和更长随访。
 
-![小胶质细胞](https://lifespan.io/wp-content/uploads/2026/12/Microglia-262x187.png)
+[![来源配图：Red Wave: New Study Shows Blood Exchange Benefits Adults with Sickle Cell Disease](https://www.genengnews.com/wp-content/uploads/2026/12/Getty_1402267022_LaboratoryTable.jpg)](https://www.genengnews.com/topics/genome-editing/red-wave-new-study-shows-blood-exchange-benefits-adults-with-sickle-cell-disease/)
 
----
+### 2. 运动激活迷走神经或靠乳酸传信号，目前仅在小鼠中验证
 
-### 2. 哈佛衰老科学家用 124 条立场梳理"衰老究竟是什么"
+伦敦大学学院发表于《循环研究》的研究发现，让小鼠自由跑轮六周后，其迷走神经（连接大脑与心脏、肺、消化器官的双向信号通道）神经元的静息放电频率约为久坐小鼠的两倍（4.6 次/秒 vs 2.0 次/秒），且放电更规律。研究还发现，肌肉运动时产生的乳酸会进入神经元周围的液体，直接在脑干切片中加入乳酸同样能提升放电频率；乳酸与氨基酸苯丙氨酸结合生成的代谢产物 Lac-Phe，在训练小鼠神经元中使放电增加 115%，在未训练小鼠中仅增加 30%。研究者认为这可能解释运动广泛益处的部分机制，但目前所有电生理和分子实验均在小鼠和大鼠中完成，能否在人体中复现尚不清楚。详见 [Lifespan.io 的报道](https://lifespan.io/exercise-stimulates-vagus-nerve-activity-in-mice/)。
 
-哈佛老年生物学家 Vadim Gladyshev 在其当选美国国家科学院院士后的首篇院士文章中，于 PNAS 发表了题为"Simply aging"的立场论文，以 124 个具体论点系统陈述他对衰老定义、起点、机制和可逆性的看法，并公开邀请领域同行指出其中的错误。这篇文章的背景是，他 2024 年在 PNAS Nexus 领衔的研究显示，老年生物学界对衰老的最基本问题至今没有共识。这不是一项实验研究，而是一份理论框架，目的是推动这个分歧已久的领域形成可检验的共同起点。[Longevity.Technology 的报道](https://longevity.technology/news/slowing-aging-but-which-bit/)介绍了论文的主要分歧点和立场结构。
+[![来源配图：Exercise Stimulates Vagus Nerve Activity in Mice](https://lifespan.io/wp-content/uploads/2026/12/Exercise-Stimulates-Vagus-Nerve-Activity-in-Mice-262x187.webp)](https://lifespan.io/exercise-stimulates-vagus-nerve-activity-in-mice/)
 
-![衰老理论框架](https://longevity.technology/wp-content/uploads/2026/12/slowing-aging-but-which-bit-life-course-revised-hero-1200x800-1-1024x683.png)
+### 3. 葡萄糖胺补充剂与痴呆进展风险相关，机制待查
 
----
+据 [Science Daily 的报道](https://www.sciencedaily.com/releases/2026/12/261203012316.htm)，研究人员发现常用关节保健补充剂葡萄糖胺与从轻度认知障碍进展为痴呆的可能性高出约 25% 相关。这是一项观察性研究，相关性不等于因果关系，具体机制和样本细节需查阅原文核实。
 
-### 3. 两种低剂量药物联用在阿尔茨海默小鼠中恢复记忆
+[![来源配图：Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression](https://www.sciencedaily.com/images/1920/glucosamine-chondroitin-joint-pain-supplement.webp)](https://www.sciencedaily.com/releases/2026/12/261203012316.htm)
 
-Annovis Bio 的一项小鼠研究显示，其在研药物 buntanetap 与 GLP-1 类药物度拉糖肽（dulaglutide，一种已用于糖尿病的注射药）单独使用时剂量太低，对记忆没有明显改善；但将两者以同样的低剂量联合给药，患阿尔茨海默病样疾病的小鼠记忆能力出现恢复。GLP-1 类药物近年在神经保护领域受到关注，这项研究探索了其与神经保护药物的协同潜力。结果仍来自动物实验，尚未进入人体临床试验阶段，具体数据和试验设计可参见 [Longevity.Technology 的报道](https://longevity.technology/news/two-weak-doses-restore-memory-in-alzheimers-mice-annovis-says/)。
+### 4. 肌酸不运动也可能增加肌肉量，证据来自短摘要
 
-[![来源配图：Two weak doses restore memory in Alzheimer’s mice, Annovis says](https://longevity.technology/wp-content/uploads/2026/12/two-weak-doses-restore-memory-in-alzheimers-mice-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/two-weak-doses-restore-memory-in-alzheimers-mice-annovis-says/)
+据 [Science Daily 的报道](https://www.sciencedaily.com/releases/2026/12/261212222006.htm)，一项 12 周研究发现，中年成年人即便不参加结构性运动，单独补充肌酸（一种可帮助肌肉储存能量的营养素）也与瘦体重和力量的改善相关；结合运动和饮食控制的组效果更明显。研究者认为这对对抗年龄相关肌肉流失有潜在价值，但具体样本量、剂量和干预细节仅见于摘要，完整数据待核查。
 
----
-
-### 4. 眼球追踪用于检测脑部药物是否起效
-
-神经科技公司 NeuraLight 在一项小型 ALS（肌萎缩侧索硬化，一种损伤运动神经元的疾病）研究中报告，用眼动追踪技术检测到了治疗信号，韩国一家药企已签约使用这一工具用于自家在研药物的临床评估。传统上，判断脑部药物是否起效需要依赖问卷量表，耗时且主观；眼球运动可以提供客观、连续的神经功能指标。目前这属于早期临床信号，样本量和具体数据待核查，[Longevity.Technology 的报道](https://longevity.technology/news/your-eyes-are-becoming-a-test-for-brain-drugs/)有更多背景。
-
----
-
-### 5. 一种 1930 年代因中毒致死被禁的化合物被改造后进入肝病二期试验
-
-Rivus 制药宣布其 2 期临床试验已完成入组，试验药物 dinifedriton 是一种口服日服药，进入体内后会转化为 2,4-二硝基苯酚（DNP）的类似物。DNP 在 1930 年代曾作为减肥药使用，原理是让身体将能量以热能形式散掉，但因多起死亡事件于 1938 年被美国当局宣布不适合人用。Rivus 的策略是将其设计成可在体内受控释放的前药形式，靶向代谢性脂肪肝（MASLD）。2 期试验完成入组不等于疗效获批，安全性和有效性数据仍待公布，详见 [Longevity.Technology 的报道](https://longevity.technology/news/a-1930s-diet-danger-is-being-retooled-for-the-liver/)。
-
----
-
-### 6. 犬类与人类共享多条核心衰老通路，18 只退役警犬的三组干预实验
-
-[Lifespan.io 报道](https://lifespan.io/dogs-and-people-age-in-similar-ways/)的一项研究购入 18 只退役警犬，分三组分别给予干细胞、NMN（一种 NAD⁺前体，NAD⁺是维持细胞能量代谢的关键分子）和雷帕霉素，没有设置对照组。三组干预后，三项心血管和炎症指标均有改善，且基因表达分析发现 106 个基因以相同方向变化，研究者认为这些基因代表了抑制免疫衰老（即免疫系统随年龄功能退化）的共同通路，且这些基因在犬与人之间的保守性高于鼠与人。由于没有对照组且样本量极小，目前这项研究只能作为犬作为衰老模型的可行性证据，不能说明任何干预对人体有效。
-
-![三种干预的效果对比图](https://lifespan.io/wp-content/uploads/2026/12/Canine-Intervention-Effects.jpg)
-
----
-
-### 7. 阿尔茨海默病早期诊断的可及性仍是临床试验瓶颈
-
-据 [Medical Xpress 的报道](https://medicalxpress.com/news/2026-12-alzheimer-breakthroughs-early-diagnosis-broader.html)，文章以一名患者超过四年才获得认知筛查为切入点，指出早期诊断不足和临床试验入组门槛过高是阿尔茨海默病研究推进的主要障碍。具体调查数据和政策建议待核查原文。
+[![来源配图：Creatine may help build muscle and strength even without exercise](https://www.sciencedaily.com/images/1920/man-scooping-creatine-powder-sport-supplement.webp)](https://www.sciencedaily.com/releases/2026/12/261212222006.htm)
 
 ---
 
 ## **⌘ 开源 TOP 项目**
 
-### PKUDigitalHealth/PPG-age：用光体积脉搏波估算心血管生物年龄
+### nopara73/LongevityWorldCup：生物年龄计算与运动员排行榜平台
 
-这个来自北京大学团队的开源项目发表于 Communications Medicine（2025 年），提供了一个 AI 模型，输入 PPG 信号（光体积脉搏波，即智能手表或血氧仪用光感应器采集的脉搏波形）来估算一个与心血管健康相关的"生物年龄"。生物年龄是一个估算指标，反映的是心血管系统功能状态与同龄人的相对差距，不能直接解释为个人心脏已加速老化或已改善。仓库地址：[github.com/PKUDigitalHealth/PPG-age](https://github.com/PKUDigitalHealth/PPG-age)，可在仓库中查看模型结构和原始论文链接。许可证及运行依赖情况未在描述中说明，使用前建议先核查。
+这是一个开源的"长寿运动"平台，提供生物年龄计算器、运动员档案和公开排行榜，适合对生物年龄评估感兴趣的开发者和研究者探索使用。生物年龄是通过血液或其他生理指标估算的"身体实际老化程度"，与日历年龄不同，可用来追踪健康干预效果。仓库地址见 [GitHub](https://github.com/nopara73/LongevityWorldCup)，目前有 28 颗星；README 以外的具体算法来源和验证情况需自行查阅代码确认。
+
+### IBAR-ROGEN/Aging：甲基化衰老时钟与基因组长寿分析工具集
+
+这个仓库收录了 ROGEN 项目的衰老生物信息学分析代码，包括甲基化衰老时钟（通过 DNA 甲基化模式估算生物年龄的算法）、长寿相关基因变异注释，以及人类基因组数据的等位基因频率比较工具，适合有基因组数据分析基础的研究者使用。仓库见 [GitHub](https://github.com/IBAR-ROGEN/Aging)，目前有 1 颗星，许可证和运行环境要求请查阅仓库说明。
 
 ---
 
 ## **❓ 相关问题**
 
-### STING 抑制剂的小鼠结果，对人类阿尔茨海默病患者意味着什么？
+### 葡萄糖胺与痴呆风险的关联，是否意味着应该停服？
 
-目前只能说明：在已出现记忆障碍的老年小鼠中，抑制这条炎症通路可以改善记忆并减少斑块。研究团队在人类捐献的脑组织中也观察到相同的分子特征，这提供了一定的人类相关性证据，但从小鼠效果到人体疗效之间还需要完整的人体临床试验。研究详情见 [Lifespan.io 的原文报道](https://lifespan.io/blocking-inflammation-improves-amyloid-clearance-in-mice/)，其中包含对人源干细胞来源小胶质细胞实验的说明。
+现有报道仅为观察性研究的短摘要，显示两者之间存在统计相关，但不能确认葡萄糖胺是导致痴呆进展的原因。观察性研究的结果受到其他因素（如本身关节病严重程度、年龄、基础疾病）的影响，不能直接推断停药能降低风险。建议有疑虑的读者查阅 [Science Daily 原文](https://www.sciencedaily.com/releases/2026/12/261203012316.htm) 获取完整样本和研究设计信息，并与医生讨论个人情况，不应仅凭这一结果自行停药。
