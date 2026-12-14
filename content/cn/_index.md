@@ -1,9 +1,9 @@
 ---
 linkTitle: AI生命延续学日报
-title: 'AI生命延续学日报 2026/12/13'
+title: 'AI生命延续学日报 2026/12/14'
 breadcrumbs: false
-next: /2026-12/2026-12-13
-description: '2026-12-13 AI生命延续学日报：镰状细胞病患者每月换血，住院和死亡率减半；运动激活迷走神经或靠乳酸传信号，目前仅在小鼠中验证；葡萄糖胺补充剂与痴呆进展风险相关，机制待查。聚焦来源、证据阶段和实际应用距离。'
+next: /2026-12/2026-12-14
+description: '2026-12-14 AI生命延续学日报：视网膜照片训练的衰老时钟，能关联全因死亡率与痴呆风险；更年期体重不变，内脏脂肪仍可悄然增加；AI 低成本筛查阿尔茨海默病论文，在 17 个团队中发现疑似图像复用。聚焦来源、证据阶段和实际应用距离。'
 cascade:
   type: docs
 ---
@@ -11,53 +11,73 @@ cascade:
 ## **今日摘要**
 
 ```
-一项三期随机试验显示，高风险镰状细胞病患者每月换血可使住院与死亡综合事件减少三成。
-小鼠研究发现运动后乳酸可能通过迷走神经传递信号，但能否在人体复现尚不清楚。
-换血试验规模尚不足以评估对总体生存期的影响，结论仍需更大样本和更长随访验证。
+视网膜照片训练的衰老时钟，能关联全因死亡率与痴呆风险，但属于群体统计关联。
+更年期女性即使体重不变，内脏脂肪仍可能悄然增加，综述证据指向这一观察性趋势。
+视网膜衰老时钟目前只显示群体关联，单次个人测量无法作为健康状态的直接判断依据。
 ```
 
-## **🔥 今日焦点 TOP 4**
+## **🔥 今日焦点 TOP 8**
 
-### 1. 镰状细胞病患者每月换血，住院和死亡率减半
+### 1. 视网膜照片训练的衰老时钟，能关联全因死亡率与痴呆风险
 
-一项发表于《新英格兰医学杂志》的三期随机对照试验显示，对伴有肺动脉高压或早期慢性肾病的成年镰状细胞病患者，每月进行一次红细胞置换（用机器将患者异常红细胞换成健康捐献者红细胞），可使非计划住院、急诊和死亡的综合事件减少 34%。试验纳入 23 个医疗中心的 173 名患者，治疗 12 个月后，置换组的年住院与死亡率为每人 0.86 次，标准治疗组为 1.84 次；试验结束时置换组存活率 46%，标准治疗组为 24%。这是首个在此类高风险成年患者中证明预防性月度换血有效的随机试验。接受置换的患者中有 10 人产生了针对捐献者红细胞的抗体，属于需要权衡的风险。据 [GEN 的报道](https://www.genengnews.com/topics/genome-editing/red-wave-new-study-shows-blood-exchange-benefits-adults-with-sickle-cell-disease/)，本次试验规模尚不足以评估对总体生存期的影响，还需要更大样本和更长随访。
+研究者基于英国生物银行 71,343 名参与者的眼底彩色照片，微调了一个基础模型 RETFound，用机器学习预测每个人的"视网膜年龄"，平均误差约 2.85 岁。视网膜年龄与实际年龄的差值（即视网膜年龄差）越大，与心血管病、痴呆、全因死亡率的关联越强，在绝经后女性中该差值更高，且关联模式与男性趋于一致。这类衰老时钟能发现统计关联，但目前还无法解释某项具体干预是否真能改变视网膜老化速度，更不能用单次测量直接判断个人健康状态；[论文发表于《自然·通讯》](https://doi.org/10.1038/s41467-026-77102-1)，可进一步查看基因组关联分析和性别分层结果。
 
-[![来源配图：Red Wave: New Study Shows Blood Exchange Benefits Adults with Sickle Cell Disease](https://www.genengnews.com/wp-content/uploads/2026/12/Getty_1402267022_LaboratoryTable.jpg)](https://www.genengnews.com/topics/genome-editing/red-wave-new-study-shows-blood-exchange-benefits-adults-with-sickle-cell-disease/)
+### 2. 更年期体重不变，内脏脂肪仍可悄然增加
 
-### 2. 运动激活迷走神经或靠乳酸传信号，目前仅在小鼠中验证
+汇总 16 项研究的综述发现，女性在绝经过渡期间，即使体重基本稳定，内脏脂肪（指积聚在腹腔器官周围、与代谢和心血管风险关系更密切的深层脂肪）仍会加速增加。综述同时指出，骨密度下降和肌肉减少在这一阶段较难与自然衰老区分，抗阻训练在改善肌肉量或减少腹部脂肪方面证据最为一致。[据 News-Medical 的报道](https://www.news-medical.net/news/20261213/Menopause-can-change-where-your-body-stores-fat-even-when-your-weight-stays-the-same.aspx)，该综述属于二手汇总，各纳入研究的设计和样本具体情况需查原始文献核实。
 
-伦敦大学学院发表于《循环研究》的研究发现，让小鼠自由跑轮六周后，其迷走神经（连接大脑与心脏、肺、消化器官的双向信号通道）神经元的静息放电频率约为久坐小鼠的两倍（4.6 次/秒 vs 2.0 次/秒），且放电更规律。研究还发现，肌肉运动时产生的乳酸会进入神经元周围的液体，直接在脑干切片中加入乳酸同样能提升放电频率；乳酸与氨基酸苯丙氨酸结合生成的代谢产物 Lac-Phe，在训练小鼠神经元中使放电增加 115%，在未训练小鼠中仅增加 30%。研究者认为这可能解释运动广泛益处的部分机制，但目前所有电生理和分子实验均在小鼠和大鼠中完成，能否在人体中复现尚不清楚。详见 [Lifespan.io 的报道](https://lifespan.io/exercise-stimulates-vagus-nerve-activity-in-mice/)。
+[![来源配图：Menopause can change where your body stores fat, even when your weight stays the same](https://www.news-medical.net/images/news/ImageForNews_854182_17972090244832152.jpg)](https://www.news-medical.net/news/20261213/Menopause-can-change-where-your-body-stores-fat-even-when-your-weight-stays-the-same.aspx)
 
-[![来源配图：Exercise Stimulates Vagus Nerve Activity in Mice](https://lifespan.io/wp-content/uploads/2026/12/Exercise-Stimulates-Vagus-Nerve-Activity-in-Mice-262x187.webp)](https://lifespan.io/exercise-stimulates-vagus-nerve-activity-in-mice/)
+### 3. AI 低成本筛查阿尔茨海默病论文，在 17 个团队中发现疑似图像复用
 
-### 3. 葡萄糖胺补充剂与痴呆进展风险相关，机制待查
+独立研究者 Casey Handmer 从 200 位阿尔茨海默病高引用作者处收集了约 1.47 万篇论文中的约 8.6 万张图片，用单台桌面 GPU 跑数天、花费不到 100 美元完成跨论文图像匹配。[他的分析报告](https://science.caseyhandmer.com/alzheimers/)在 17 个团队的论文中找到了值得追查的跨文章图像重复。作者本人强调，许多初筛命中有合理解释（如综述转载），且图像重复可能来自拼图失误、文件标错或未注明的共享对照组；判断是否构成学术不端仍需原始数据与实验记录，这批高引用团队也不代表整个领域的随机样本。
 
-据 [Science Daily 的报道](https://www.sciencedaily.com/releases/2026/12/261203012316.htm)，研究人员发现常用关节保健补充剂葡萄糖胺与从轻度认知障碍进展为痴呆的可能性高出约 25% 相关。这是一项观察性研究，相关性不等于因果关系，具体机制和样本细节需查阅原文核实。
+### 4. AI 智能体将 RNA 二维化学探测转化为三维结构预测
 
-[![来源配图：Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression](https://www.sciencedaily.com/images/1920/glucosamine-chondroitin-joint-pain-supplement.webp)](https://www.sciencedaily.com/releases/2026/12/261203012316.htm)
+蛋白质数据库中现有近 20 万个蛋白质结构，而 RNA 结构只有约 2,000 个，主要因为 RNA 的晶体学和冷冻电镜实验极为困难。这篇预印本展示了一个由大语言模型驱动的自主智能体，借助测量 RNA 局部柔性的二维化学探测数据，直接推算三维距离约束并重建空间折叠结构。在 148 条 RNA 上，生成结构与参考结构的平均重原子偏差最低达 3.18 Å。作者称整个流程将约三年的人工启发式开发压缩到三个月，但方法仍在预印本阶段，尚未经独立实验验证；[论文索引/摘要见 papers.cool](https://papers.cool/arxiv/2612.17689)。
 
-### 4. 肌酸不运动也可能增加肌肉量，证据来自短摘要
+### 5. AI 智能体参加蛋白质设计基准测试，计算指标追平专业模型
 
-据 [Science Daily 的报道](https://www.sciencedaily.com/releases/2026/12/261212222006.htm)，一项 12 周研究发现，中年成年人即便不参加结构性运动，单独补充肌酸（一种可帮助肌肉储存能量的营养素）也与瘦体重和力量的改善相关；结合运动和饮食控制的组效果更明显。研究者认为这对对抗年龄相关肌肉流失有潜在价值，但具体样本量、剂量和干预细节仅见于摘要，完整数据待核查。
+研究者推出了一个名为 PDBench 的基准，把蛋白质设计拆成两项独立任务：自主构建设计模型、筛选候选序列。在模型构建方向，9 种智能体配置围绕共享骨架 ProteinMPNN 各自策划训练数据，其中最优配置的综合得分（54.55 分）超过了已发表专业模型的参考线（50.00 分），并在 8 项任务中的 5 项超过对应专业模型。在候选筛选方向，9 种配置都优于随机排序，但总体收益有限且集中在少数任务池，说明当前 AI 智能体在蛋白质设计辅助上仍不均衡；[论文索引/摘要见 papers.cool](https://papers.cool/arxiv/2612.18048)。
 
-[![来源配图：Creatine may help build muscle and strength even without exercise](https://www.sciencedaily.com/images/1920/man-scooping-creatine-powder-sport-supplement.webp)](https://www.sciencedaily.com/releases/2026/12/261212222006.htm)
+### 6. MASH 三期试验因病理读片可靠性不足推迟结果发布
+
+法国生物技术公司 Inventiva 宣布，其三期临床试验 NATiV3 的顶线数据无法按原计划在今年第四季度发布，原因是独立病理学家对肝脏活检切片的评分一致性不足。MASH（代谢功能障碍相关性脂肪性肝炎）是与代谢紊乱相关的慢性肝病，目前依赖病理学家对活检组织评分来判定试验终点，而不同评分者之间的主观差异一直是该领域的共性难题。公司将寻求与 FDA 紧急会议，讨论替代读片方案，结果推迟至 2027 年第一季度；消息公布后公司股价单周下跌约 83%。分析师同时指出，AI 辅助病理评分工具（如 2025 年获 FDA 认定的 PathAI AIM-MASH AI Assist）是可能的替代方向，但该试验部分成员已提前解盲，回溯性更换方法能否获 FDA 接受仍不明朗；详见 [GEN 的报道](https://www.genengnews.com/topics/translational-medicine/stockwatch-inventiva-shares-crater-as-readability-setback-pushes-back-timing-of-topline-data/)。
+
+[![来源配图：StockWatch: Inventiva Shares Crater as Readability Setback Pushes Back Timing of Topline Data](https://www.genengnews.com/wp-content/uploads/2026/12/Lanifibranor-image-300x225.jpg)](https://www.genengnews.com/topics/translational-medicine/stockwatch-inventiva-shares-crater-as-readability-setback-pushes-back-timing-of-topline-data/)
+
+### 7. 多模态 MRI 图谱图核学习框架用于阿尔茨海默病分类
+
+这篇论文针对阿尔茨海默病（AD）诊断中小样本、多模态 MRI 数据的挑战，提出了 AG-SMKL 框架，将脑区灰质体积和弥散各向异性（反映白质纤维完整性的 MRI 参数）映射到统一脑图谱图上，再分解为多个空间尺度的信号并组合成多核学习模型。在 OASIS-3 数据集的 244 名参与者中，该方法达到 82.4% 的分类准确率和 0.891 的 AUC（曲线下面积，越接近 1 分类越准确），优于对比方法；消融实验显示证据加权策略比均匀加权提升约 5.7 个百分点。这是计算方法研究，尚未验证临床诊断价值；[论文索引/摘要见 papers.cool](https://papers.cool/arxiv/2612.18662)。
+
+### 8. 自监督预训练组合改善脑白质病变评分预测
+
+脑室周围白质高信号是脑老化的常见影像标志，通常用 Fazekas 评分（由放射科医生分级的脑白质损伤等级）来量化。这项研究比较了不同自监督预训练策略对 Fazekas 评分自动预测的影响，发现把脑年龄预测与图像补全任务联合预训练后，在 15 至 182 个标注样本的 9 种训练规模下始终优于从头训练，平衡准确率平均提升约 8.3 个百分点。这对标注数据稀缺的医学影像分析有参考价值，但研究样本规模较小，尚未用于临床评分决策；[论文索引/摘要见 papers.cool](https://papers.cool/arxiv/2612.17881)，作者代码已开放于 GitHub。
+
+---
+
+## **🧪 前沿研究**
+
+### 深度学习用于药物早期研发，预测性能不等于因果效力
+
+这篇叙述性综述梳理了深度学习在临床前药物研发中的不同任务定位，明确区分了表型预测、扰动预测、干预效果估计和机制识别四类不同的科学问题，并指出当前研究常见的问题：混淆了这四类任务，把高预测性能误当成因果发现。作者建议研究者先明确科学问题，再选模型，并优先开展独立生物学验证和前瞻性对比，而非只看预测指标。[论文索引/摘要见 papers.cool](https://papers.cool/arxiv/2612.17861)，这是评述性文章，不报告具体实验结果。
 
 ---
 
 ## **⌘ 开源 TOP 项目**
 
-### nopara73/LongevityWorldCup：生物年龄计算与运动员排行榜平台
+### ADAMMA-CDHI-ETH-Zurich/CosinorAge：用昼夜节律信号估算生物年龄
 
-这是一个开源的"长寿运动"平台，提供生物年龄计算器、运动员档案和公开排行榜，适合对生物年龄评估感兴趣的开发者和研究者探索使用。生物年龄是通过血液或其他生理指标估算的"身体实际老化程度"，与日历年龄不同，可用来追踪健康干预效果。仓库地址见 [GitHub](https://github.com/nopara73/LongevityWorldCup)，目前有 28 颗星；README 以外的具体算法来源和验证情况需自行查阅代码确认。
+[CosinorAge](https://github.com/ADAMMA-CDHI-ETH-Zurich/CosinorAge) 是 ETH 苏黎世 ADAMMA 中心开发的 Python 包，通过分析人体活动或生理信号的昼夜节律模式（即"余弦节律"，用余弦函数拟合信号的周期性波动，提取振幅、相位等特征）来估算生物年龄。工具面向有可穿戴或传感器时序数据的研究者，输入昼夜节律参数，输出生物年龄估算值。仓库目前有 13 颗星，最近活跃于 2026 年 12 月 11 日；许可证和具体数据格式要求需查仓库文档确认。生物年龄估算值属于统计模型输出，不能直接用于个人临床判断。
 
-### IBAR-ROGEN/Aging：甲基化衰老时钟与基因组长寿分析工具集
+### jim4226/ClaudeScienceHackathon_2026：将生物年龄扩展为多维状态空间的探索项目
 
-这个仓库收录了 ROGEN 项目的衰老生物信息学分析代码，包括甲基化衰老时钟（通过 DNA 甲基化模式估算生物年龄的算法）、长寿相关基因变异注释，以及人类基因组数据的等位基因频率比较工具，适合有基因组数据分析基础的研究者使用。仓库见 [GitHub](https://github.com/IBAR-ROGEN/Aging)，目前有 1 颗星，许可证和运行环境要求请查阅仓库说明。
+[HumanVector](https://github.com/jim4226/ClaudeScienceHackathon_2026) 是一个黑客松项目，据仓库描述，尝试将生物年龄从单一数字扩展为包含 ECG 扰动控制和跨尺度证据图谱的方向性状态空间表示。项目目前 3 颗星，仓库描述较简短，具体输入数据类型、运行方式和验证情况均未在描述中说明；适合对多维生物年龄建模感兴趣的研究者探索，实际功能以仓库内容为准。
 
 ---
 
 ## **❓ 相关问题**
 
-### 葡萄糖胺与痴呆风险的关联，是否意味着应该停服？
+### 视网膜年龄差越大，是否意味着我的大脑或身体已经老化加速？
 
-现有报道仅为观察性研究的短摘要，显示两者之间存在统计相关，但不能确认葡萄糖胺是导致痴呆进展的原因。观察性研究的结果受到其他因素（如本身关节病严重程度、年龄、基础疾病）的影响，不能直接推断停药能降低风险。建议有疑虑的读者查阅 [Science Daily 原文](https://www.sciencedaily.com/releases/2026/12/261203012316.htm) 获取完整样本和研究设计信息，并与医生讨论个人情况，不应仅凭这一结果自行停药。
+不能这样直接解读。视网膜年龄差是统计模型估算的群体关联指标，研究显示差值越大在人群层面与心血管病、痴呆等风险的关联越强，但单次个人测量值受模型误差（平均约 2.85 岁）和多种生活因素影响。[这项研究](https://doi.org/10.1038/s41467-026-77102-1)本身也指出，时钟目前无法说明某项干预是否能改变视网膜老化速度，更不能替代临床检查或诊断。
