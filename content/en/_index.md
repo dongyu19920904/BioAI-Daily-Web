@@ -1,8 +1,8 @@
 ---
 linkTitle: AI生命延续学日报
-title: AI生命延续学日报 2026/12/12
+title: AI生命延续学日报 2026/12/13
 breadcrumbs: false
-next: /en/2026-12/2026-12-12
+next: /en/2026-12/2026-12-13
 description: Daily AI + longevity news and insights, tracking aging biology, rejuvenation,
   biological age, lifespan interventions, and related tools and models.
 cascade:
@@ -11,73 +11,53 @@ cascade:
 ## **Today's Summary**
 
 ```
-Suppressing a brain inflammation pathway improved memory and amyloid plaques in aged mice.
-Two low-dose drugs had no effect alone, but combined showed early signs of memory recovery in Alzheimer's mice.
-Both results come from mouse studies — whether they translate to humans still needs clinical trials.
+A phase 3 randomized trial found that monthly blood exchange in high-risk sickle cell disease patients reduced a composite of hospitalizations and deaths by about 30%.
+A mouse study found that exercise-induced lactate may signal through the vagus nerve, though whether this translates to humans remains unclear.
+The blood exchange trial wasn't large enough to assess overall survival, so the conclusions still need a bigger sample and longer follow-up to confirm.
 ```
 
-## **🔥 Today's Top 7 Highlights**
+## **🔥 Top 4 Today**
 
-### 1. Blocking a Brain Inflammation Pathway Improves Memory and Amyloid Plaques in Aged Mice
+### 1. Monthly Blood Exchange Cuts Hospitalization and Death Rates in Sickle Cell Disease Patients
 
-A new study published in Nature found that cGAS-STING, an inflammatory signaling pathway in microglia (the brain's resident immune cells), stays persistently activated during aging and Alzheimer's progression — and that activation tanks their ability to clear amyloid plaques. The research team analyzed gene expression across more than 700,000 cell nuclei from 100 mice and found that in 13–14 month-old mice already showing memory impairment, injecting a STING inhibitor three times a week through 17–18 months of age improved object-location memory and reduced plaque area and volume. The same molecular signature showed up in post-mortem brain tissue donated by Alzheimer's patients. These results are still confined to animal models, so translation to human therapy needs further validation — check out [Lifespan.io's coverage](https://lifespan.io/blocking-inflammation-improves-amyloid-clearance-in-mice/) for details on the experimental design and molecular mechanisms. 🧠
+A phase 3 randomized controlled trial published in *The New England Journal of Medicine* found that monthly red blood cell exchange (using a machine to swap out the patient's abnormal red blood cells for healthy donor ones) reduced a composite of unplanned hospitalizations, ER visits, and deaths by 34% in adults with sickle cell disease who also had pulmonary hypertension or early chronic kidney disease. The trial enrolled 173 patients across 23 medical centers. After 12 months, the exchange group had an annualized hospitalization-and-death rate of 0.86 events per person, compared to 1.84 in the standard-care group. Survival at trial end was 46% in the exchange group versus 24% in standard care. This is the first randomized trial to demonstrate that preventive monthly blood exchange works in this high-risk adult population. 🩸 Ten patients in the exchange group developed antibodies against donor red blood cells, which is a real trade-off to weigh. As [GEN reports](https://www.genengnews.com/topics/genome-editing/red-wave-new-study-shows-blood-exchange-benefits-adults-with-sickle-cell-disease/), the trial wasn't powered to assess overall survival, so larger studies with longer follow-up are still needed.
 
-![Microglia](https://lifespan.io/wp-content/uploads/2026/12/Microglia-262x187.png)
+[![Source image: Red Wave: New Study Shows Blood Exchange Benefits Adults with Sickle Cell Disease](https://www.genengnews.com/wp-content/uploads/2026/12/Getty_1402267022_LaboratoryTable.jpg)](https://www.genengnews.com/topics/genome-editing/red-wave-new-study-shows-blood-exchange-benefits-adults-with-sickle-cell-disease/)
 
----
+### 2. Lactate May Be How Exercise Activates the Vagus Nerve — But So Far Only in Mice 🐭
 
-### 2. Harvard Aging Scientist Lays Out "What Is Aging, Exactly?" Across 124 Positions
+Research from University College London, published in *Circulation Research*, found that mice given free access to a running wheel for six weeks had vagus nerve neurons firing at roughly twice the resting rate of sedentary mice (4.6 spikes/sec vs. 2.0 spikes/sec), with more regular firing patterns too. The vagus nerve is the two-way signaling highway connecting the brain to the heart, lungs, and digestive organs. The study also found that lactate produced during muscle activity enters the fluid surrounding these neurons, and directly adding lactate to brainstem slices boosted firing frequency. Lac-Phe — a metabolite formed when lactate binds to the amino acid phenylalanine — increased firing by 115% in trained-mouse neurons but only 30% in untrained ones. The researchers think this could help explain some of exercise's broad health benefits, but all the electrophysiology and molecular work was done in mice and rats. Whether this plays out the same way in humans is still an open question. Full coverage at [Lifespan.io](https://lifespan.io/exercise-stimulates-vagus-nerve-activity-in-mice/).
 
-Vadim Gladyshev, a Harvard gerobiology researcher, published a position paper titled "Simply aging" in PNAS as his first National Academy of Sciences member article after his election. The paper systematically lays out 124 specific arguments on how aging should be defined, when it starts, what drives it, and whether it's reversible — and openly invites the field to point out where he's wrong. The backdrop here is a 2024 study he led in PNAS Nexus showing that aging biology still lacks consensus on even its most basic questions. This isn't an experimental study; it's a theoretical framework aimed at giving a long-divided field a testable common starting point. [Longevity.Technology's coverage](https://longevity.technology/news/slowing-aging-but-which-bit/) breaks down the main points of disagreement and the paper's structure. 📋
+[![Source image: Exercise Stimulates Vagus Nerve Activity in Mice](https://lifespan.io/wp-content/uploads/2026/12/Exercise-Stimulates-Vagus-Nerve-Activity-in-Mice-262x187.webp)](https://lifespan.io/exercise-stimulates-vagus-nerve-activity-in-mice/)
 
-![Aging Theoretical Framework](https://longevity.technology/wp-content/uploads/2026/12/slowing-aging-but-which-bit-life-course-revised-hero-1200x800-1-1024x683.png)
+### 3. Glucosamine Is Linked to Higher Dementia Progression Risk — Mechanism Unknown 🤔
 
----
+Glucosamine — the go-to joint health supplement — is associated with roughly a 25% higher likelihood of progressing from mild cognitive impairment to dementia, according to research reported by [Science Daily](https://www.sciencedaily.com/releases/2026/12/261203012316.htm). It's an observational study, so correlation isn't causation here. The specific mechanism and sample details need to be verified in the original paper.
 
-### 3. Two Low-Dose Drugs Combined Restore Memory in Alzheimer's Mice
+[![Source image: Popular joint pain supplement glucosamine linked to faster Alzheimer's progression](https://www.sciencedaily.com/images/1920/glucosamine-chondroitin-joint-pain-supplement.webp)](https://www.sciencedaily.com/releases/2026/12/261203012316.htm)
 
-A mouse study from Annovis Bio found that buntanetap, the company's investigational drug, and dulaglutide, a GLP-1 agonist already used for diabetes, each did nothing for memory at low doses when given alone — but combining both at those same low doses restored memory ability in mice with an Alzheimer's-like disease. GLP-1 drugs have been getting a lot of attention lately for their neuroprotective potential, and this study explores how they might work synergistically with neuroprotective compounds. Results are still animal data only, with no human clinical trials yet — see [Longevity.Technology's coverage](https://longevity.technology/news/two-weak-doses-restore-memory-in-alzheimers-mice-annovis-says/) for the specific numbers and trial design. 💊
+### 4. Creatine May Build Muscle Even Without Exercise — Evidence Comes From an Abstract 💪
 
-[![Source image: Two weak doses restore memory in Alzheimer's mice, Annovis says](https://longevity.technology/wp-content/uploads/2026/12/two-weak-doses-restore-memory-in-alzheimers-mice-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/two-weak-doses-restore-memory-in-alzheimers-mice-annovis-says/)
+A 12-week study found that middle-aged adults who supplemented with creatine (a nutrient that helps muscles store energy) saw improvements in lean mass and strength even without structured exercise, according to [Science Daily](https://www.sciencedaily.com/releases/2026/12/261212222006.htm). Groups that combined creatine with exercise and dietary control did better still. The researchers think this has potential value for fighting age-related muscle loss. That said, the specific sample size, dosing, and intervention details are only available in an abstract at this point, so the full data is still pending verification.
 
----
-
-### 4. Eye-Tracking Is Being Used to Tell Whether Brain Drugs Are Actually Working
-
-NeuraLight, a neurotech company, reported that eye-tracking technology detected a treatment signal in a small ALS (amyotrophic lateral sclerosis, a disease that damages motor neurons) study, and a Korean pharma company has already signed on to use the tool for clinical evaluation of their own pipeline drugs. Traditionally, figuring out whether a brain drug is working means relying on questionnaires — slow and subjective. Eye movement offers an objective, continuous measure of neurological function. This is still an early clinical signal with sample size and specific data pending verification; [Longevity.Technology's coverage](https://longevity.technology/news/your-eyes-are-becoming-a-test-for-brain-drugs/) has more context. 👁️
-
----
-
-### 5. A 1930s Compound Banned for Killing People Has Been Re-engineered Into a Phase 2 Liver Disease Trial
-
-Rivus Pharmaceuticals announced that enrollment for its Phase 2 clinical trial is complete. The drug, dinifedriton, is an oral once-daily pill that converts in the body into an analog of 2,4-dinitrophenol (DNP). DNP was used as a weight-loss drug in the 1930s — it works by making the body dump energy as heat — but was declared unfit for human use by US authorities in 1938 after multiple deaths. Rivus's approach is to design it as a prodrug that releases in a controlled way inside the body, targeting metabolic liver disease (MASLD). Completing Phase 2 enrollment doesn't mean efficacy approval; safety and efficacy data are still pending. See [Longevity.Technology's coverage](https://longevity.technology/news/a-1930s-diet-danger-is-being-retooled-for-the-liver/) for more. ⚗️
-
----
-
-### 6. Dogs Share Core Aging Pathways With Humans — 18 Retired Police Dogs Tested Across Three Interventions
-
-A study reported by [Lifespan.io](https://lifespan.io/dogs-and-people-age-in-similar-ways/) purchased 18 retired police dogs and split them into three groups receiving stem cells, NMN (an NAD⁺ precursor — NAD⁺ is a key molecule for cellular energy metabolism), or rapamycin respectively, with no control group. All three interventions improved three cardiovascular and inflammation markers, and gene expression analysis found 106 genes changed in the same direction across groups. The researchers argue these genes represent shared pathways for suppressing immunosenescence (age-related functional decline of the immune system), and that these genes are more conserved between dogs and humans than between mice and humans. Without a control group and with an extremely small sample size, this study only serves as feasibility evidence for dogs as an aging model — it doesn't demonstrate that any of these interventions work in humans. 🐕
-
-![Comparison of Effects Across Three Interventions](https://lifespan.io/wp-content/uploads/2026/12/Canine-Intervention-Effects.jpg)
-
----
-
-### 7. Limited Access to Early Alzheimer's Diagnosis Remains a Bottleneck for Clinical Trials
-
-According to [Medical Xpress's report](https://medicalxpress.com/news/2026-12-alzheimer-breakthroughs-early-diagnosis-broader.html), the article uses a patient who waited over four years to get a cognitive screening as its entry point, arguing that insufficient early diagnosis and high clinical trial enrollment thresholds are the main barriers slowing Alzheimer's research. Specific survey data and policy recommendations need verification from the original source. 🏥
+[![Source image: Creatine may help build muscle and strength even without exercise](https://www.sciencedaily.com/images/1920/man-scooping-creatine-powder-sport-supplement.webp)](https://www.sciencedaily.com/releases/2026/12/261212222006.htm)
 
 ---
 
 ## **⌘ Top Open Source Projects**
 
-### PKUDigitalHealth/PPG-age: Estimating Cardiovascular Biological Age from Photoplethysmography
+### nopara73/LongevityWorldCup: Biological Age Calculator and Athlete Leaderboard Platform
 
-PKUDigitalHealth/PPG-age is an open-source project from a Peking University team, published in Communications Medicine (2025). It provides an AI model that takes PPG signals (photoplethysmography — the pulse waveforms captured by the light sensors in smartwatches and pulse oximeters) as input and estimates a "biological age" tied to cardiovascular health. Biological age is an estimated metric reflecting how a cardiovascular system's functional state compares to peers of the same chronological age — it shouldn't be read as confirmation that someone's heart has accelerated aging or improved. Repo: [github.com/PKUDigitalHealth/PPG-age](https://github.com/PKUDigitalHealth/PPG-age), where you can find the model architecture and a link to the original paper. License and runtime dependencies aren't specified in the description, so check those before diving in. 📊
+This is an open-source "longevity sports" platform featuring a biological age calculator, athlete profiles, and a public leaderboard. It's a solid playground for developers and researchers interested in biological age assessment. Biological age is an estimate of how much your body has actually aged — based on blood or other physiological markers — which differs from your calendar age and can track the effects of health interventions. The repo is on [GitHub](https://github.com/nopara73/LongevityWorldCup) with 28 stars. The specific algorithms used and their validation aren't covered in the README, so you'll need to dig into the code yourself.
+
+### IBAR-ROGEN/Aging: Methylation Aging Clocks and Genomic Longevity Analysis Toolkit
+
+This repo collects bioinformatics analysis code from the ROGEN project, covering methylation aging clocks (algorithms that estimate biological age from DNA methylation patterns), annotations of longevity-associated genetic variants, and tools for comparing allele frequencies in human genomic data. It's aimed at researchers with a background in genomic data analysis. The repo is on [GitHub](https://github.com/IBAR-ROGEN/Aging) with 1 star. Check the repo documentation for license details and environment requirements.
 
 ---
 
 ## **❓ Related Questions**
 
-### What Do the STING Inhibitor Mouse Results Actually Mean for Human Alzheimer's Patients?
+### Does the glucosamine-dementia link mean you should stop taking it?
 
-Right now, all we can say is this: in aged mice already showing memory impairment, suppressing this inflammatory pathway improved memory and reduced plaques. The research team also observed the same molecular signature in human donated brain tissue, which provides some human-relevance evidence — but getting from mouse results to human efficacy still requires a full human clinical trial. See [Lifespan.io's original coverage](https://lifespan.io/blocking-inflammation-improves-amyloid-clearance-in-mice/) for details, including their explanation of experiments using human stem cell-derived microglia. 🔬
+The short answer: not necessarily, and definitely not based on this alone. 🩺 The existing report is a brief summary of an observational study showing a statistical association between the two — it doesn't establish that glucosamine causes dementia progression. Observational results are shaped by confounding factors like baseline joint disease severity, age, and underlying health conditions, so you can't directly infer that stopping the supplement would lower your risk. If you're concerned, check out the [original Science Daily article](https://www.sciencedaily.com/releases/2026/12/261203012316.htm) for the full sample and study design details, and talk it through with your doctor before making any changes.

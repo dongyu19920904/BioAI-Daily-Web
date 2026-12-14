@@ -10,44 +10,44 @@ sidebar:
 
 ---
 
-Welcome to **ai.hubtoday** (referred to as "**this site**" or "**we**"). Please read the following Terms of Service carefully before using our services. By accessing or using this site, you agree to and accept these terms. 🎉
+Welcome to **ai.hubtoday** (the "**Site**" or "**we**"). Please read these Terms of Service carefully before using the Site. By accessing or using the Site, you agree to and accept these Terms.
 
-## 1. What We Offer
-This site provides paid subscription content and membership services, including but not limited to blog posts, exclusive resources, ebooks, and community interactions. Some content is accessible to subscribers only.
+## 1. About Our Services
+This Site offers paid subscription content and membership services, including but not limited to blog posts, exclusive resources, e-books, and community interactions. Some content is available to subscribers only.
 
-## 2. Registration & Your Account
-- A valid email address and password are required to register an account.
-- You are responsible for your account's security and all activity under it. **Sharing or transferring your account is not allowed.**
-- This site reserves the right to **suspend or terminate** your account if you violate these terms.
+## 2. Registration and Accounts
+- An account requires a valid email address and a password you set yourself.
+- Account security and all activity under your account are your responsibility. Transferring or sharing accounts is **strictly prohibited**.
+- If you violate these Terms, we reserve the right to **suspend or terminate** your account.
 
-## 3. Paid Subscription Services 💳
-- Subscriptions are billed on a monthly or annual basis, with pricing clearly shown on the checkout page.
-- All payments are processed through third-party payment platforms (e.g., Stripe, PayPal). We do not store your payment information.
-- Subscriptions **auto-renew** unless you cancel before the end of your current billing cycle.
-- **14-Day Refund Policy**: First-time subscribers can request a full refund within 14 days of purchase if they're not satisfied. Just reach out via the contact email at the bottom of these terms and let us know why. Each user gets one refund, one time only. Beyond 14 days, or for non-first-time subscriptions, **no refunds will be issued** unless required by law.
+## 3. Paid Subscription Services
+- Billing runs on a monthly or yearly basis, and all fees are shown clearly at checkout.
+- Payments go through third-party platforms (such as Stripe or PayPal). We never store your payment details.
+- Your subscription **renews automatically** unless you cancel before the end of the current billing cycle.
+- **14-Day Refund Policy**: First-time subscribers can request a full refund within 14 days of purchase if they're not happy with the service. Just reach out through the contact email at the end of these Terms and tell us why you'd like a refund. Each user gets one refund request, period. After 14 days, or for non-first-time subscriptions, payments are **non-refundable** except where the law requires otherwise.
 
-## 4. Content Use & Intellectual Property
-- All original content is **copyright of this site (hubtoday)**. Reproduction, redistribution, or commercial use without authorization is not permitted.
-- Users are granted a **non-exclusive, non-transferable right of access** for personal learning and reading only.
-- For commercial use or extensive quotation, please contact us for authorization.
+## 4. Content Use and Intellectual Property
+- Copyright for all original content **belongs to the Site (hubtoday)**. Copying, republishing, or using it for commercial purposes without permission is not allowed.
+- Your access is a **non-exclusive, non-transferable license** for personal study and reading only.
+- Need it for commercial use or want to quote extensively? Contact us for authorization first.
 
-## 5. User Conduct 🚫
-- **Prohibited**: uploading, posting, or distributing any content that is illegal, harassing, false, offensive, or infringes on others' rights.
-- **Prohibited**: using technical means to bulk download, scrape, or crack member-only content.
-- This site reserves the right to remove inappropriate content and **ban users who violate these rules**.
+## 5. User Conduct
+- **Don't** upload, post, or spread content that's illegal, harassing, false, abusive, or infringes on anyone's rights.
+- Bulk downloading, scraping, or cracking member content through technical means is **strictly off-limits**.
+- We may remove improper content and **ban users who break the rules**.
 
-## 6. Service Changes & Interruptions
-- We reserve the right to modify, suspend, or discontinue part or all of our services at any time without prior notice.
-- This site is **not liable for compensation** in the event of temporary inaccessibility due to force majeure, server failures, or third-party service outages.
+## 6. Service Changes and Interruptions
+- We reserve the right to modify, suspend, or terminate any or all services at any time, without prior notice.
+- If force majeure, server failures, or third-party service outages make content temporarily unavailable, the Site **is not liable for compensation**.
 
 ## 7. Disclaimer
-- Information provided on this site is for reference only and **does not constitute** professional advice of any kind (financial, legal, medical, etc.).
-- This site is **not responsible** for any direct or indirect losses arising from your use of the content or services on this site.
+- Information on this Site is for reference only and **does not constitute** professional advice of any kind (financial, legal, medical, etc.).
+- The Site **accepts no responsibility** for any direct or indirect losses you may incur from using its content or services.
 
 ## 8. Governing Law
-- These Terms of Service are governed by and construed under the laws of the State of California, without regard to conflict of law principles.
-- Any disputes arising out of or related to these terms should first be resolved through friendly negotiation. If that doesn't work out, you agree to submit to the jurisdiction of the appropriate courts in Santa Clara County, California.
+- These Terms are governed by and interpreted under the laws of the State of California, USA, without regard to conflict-of-law principles.
+- Any dispute arising from or related to these Terms should first be settled through friendly negotiation. If that fails, you agree to bring the matter before a court of competent jurisdiction in Santa Clara County, California.
 
-## 9. Contact Us 📬
-- If you have any questions about these terms, feel free to reach out:
+## 9. Contact Us
+- Questions about these Terms? Get in touch with us here:
 - **Email**: [justlikemaki@foxmail.com](mailto:justlikemaki@foxmail.com)
