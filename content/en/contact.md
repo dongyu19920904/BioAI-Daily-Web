@@ -14,13 +14,13 @@ Got questions, partnership ideas, or need help with AI tool accounts? Reach out 
 
 ## 📬 Contact Us
 
-### WeChat Support
+### WeChat Customer Support
 
 **WeChat ID: aiwoola**
 
 Scan the QR code or search the ID to add our support team. Here's what we can help with:
 - 🛒 AI tool account purchase inquiries
-- 💡 Technical support for usage questions
+- 💡 Technical support for usage issues
 - 🤝 Business partnership discussions
 - 📰 Content submissions and suggestions
 
@@ -29,8 +29,8 @@ Scan the QR code or search the ID to add our support team. Here's what we can he
 **Email: [support@aivora.cn](mailto:support@aivora.cn)**
 
 Best for:
-- Detailed technical issues
-- Business collaboration proposals
+- Detailed technical questions
+- Business partnership proposals
 - Bulk purchase inquiries
 
 ### Official Website
