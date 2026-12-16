@@ -6,7 +6,7 @@ sidebar:
 ---
 # Contact Aivora
 
-Thanks for visiting the Aivora AI Daily! We'd love to hear your thoughts and feedback.
+Thanks for visiting Aivora AI Daily! We'd love to hear your thoughts and feedback.
 
 Got questions, partnership ideas, or need help with AI tool accounts? Reach out through any of the channels below.
 
@@ -18,7 +18,7 @@ Got questions, partnership ideas, or need help with AI tool accounts? Reach out 
 
 **WeChat ID: aiwoola**
 
-Scan the QR code or search the ID to add our support team. Here's what we can help with:
+Scan the QR code or search the ID to add our support team, and get help with:
 - 🛒 AI tool account purchase inquiries
 - 💡 Technical support for usage issues
 - 🤝 Business partnership discussions
@@ -30,14 +30,14 @@ Scan the QR code or search the ID to add our support team. Here's what we can he
 
 Best for:
 - Detailed technical questions
-- Business partnership proposals
+- Business collaboration proposals
 - Bulk purchase inquiries
 
 ### Official Website
 
 **[https://aivora.cn](https://aivora.cn)**
 
-Head to our site to check out:
+Visit our site to check out:
 - Latest account plan pricing
 - Terms of service and guarantees
 - User guides
