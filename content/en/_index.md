@@ -1,8 +1,8 @@
 ---
 linkTitle: AI生命延续学日报
-title: AI生命延续学日报 2026/12/15
+title: AI生命延续学日报 2026/12/16
 breadcrumbs: false
-next: /en/2026-12/2026-12-15
+next: /en/2026-12/2026-12-16
 description: Daily AI + longevity news and insights, tracking aging biology, rejuvenation,
   biological age, lifespan interventions, and related tools and models.
 cascade:
@@ -11,101 +11,77 @@ cascade:
 ## **Today's Summary**
 
 ```
-A mouse study found that exercise-released vesicles improve memory in Alzheimer's models — no human intervention trials yet.
-An AI clock estimates gut biological age from colonoscopy images; exploratory retrospective analysis suggests older-looking mucosa links to higher polyp risk.
-The benefits of exercise vesicles have only been observed in animal models so far — whether they work in humans remains unverified.
+After gut metabolites were injected into young mice, genes that regulate genetic information processing showed abnormalities in the brain.
+A longevity family study spanning over 20 years found that four blood proteins are associated with surviving past age 90.
+Both findings come from mouse experiments or observational studies and cannot demonstrate that changing these markers would affect human outcomes.
 ```
 
-## **🔥 Today's Top 8 Picks** 🔬
+## **🔥 Today's Top 10 Highlights**
 
-### 1. Exercise-Generated "Messenger Vesicles" Improve Memory in Alzheimer's Mice
+### 1. Gut Metabolite TMAO Disrupts RNA Splicing in the Brain
 
-Published in *Nature Aging*, this study found that exercising muscles release tiny molecular packages called extracellular vesicles (EVs) containing the protein FNDC5/irisin. 🏊 When researchers injected EVs from swim-trained mice into sedentary mice, the recipients scored better on spatial memory tests and showed higher levels of neuroprotective factor BDNF in the frontal cortex. In an Alzheimer's mouse model, injecting exercise EVs significantly improved novel object recognition — while EVs from resting mice had no effect. On the human side, 20 young men who completed six weeks of high-intensity interval training showed elevated blood FNDC5/irisin levels that correlated positively with BDNF. The team's next step is enriching EVs with irisin to test therapeutic potential in animals — no human intervention trials yet. Check out [Lifespan.io's coverage](https://lifespan.io/a-potential-molecular-reason-why-exercise-improves-memory/) for more on the experimental design.
+A Stanford University team published research in *Nature Microbiology* analyzing blood metabolites that change with age across three human aging cohorts. They screened 30 candidate molecules produced by gut microbes that rise with age, then injected them into young male mice to observe gene expression changes in the brain two hours later. TMAO (trimethylamine N-oxide, a small molecule produced when gut bacteria break down dietary components) had the most striking effect: it lowered the expression of eight mitochondrial genes involved in cellular energy production, and more critically, it suppressed genes that regulate RNA splicing — the processing step cells must complete when converting genetic information into proteins. Errors here affect overall brain function rather than any single pathway. Another bile acid metabolite, GDCA, made over 200 DNA regions harder to read and significantly reduced spontaneous activity in male mice, with no equivalent effect seen in females. [Lifespan.io's detailed write-up](https://lifespan.io/a-gut-microbial-metabolite-alters-rna-splicing-in-the-brain/) covers the full experimental design if you want to dig deeper. All results so far come from mice and human brain vascular cells cultured in vitro — we can't yet say these two metabolites produce the same effects in the human brain. 🧫
 
-![Exercise Extracellular Vesicles and Memory](https://lifespan.io/wp-content/uploads/2026/12/Cells-262x187.png)
+[![Source image: A Gut Microbial Metabolite Alters RNA Splicing in the Brain](https://lifespan.io/wp-content/uploads/2026/12/A-Gut-Microbial-Metabolite-Alters-RNA-Splicing-in-the-Brain-262x187.webp)](https://lifespan.io/a-gut-microbial-metabolite-alters-rna-splicing-in-the-brain/)
 
----
+### 2. Four Blood Proteins Associated with Surviving Past 90
 
-### 2. GutAge — An AI That Estimates Gut Biological Age from Colonoscopy Images — May Flag Polyp Risk Early
+The Leiden Longevity Study ran for 22 years, testing 326 blood proteins in participants including long-lived siblings and their offspring. It identified four proteins simultaneously linked to longer survival, longer disease-free periods, and familial longevity: gelsolin, prothrombin, cartilage acidic protein 1, and haptoglobin. Gelsolin showed the strongest survival association in the oldest age groups. This is an observational study — protein levels correlate with longevity, but that doesn't mean boosting these proteins would extend lifespan. Causality still needs to be confirmed. [Longevity.Technology's coverage](https://longevity.technology/news/blood-protein-linked-to-survival-past-age-90/) has more research background. 🩸
 
-GutAge is an AI clock trained on over 100,000 normal colonoscopy images, built specifically to estimate the biological age of gut mucosa (the intestinal wall lining). 🔭 Across ten independent evaluation cohorts, GutAge estimated actual age with a mean error of about 5 years. In one exploratory retrospective cohort, each standard deviation of mucosal age above peers corresponded to roughly 14% higher odds of subsequent polyp detection and about 15% higher odds of adenoma or adenocarcinoma (adjusted for chronological age and sex). The study also found that "older-looking" mucosa correlated with faded vascular texture in the intestinal wall, with supporting evidence from mouse histology and human mucosal transcriptomics. This is exploratory retrospective work — the risk associations don't imply causation, and whether this can be used to adjust screening intervals still needs prospective validation. See the [paper abstract on papers.cool](https://papers.cool/arxiv/2612.21782).
+[![Source image: Four blood proteins mark survival past 90](https://longevity.technology/wp-content/uploads/2026/12/blood-protein-linked-to-survival-past-age-90-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/blood-protein-linked-to-survival-past-age-90/)
 
----
+### 3. Boosting Telomerase Activity Reduces Cartilage Degeneration in Mice
 
-### 3. When LLMs Explain Their Cognitive Screening Decisions, Those Explanations Are Only Partly Trustworthy 🧠
+Telomeres are protective DNA segments at the ends of chromosomes that shorten with each cell division. Once they get short enough, they trigger cellular senescence — a process that accelerates cartilage cell damage in arthritis. Researchers engineered a mouse where the senescence signal normally activated by short telomeres was redirected to drive expression of telomerase (TERT, the protein responsible for lengthening telomeres). Forty-two days after collagenase-induced arthritis, the engineered mice showed significantly less cartilage degeneration than controls, with notably lower biochemical markers of cartilage damage and almost no elevation of senescence-associated secretory phenotype (SASP) in the affected joints. The team also delivered TERT mRNA via lipid nanoparticles into human cartilage cells cultured in vitro and observed similar anti-aging effects. One important caveat: telomere shortening is itself a mechanism that suppresses cancer, so this kind of therapy would require careful risk-benefit analysis in humans. It's still at the animal and cell experiment stage. See [Lifespan.io's coverage](https://lifespan.io/a-telomere-focused-approach-to-arthritis/) for the full story. 🦴
 
-Clinicians and caregivers are increasingly using large language models (LLMs) to analyze patients' verbal descriptions during cognitive screening tasks — and these models typically explain their predictions alongside giving them. The CogFaith framework was designed to test whether those explanations actually reflect the model's real decision-making process, a property called "behavioral faithfulness." Tested on 100 cognitive assessment recordings (50 healthy controls, 50 dementia patients) across four LLMs: 29.8% of 124 counterfactual interventions (removing key evidence the model cited) changed the prediction; but in 16.4% of testable explanations, the text fragments the model cited didn't even contain the phenomenon it claimed to have found. Bottom line: model explanations are only partially reliable, so using them directly in clinical interpretation still calls for caution. See the [paper abstract on papers.cool](https://papers.cool/arxiv/2612.20329).
+[![Source image: A Telomere-Focused Approach to Arthritis](https://lifespan.io/wp-content/uploads/2026/12/A-Telomere-Focused-Approach-to-Arthritis-262x187.webp)](https://lifespan.io/a-telomere-focused-approach-to-arthritis/)
 
----
+### 4. DNMT3A Mutations in Hematopoietic Stem Cells Make Neutrophils More Pro-Inflammatory
 
-### 4. InverseFlow Speeds Up Protein Inverse Folding by Updating All Positions Simultaneously ⚡
+With age, hematopoietic stem cells (the "source" cells that produce all blood and immune cells) accumulate random mutations, and descendant cells carrying the same mutation gradually dominate in the bone marrow — a phenomenon called clonal hematopoiesis (CHIP). Published in *Cell Stem Cell*, this research performed single-cell multi-omics analysis on hematopoietic stem cells carrying the DNMT3A-R882 mutation. The mutation reduced monocyte output but increased neutrophil numbers, and those neutrophils showed stronger pro-inflammatory gene expression and abnormal effector functions. Researchers validated these findings in humanized mice, suggesting that DNMT3A mutation-driven neutrophil abnormalities may be a specific pathway through which clonal hematopoiesis triggers age-related inflammatory diseases. This is still a cell and animal model study — the direct impact on human inflammatory disease risk needs prospective studies to confirm. See [fightaging.org's breakdown](https://www.fightaging.org/archives/2026/12/a-dnmt3a-mutation-in-clonal-hematopoiesis-drives-inflammatory-behavior-in-neurotrophils/) for more. 🔬
 
-Protein inverse folding is the task of designing amino acid sequences that will fold into a given 3D backbone — a key step in AI-driven drug design. Most current methods decide on amino acids one at a time sequentially, which gets slower as sequences grow longer. InverseFlow uses a message-passing neural network that updates all positions in parallel. On a benchmark of 1,172 protein complexes, it beat LigandMPNN by 1.6–2.3 percentage points on native sequence recovery and 1.2–5.3 percentage points on refolding success, while cutting GPU computation time to roughly one-third. This is purely a computational evaluation — no wet lab experimental validation yet. See the [paper abstract on papers.cool](https://papers.cool/arxiv/2612.22708).
+### 5. AI Screening of Clinical Trial Eligibility Criteria Can Identify Benefit and Risk Subgroups
 
----
+This preprint broke down the enrollment criteria for an Alzheimer's drug trial (NCT00428389) into categories, then combined them with real-world medication data from the Mayo Clinic. An AI agent was used to identify which patients benefited from switching medications and which faced higher adverse event risk. No significant association between switching and adverse event risk was found in the overall population, but the AI-optimized "predicted benefit" subgroup showed reduced risk (hazard ratio 0.43), while the "predicted risk" subgroup showed elevated risk (hazard ratio 2.6). The hazard ratio here measures the rate at which adverse events occur — below 1 means lower risk. The researchers are clear that the optimized subgroup classifications are hypothesis-generating results that need independent prospective trials to validate; they can't directly guide current clinical decisions. [Check the paper index at papers.cool](https://papers.cool/arxiv/2612.23428). 🤖
 
-### 5. A Colon Cancer Prognosis AI Study Demonstrates a Classic Trap: Training on Variables You Can't Have at Decision Time ⚠️
+### 6. Ballistocardiography Signals During Sleep Can Estimate Biological Age
 
-The CSAF framework compared four machine learning survival analysis methods on a cohort of 519 stage II–III colon cancer patients. When models were trained using recurrence variables that include post-surgical follow-up information, apparent performance inflated — because that information simply doesn't exist at the time a surgical decision needs to be made. That's a textbook case of temporal data leakage. Restricting models to only the clinical and biomarker information available at surgery brought performance down to roughly the level of clinician scoring schemes, with two-stage variants showing only marginal improvement. The study's core contribution is demonstrating, with a real cohort, why temporal consistency matters for validating oncology prognosis models. See the [paper abstract on papers.cool](https://papers.cool/arxiv/2612.22498).
+Ballistocardiography (BCG) passively captures the tiny mechanical vibrations produced by heartbeats and breathing during sleep using a sensor placed under a mattress — no wearable device needed. BCG-FM 2 is an upgraded foundation model for these signals, using contrastive learning pre-training on multi-night data. In test users aged 18 to 70, just one or two nights of data matched the age estimation accuracy that the previous model needed six nights to achieve. Averaging across multiple nights reduced the error further to 2.97 years, comparable to the best-in-class results from wearable optical heart rate sensors. Biological age estimation reflects the body's overall state — a single result shouldn't be read as evidence of accelerated aging or improvement in personal health. The preprint is available at [papers.cool](https://papers.cool/arxiv/2612.23270). 😴
 
----
+### 7. AI Vision-Language Models Still Fall Well Short of Humans on Pathology Slide Reading
 
-### 6. Longevity Medicine Training Has No Unified Standards — and About Two-Fifths of Clinics Push Interventions Without Human Evidence 🩺
+Immunohistochemistry (IHC) is a standard pathology technique that uses staining to make specific proteins visible on tissue sections, allowing identification of cell types and states. IHCBench systematically evaluated 20 open-source vision-language models on 33,173 IHC-related questions across three levels: identifying stained cells, counting cells, and scoring by rules. All open-source models significantly outperformed the "color-only" baseline on at most three question groups, with a median accuracy of just 15.6%. Closed-source large models scored very high on pure text questions but topped out at 44% on visual questions requiring cell type identification, with PD-L1 cell counting scores below 4% (human reading is around 15.5%). This highlights that visual understanding at the cellular level — especially counting and localization — remains the main bottleneck. The dataset and code are publicly available on [GitHub](https://github.com/Wenchuan-Zhang/IHCBench), and the [paper preprint](https://papers.cool/arxiv/2612.23946) has the full evaluation design. 🧬
 
-A recent survey by the Geneva College of Longevity Science (GCLS) found that 99% of physicians surveyed report growing demand for longevity medicine, with 44% saying demand has more than doubled over three years. Meanwhile, the title "longevity doctor" carries no legal protection in any country, and a mystery-shopper study found roughly two-fifths of longevity clinics recommend interventions lacking human evidence. GCLS's Dominik Thor argues the field needs academic standards — but that premature standardization could also stifle research that's still in an exploratory phase. [Longevity.Technology's report](https://longevity.technology/news/who-trains-the-longevity-doctor/) breaks down his take on the state of training systems.
+### 8. Alzheimer's Tau Antibody VY7523 Shows No Effect in Phase 1/2 Trial, Development Halted
 
-[![Source image: Who trains the longevity doctor?](https://longevity.technology/wp-content/uploads/2026/12/who-trains-the-longevity-doctor-ward-round-hero-1200x800-1-1024x683.jpg)](https://longevity.technology/news/who-trains-the-longevity-doctor/)
+Voyager Therapeutics announced it is discontinuing development of VY7523. Tau protein is one of the abnormal aggregates that builds up in Alzheimer's disease brains, and VY7523 was designed to reduce this accumulation. In the completed Phase 1/2 multiple ascending dose trial, the drug demonstrated target engagement but failed to reduce pathological tau protein accumulation. This is a negative result: target engagement doesn't equal effective clearance of pathological protein, let alone clinical benefit. Specific trial data is pending verification; per [Longevity.Technology's report](https://longevity.technology/news/voyager-halts-alzheimers-tau-antibody-after-phase-1-2-results/), this was published December 16, 2026. 💊
 
----
+### 9. A New Mathematical Framework for Predicting Protein-Ligand Binding Affinity
 
-### 7. BaGround Benchmark: LLMs Are All Over the Map When Predicting Antibody-Antigen Binding 🧬
+In drug discovery, predicting how tightly a small molecule (ligand) binds to a protein is a key step in screening drug candidates. This preprint introduces a mathematical framework called "Persistent Local Path Laplacian" (PLPL), which extracts multi-scale directional features from the 3D structure of protein-ligand complexes and combines them with machine learning to predict binding affinity. On six standard benchmark datasets including PDBbind, PLPL's predictive performance matches or exceeds existing best-in-class methods. This is a purely computational study with no experimentally validated drug candidates yet — the [paper preprint](https://papers.cool/arxiv/2612.24693) has detailed metrics for each dataset. ⚗️
 
-Antibody discovery is outpacing lab validation capacity, making computational screening increasingly important. The BaGround benchmark evaluated 12 frontier LLMs on predicting antibody-antigen binding across 136 targets, comparing them against protein folding models (PFMs). Most LLMs perform near random on patent-based tasks. Claude Fable 5.2 hit 91.9% on binary pairing tasks, beating the best PFM's 69.8% — but on 496 affinity ranking tasks, all models showed extremely weak correlation (best Spearman ρ = 0.078). In a blind test of 221 candidate molecules, each LLM was expected to find fewer than one real binder on average. The takeaway: recognizing familiar sequences is not the same as locating binding interfaces. The authors recommend pairing LLMs with structural models. See the [paper abstract on papers.cool](https://papers.cool/arxiv/2612.21346).
+### 10. Faster Physical Development in Childhood Linked to Faster Aging in Midlife
 
----
+According to [News-Medical's report](https://www.news-medical.net/news/20261216/Faster-physical-development-in-childhood-linked-to-faster-aging-in-midlife.aspx), a study examining the relationship between childhood physical development speed and midlife aging rate found that individuals who developed earlier or faster also showed faster progression on aging markers in midlife. Specific sample size, cohort design, and aging measurement methods are pending verification from the original paper. This is a correlational study — it can't establish that faster development caused accelerated aging, and it provides no basis for intervening in children's developmental trajectories. 👶
 
-### 8. BPGbio Gets FDA Alignment on a 30-Patient Trial for a Rare Mitochondrial Disease 🏥
-
-BPGbio announced it has reached agreement with the FDA on a trial design and plans to launch a single randomized controlled trial for a rare hereditary mitochondrial disease in the first half of 2027, targeting 30 patients. Given how few people have mitochondrial disease, 30 patients may already constitute a full registration-grade study for this indication. The program is still in the pre-trial phase with no efficacy data yet. [Longevity.Technology's report](https://longevity.technology/news/bpgbio-gets-fda-alignment-on-30-patient-trial/) covers the trial background and the rationale behind the sample size.
-
-[![Source image: BPGbio gets FDA alignment on 30-patient trial](https://longevity.technology/wp-content/uploads/2026/12/bpgbio-gets-fda-alignment-on-30-patient-trial-revised-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/bpgbio-gets-fda-alignment-on-30-patient-trial/)
-
----
-
-## **⚡ Product & Feature Updates**
-
-### UF Health Partners with Isaac Health to Give Memory Disorder Patients Fast Access to Virtual Specialist Care
-
-UF Health (University of Florida Health System) and Isaac Health have announced a partnership where patients referred by UF physicians with suspected memory disorders can typically see a dementia specialist within weeks, with ongoing follow-up via telemedicine. 🤝 This directly tackles the real-world problem of multi-month wait times for dementia first visits outside major US cities. The service currently targets Florida patients, and whether virtual consultations can fully substitute for in-person neurological evaluation still warrants monitoring. [Longevity.Technology's report](https://longevity.technology/news/uf-health-sends-memory-patients-to-a-virtual-clinic/) covers the partnership model.
-
-[![Source image: UF Health sends memory patients to a virtual clinic](https://longevity.technology/wp-content/uploads/2026/12/uf-health-sends-memory-patients-to-a-virtual-clinic-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/uf-health-sends-memory-patients-to-a-virtual-clinic/)
+[![Source image: Faster physical development in childhood linked to faster aging in midlife](https://www.news-medical.net/images/tags/TagImage-3347-458389964760995353448-620x480.jpg)](https://www.news-medical.net/news/20261216/Faster-physical-development-in-childhood-linked-to-faster-aging-in-midlife.aspx)
 
 ---
 
 ## **🧪 Frontier Research**
 
-### AWARE: An Adaptive Weighted Ensemble Approach for Predicting Immune Cell Proportions from DNA Methylation
+### A Diffusion Model Framework Unifying Single-Cell Perturbation Prediction and Molecular Toxicity Optimization
 
-AWARE is a machine learning framework for predicting biological indicators from DNA methylation data. 🔬 DNA methylation is a chemical modification that doesn't alter gene sequences but affects how active genes are — it's commonly used to estimate biological age or infer tissue state. AWARE's core idea is to ensemble the predictions from the same model at different training stages, with weights chosen automatically via leave-one-out cross-validation. In experiments predicting the proportions of B cells and CD4 T cells (two types of immune cells) in blood, AWARE outperformed single models. This is a methodology paper — whether the actual prediction accuracy is sufficient for clinical applications still needs independent validation. See the [paper abstract on papers.cool](https://papers.cool/arxiv/2612.22799).
+[This preprint](https://papers.cool/arxiv/2612.24153) proposes that any exponentially tilted diffusion model trained on a joint distribution is equivalent to solving an optimal transport problem with data-coupled regularization. Optimal transport is a mathematical tool for measuring the "transport distance" between two probability distributions, commonly used to model cell state transitions or molecular structure optimization. The authors applied this framework to three biological tasks: mapping toxic molecules to low-activity ones, predicting single-cell responses to drug perturbations, and transition path sampling in molecular dynamics — achieving near-state-of-the-art performance on all three while avoiding the complex iterative training of traditional methods. These results are from a preprint and haven't been peer-reviewed; real-world drug development applications still need independent validation. 🔭
 
----
+### Menopause Symptoms Affect Mental Health in Over 60% of Older Women
 
-## **⌘ Top Open Source Projects**
-
-### stevanjokic/rws-ppg-datasets-vascular: A Million-Scale Smartphone PPG Vascular Dataset
-
-This repository provides two large-scale PPG (photoplethysmography) datasets collected with smartphone cameras, sourced from over one million real-world recordings captured outside lab conditions. 📱 PPG works by detecting changes in light reflected from blood vessels beneath the skin as the heart beats — it's the same technology used in phones and wearables. The datasets are designed to support vascular morphology classification and vascular biological age regression research, meaning they aim to let you estimate how "aged" someone's vasculature is from pulse wave characteristics. This is a good fit for researchers working on aging biomarkers, cardiovascular health, or wearable signal processing. The repository was last active on December 15, 2026 — check the [GitHub repo](https://github.com/stevanjokic/rws-ppg-datasets-vascular) for license details and data access terms.
-
----
-
-### recAMPLIFY Protein Model Feature Analysis: A Looped Architecture Means One Interpreter Covers Every Iteration
-
-This interpretability study on looped transformers found that the protein language model recAMPLIFY and the text model Ouro share a single feature space across all iteration rounds. 🔄 That means you only need to train one sparse autoencoder (a tool for decomposing a model's internal activations into human-understandable features) to cover the entire model, rather than training a separate one per layer as you would with a standard transformer. The study also found that deleting a feature during one iteration causes the next round to largely restore it — about 86% of deleted features in recAMPLIFY get written back — meaning you have to intervene across all iteration rounds simultaneously to effectively remove a concept. The experiments also demonstrated potential for predicting Swiss-Prot protein annotations using a small number of features. This is foundational research on model mechanisms. See the [paper abstract on papers.cool](https://papers.cool/arxiv/2612.21288) — code repository details are pending verification.
+According to [News-Medical's report](https://www.news-medical.net/news/20261215/Menopause-symptoms-affect-mental-health-in-6025-of-older-women.aspx), a study of older women found that over 60% of participants reported that menopause symptoms affected their mental health. Specific study design, sample size, and measurement methods are pending verification from the original paper. This is a descriptive study and cannot establish a causal relationship between symptom severity and mental health outcomes. 💙
 
 ---
 
 ## **❓ Related Questions**
 
-### Does GutAge's "Gut Age" Gap Mean My Intestine Is Aging Faster?
+### Does elevated TMAO or GDCA mean my brain is aging?
 
-Not directly. 🤔 GutAge produces a statistical image-based estimate — scoring higher than your peers is a risk-association signal, not a diagnosis. The 14–15% risk difference in the paper comes from an exploratory retrospective cohort, and a single individual's score gap can't be read as "confirmed accelerated aging." The tool hasn't entered clinical validation yet, and whether it can be used to adjust personal screening schedules still requires prospective research. The [paper abstract](https://papers.cool/arxiv/2612.21782) spells out the exploratory nature of the study design.
+Not necessarily. This study injected these two metabolites into young male mice and observed gene expression changes two hours later — it's an animal experiment. The observation that TMAO and GDCA rise with age in human blood is a correlational finding; there's no evidence that elevated blood test values mean an individual's brain has already undergone the corresponding gene expression changes or cognitive damage. You can check the specific experimental design and limitations in [Lifespan.io's original article](https://lifespan.io/a-gut-microbial-metabolite-alters-rna-splicing-in-the-brain/). 🧠
