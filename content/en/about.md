@@ -4,40 +4,40 @@ type: about
 sidebar:
   exclude: true
 ---
-## 🏠 About AI Longevity Daily
+## 🏠 About the AI Longevity Daily Report
 
-> **Your daily feed for AI + Longevity / Life Extension / Aging Research**
+> **Your daily news digest on AI + Longevity / Life Extension / Aging Research**
 
-AI Longevity Daily is a newsletter platform focused on the intersection of AI and longevity / life extension / aging / biological age / rejuvenation. It's built to help investors, product managers, founders, and students stay on top of what's happening in this niche without drowning in noise.
+AI Longevity Daily Report is a daily news platform focused on the intersection of AI with longevity, life extension, aging, biological age, and rejuvenation. It helps investors, product managers, entrepreneurs, and students stay ahead of the latest developments in this niche field — fast.
 
-### 🎯 What We're About
+### 🎯 Our Positioning
 
-- **Topic**: AI Longevity Science, covering longevity, life extension, aging, biological age, and rejuvenation
-- **Audience**: Investors, product managers, founders, and students interested in AI + longevity / aging research
-- **Vibe**: Professional but approachable — like a knowledgeable friend keeping you in the loop
+- **Focus**: AI + longevity, covering aging, life extension, biological age, and rejuvenation
+- **Audience**: investors, product managers, entrepreneurs, and students interested in AI + aging research
+- **Style**: professional but approachable, like a knowledgeable friend sharing what's happening in the industry
 
-### ⭐ What We Cover
+### ⭐ Our Content
 
-Every day, AI Longevity Daily automatically aggregates the latest developments across the field: 🔍
+We automatically aggregate the latest news in AI longevity research every day:
 
 #### 🧬 Core Coverage Areas
 
-- **🧬 Longevity Research**: Healthspan, lifespan extension, longevity biology
-- **🕰️ Aging Mechanisms**: Cellular senescence, mitochondria, autophagy, telomeres, epigenetic clocks
-- **💊 Life Extension Interventions**: Anti-aging drugs, senolytic therapies, biological age intervention, rejuvenation strategies
-- **🤖 AI-Driven Drug Discovery for Longevity**: Drug screening, molecular generation, target prediction, platform models
-- **📊 Biological Age & Biomarkers**: Biological age clocks, age-related biomarkers, aging assessment
-- **🔬 Tools & Platforms**: Data platforms, models, and open-source tools serving longevity / aging research
+- **🧬 Longevity research**: healthspan, lifespan extension, the biology of longevity
+- **🕰️ Aging mechanisms**: cellular senescence, mitochondria, autophagy, telomeres, epigenetic clocks
+- **💊 Anti-aging interventions**: lifespan-extending drugs, senolytics, biological age interventions, rejuvenation strategies
+- **🤖 AI-driven drug discovery**: drug screening, molecule generation, target prediction, platform models
+- **📊 Biological age & biomarkers**: biological age clocks, age-related biomarkers, aging assessments
+- **🔬 Related tools & platforms**: data platforms, models, and open-source tools built for longevity and aging research
 
-#### 📡 Content Sources
+#### 📡 Where the News Comes From
 
-- 🔥 Industry news and hot topics
+- 🔥 Hot industry news
 - 📦 Open-source project discoveries
 - 📄 Cutting-edge academic papers
-- 💬 Expert opinions and commentary
-- 🚀 Product and feature updates
+- 💬 Expert insights and opinions
+- 🚀 Product feature updates
 
-All content is automatically fetched, generated, and published by **CloudFlare Workers + AI**, keeping things timely and comprehensive.
+Everything is automatically fetched, generated, and published by **CloudFlare Workers + AI**, so you get it fresh, fast, and in full.
 
 ### 🔗 Get in Touch
 
@@ -47,4 +47,4 @@ All content is automatically fetched, generated, and published by **CloudFlare W
 
 ---
 
-**AI Longevity Daily — your fastest way to stay sharp on the latest in AI + longevity / life extension / aging research. 🧬✨**
+**AI Longevity Daily Report — the fastest way to keep up with the latest progress in AI + longevity / aging research** 🧬✨
