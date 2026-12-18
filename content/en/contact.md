@@ -4,49 +4,49 @@ type: page
 sidebar:
   exclude: true
 ---
-# Contact Us at Aiwo'la
+# Contact Aivora
 
-Thanks for stopping by the Aiwo'la AI Daily! We'd love to hear your thoughts and suggestions.
+Thanks for checking out the Aivora AI Daily! We’d love to hear your thoughts and feedback.  
 
-If you have any questions, partnership ideas, or need support with AI tool accounts, reach out to us through the channels below.
-
----
-
-## 📬 Ways to Reach Us
-
-### Customer Service WeChat
-
-**WeChat ID: aiwoola**
-
-Scan the QR code or search to add our customer service team and get:
-- 🛒 AI tool account purchase inquiries
-- 💡 Tech support for usage issues
-- 🤝 Business cooperation discussions
-- 📰 Content submissions and suggestions
-
-### Email
-
-**Email: [support@aivora.cn](mailto:support@aivora.cn)**
-
-Best for:
-- Detailed technical questions
-- Business partnership proposals
-- Bulk purchase inquiries
-
-### Official Website
-
-**[https://aivora.cn](https://aivora.cn)**
-
-Visit our official site to check out:
-- Latest account package pricing
-- Terms of service and guarantees
-- User guides
+If you have questions, partnership inquiries, or need support with AI tool accounts, reach out using the channels below.  
 
 ---
 
-## ⏰ Service Hours
+## 📬 How to Reach Us  
 
-- **Customer service online hours**: 9:00 AM - 11:00 PM daily (GMT+8)
-- **Email response time**: Within 24 hours
+### WeChat Support  
 
-We promise fast responses and genuine care for every user! 💪
+**WeChat ID: aiwoola**  
+
+Scan the QR code or search to add our support rep and get help with:  
+- 🛒 Purchasing AI tool accounts  
+- 💡 Technical troubleshooting and usage guidance  
+- 🤝 Business partnership discussions  
+- 📰 Content submissions and suggestions  
+
+### Email Us  
+
+**Email: [support@aivora.cn](mailto:support@aivora.cn)**  
+
+Ideal for:  
+- Detailed technical questions  
+- Partnership proposals  
+- Bulk purchase inquiries  
+
+### Official Website  
+
+**[https://aivora.cn](https://aivora.cn)**  
+
+Visit our site to learn:  
+- Current account package pricing  
+- Terms of service and guarantees  
+- Step-by-step user guides  
+
+---
+
+## ⏰ Service Hours  
+
+- **WeChat support availability**: 9:00 – 23:00 (GMT+8) daily  
+- **Email response time**: Within 24 hours  
+
+We’re committed to fast, thoughtful responses for every user! 🚀
