@@ -4,49 +4,49 @@ type: page
 sidebar:
   exclude: true
 ---
-# Contact Us at AIWoola 📧  
+# Contact Aivora
 
-Thanks for visiting the AIWoola AI Newsletter — we truly value your feedback and suggestions!  
+Thanks for stopping by the Aivora AI Daily! We'd love to hear your thoughts and feedback.
 
-Got questions, partnership ideas, or need support for AI tool accounts? Reach out using the methods below.  
-
----
-
-## 📬 Contact Channels  
-
-### WeChat Customer Service  
-
-**WeChat ID: aiwoola**  
-
-Scan or search to add our客服 (customer service), and enjoy:  
-- 🛒 Consultation for AI tool account purchases  
-- 💡 Technical support for usage issues  
-- 🤝 Business collaboration discussions  
-- 📰 Content submissions and feedback  
-
-### Email  
-
-**Email: [support@aivora.cn](mailto:support@aivora.cn)**  
-
-Ideal for:  
-- Detailed technical inquiries  
-- Business partnership proposals  
-- Bulk purchase inquiries  
-
-### Official Website  
-
-**[https://aivora.cn](https://aivora.cn)**  
-
-Check out the site for:  
-- Latest account package pricing  
-- Service terms and guarantees  
-- User guides and tutorials  
+Got questions, partnership ideas, or need help with AI tool accounts? Hit us up through any of the channels below.
 
 ---
 
-## ⏰ Service Hours  
+## 📬 Contact Us
 
-- **WeChat support hours**: 9:00 AM – 11:00 PM daily (GMT+8)  
-- **Email response time**: Within 24 hours  
+### WeChat Customer Service
 
-We’re committed to fast, thoughtful support — every user matters!
+**WeChat ID: aiwoola**
+
+Scan the QR code or search our ID to reach us for:
+- 🛒 AI tool account purchase inquiries
+- 💡 Technical support for usage questions
+- 🤝 Business partnership discussions
+- 📰 Content submissions and suggestions
+
+### Email
+
+**Email: [support@aivora.cn](mailto:support@aivora.cn)**
+
+Best for:
+- Detailed technical questions
+- Business partnership proposals
+- Bulk purchase inquiries
+
+### Official Website
+
+**[https://aivora.cn](https://aivora.cn)**
+
+Visit the site to check out:
+- Latest account plan pricing
+- Terms of service and guarantees
+- User guides
+
+---
+
+## ⏰ Support Hours
+
+- **Live customer service**: Daily 9:00 AM - 11:00 PM (GMT+8)
+- **Email response time**: Within 24 hours
+
+We're committed to fast responses and genuinely care about every user we work with! 💪
