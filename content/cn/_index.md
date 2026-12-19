@@ -1,9 +1,9 @@
 ---
 linkTitle: AI生命延续学日报
-title: 'AI生命延续学日报 2026/12/17'
+title: 'AI生命延续学日报 2026/12/19'
 breadcrumbs: false
-next: /2026-12/2026-12-17
-description: '2026-12-17 AI生命延续学日报：1. 抑郁症与大脑加速老化关联：平均多出两年“脑龄”；2. 重度认知障碍者中，女性比男性更易进展为痴呆；3. 加拿大神经系统疾病负担持续上升，占全因死亡约六分之一。聚焦来源、证据阶段和实际应用距离。'
+next: /2026-12/2026-12-19
+description: '2026-12-19 AI生命延续学日报：老年学家 Richard Miller 点名七个衰老研究的思维误区；阻断脑内炎症信号，小鼠阿尔茨海默症状得到改善；水母的"逆发育"能给哺乳动物抗衰带来启示吗。聚焦来源、证据阶段和实际应用距离。'
 cascade:
   type: docs
 ---
@@ -11,76 +11,83 @@ cascade:
 ## **今日摘要**
 
 ```
-重度抑郁症患者脑龄平均比无抑郁者多出约两年
-女性轻度认知障碍者比男性更易表现出阿尔茨海默病早期风险特征
-脑龄差值反映群体平均差异，尚不能用于个体健康预测
+资深衰老科学家发文质疑表观遗传时钟的可靠性，认为其读数易受短期应激干扰。
+小鼠研究显示，阻断脑内一条炎症信号通路可改善阿尔茨海默样记忆缺陷并减少斑块。
+这些改善均来自动物实验，能否对人体产生同样效果尚需临床验证。
 ```
 
-## **🔥 今日焦点 TOP 6**
+## **🔥 今日焦点 TOP 8**
 
-### 1. **1. 抑郁症与大脑加速老化关联：平均多出两年“脑龄”**
+### 1. 老年学家 Richard Miller 点名七个衰老研究的思维误区
 
-据 [GEN 的报道](https://www.news-medical.net/news/20261216/Major-depression-associated-with-a-two-year-increase-in-brain-age.aspx)，一项发表于《生物精神病学》的研究发现，患有重度抑郁症（MDD）的成年人，其“校正脑龄差值”（cBAG）比无抑郁史者高出约两年。脑龄差值是通过机器学习模型比较实际脑结构与同龄人平均模板得出的估算指标，正值代表大脑看起来比实际年龄更老。该研究基于群体数据，反映的是组间平均差异；对个人而言，单次脑龄差值尚不能用于诊断或预测个体健康风险。
+资深衰老科学家 Richard Miller 在《EMBO 期刊》发表[单作者论文](https://lifespan.io/richard-miller-has-seven-problems-with-geroscience/)，直接批评当前衰老研究领域七项核心预设。其中最具争议的一点是：表观遗传时钟（一种通过 DNA 化学修饰估算生物年龄的工具）可能并不可靠——他援引一项研究指出，怀孕、髋骨骨折手术和重症新冠都会让时钟读数大幅波动，分娩后又自动"倒拨"，这让他质疑时钟测量的究竟是衰老速度还是短期应激。他还提出用"衰老速率指标"（ARIs，即追踪衰老快慢的指标）取代当前生物年龄评分，并认为把健康寿命与寿命对立起来是个误导性框架，小鼠实验中延长寿命的干预往往同步推迟疾病发生。另一位衰老科学家 João Pedro de Magalhães 对论文整体持认同态度，但不认为"多因致衰"是当前领域的主流误解。论文观点基于既有研究的批判性解读，尚不代表领域共识。
 
-### 2. **2. 重度认知障碍者中，女性比男性更易进展为痴呆**
-
-[News-Medical 报道](https://www.news-medical.net/news/20261216/Cognitive-tests-reveal-sex-differences-in-Alzheimers-risk-among-people-with-MCI.aspx)了一项关于轻度认知障碍（MCI）人群的研究。MCI 指记忆、语言等认知能力下降超出正常老化，但尚不影响日常生活独立性。该研究通过认知测试发现，女性 MCI 患者相比男性更易表现出阿尔茨海默病的早期风险特征，提示性别可能影响疾病进展路径。研究未说明具体样本量与跟踪时长，尚不能确定男女风险差异的大小与机制。
-
-### 3. **3. 加拿大神经系统疾病负担持续上升，占全因死亡约六分之一**
-
-一项由不列颠哥伦比亚大学（UBC）医学团队主导的研究指出，神经系统疾病如今占加拿大总死亡人数的约六分之一，且过去三十年对民众健康的影响显著加重。据 [News-Medical 报道](https://www.news-medical.net/news/20261216/Study-highlights-a-large-and-growing-burden-of-neurological-disease-in-Canada.aspx)，该结论基于全国流行病学数据汇总，反映的是整体趋势，不指向具体病因或可干预环节。
-
-### 4. **4. 美国南部出生者痴呆风险更高，研究推测与幼年肠道菌群相关**
-
-[News-Medical 报道](https://www.news-medical.net/news/20261216/Dementia-is-more-common-among-Americans-born-in-the-South-Could-the-gut-hold-clues.aspx)指出，多项观察数据显示，出生于美国南部的居民成年后患痴呆的比例更高。研究团队提出一种假说：早期生活阶段的肠道菌群构成差异，可能通过“肠—脑轴”长期影响神经健康。但目前此联系仅属间接证据，作者呼吁开展长期追踪研究来验证该猜想。
-
-[![来源配图：Dementia is more common among Americans born in the South. Could the gut hold clues?](https://www.news-medical.net/images/news/ImageForNews_854543_17974614039718477.jpg)](https://www.news-medical.net/news/20261216/Dementia-is-more-common-among-Americans-born-in-the-South-Could-the-gut-hold-clues.aspx)### 5. **5. 生物科技公司 Cellino 发布自动制备个体化干细胞平台 Nebula**
-据 [Longevity.Technology 报道](https://longevity.technology/news/cellino-unveils-nebula-to-automate-patient-specific-stem-cells/)，Cellino 公司于 12 月 9 日通过社交媒体发布其新平台 Nebula。该平台整合 AI 与激光技术，目标是将传统需数月、依赖人工操作的干细胞制备流程，转变为标准化、可重复的自动化生产。截至报道时，其创始人在社交平台 X 上发布的 42 秒演示视频浏览量已超 150 万。该技术尚处早期演示阶段，未说明是否已通过安全性验证或进入人体试验。
-
-[![来源配图：Cellino unveils Nebula to automate patient-specific stem cells](https://longevity.technology/wp-content/uploads/2026/12/cellino-unveils-nebula-to-automate-patient-specific-stem-cells-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/cellino-unveils-nebula-to-automate-patient-specific-stem-cells/)### 6. **6. Biolexis 首例 GLP-1 口服药剂进入 12 周临床试验**
-[Longevity.Technology 报道](https://longevity.technology/news/biolexis-once-daily-glp-1-pill-takes-its-first-real-test/)称，Biolexis Therapeutics 已对首批患者给药，启动其口服 GLP-1 类似物 BLX-7006 的 12 周试验。GLP-1 是一种能抑制食欲、改善血糖的肠激素，现有注射类药物因肠胃副作用（如恶心、腹泻）导致部分患者无法坚持。若口服药能提高耐受性，将有助于延长用药时间。该试验为早期阶段，尚未报告疗效或安全性数据。
-
-[![来源配图：Biolexis’ once-daily GLP-1 pill takes its first real test](https://longevity.technology/wp-content/uploads/2026/12/biolexis-once-daily-glp-1-pill-takes-its-first-real-test-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/biolexis-once-daily-glp-1-pill-takes-its-first-real-test/)### 7. **7. AI 模型整合多组学数据，对 MCI 分型诊断准确率达 89%**
-一篇预印本论文提出名为“亚组特异可解释多模态 AI”的框架，用于早期识别阿尔茨海默病相关的轻度认知障碍（MCI）。据 [ papers.cool 索引](https://papers.cool/arxiv/2612.25772)，该模型在 6000 份样本上测试：仅用临床与影像数据准确率约 74%；加入基因表达与蛋白质组数据后分别提升至 83% 和 87%；整合认知评估后最高达 89%。研究还发现，模型在携带 APOE4 风险基因且海马体体积正常者中表现最佳（达 92%），而在风险与生物标志物不匹配的亚组中准确率仅约 40%。该研究强调多组学与人群分层对提升诊断精度的重要性，但结果来自回顾性数据，尚未验证于独立临床队列。
-
-### 5. **9. 神经MDD项目识别出可跨队列重复的抑郁脑电特征**
-
-一篇预印本论文介绍 NeuroMDD 项目，旨在发现重度抑郁障碍（MDD）的脑电图（EEG）生物标志物。据 [ papers.cool 索引](https://papers.cool/arxiv/2612.26612)，研究团队在多个队列中验证 frontal beta 功率变化：在 56 名独立受试者（29 名 MDD 患者）中，Fp1 与 Fp2 电极位点的关联方向一致，并在多重校正后仍具统计显著性。然而，基于全部 58 项 EEG 特征的个体分类模型仅达 58.2% 平衡准确率（p=0.0949），未通过显著性检验，说明群体关联不等于可直接用于个人诊断。
-
-### 6. **10. OCT 到 OCTA 图像转换新方法提升血管保留精度**
-
-一篇预印本论文提出 SNAP-BBDM 方法，用于从结构 OCT 图像推断无创、高分辨率的 OCTA 血管影像。据 [ papers.cool 索引](https://papers.cool/arxiv/2612.25921)，相比过去需将长方形图像裁为正方形导致细节损失的做法，该方法通过检测视网膜表面来精准切取解剖信息完整的正方形区域，避免了变形与降采样。在 50 名受试者测试中，其毛细血管与大血管 Dice 系数分别提升 18% 和 25%，血管密度误差降低 43%。该研究为影像生成提供技术改进，但生成结果仍需与真实 OCTA 对比验证临床可用性。
+![Richard Miller Has Seven Problems With Geroscience](https://lifespan.io/wp-content/uploads/2026/12/DNA-262x187.png)
 
 ---
 
-## **⚡ 产品与功能更新**
+### 2. 阻断脑内炎症信号，小鼠阿尔茨海默症状得到改善
 
-### **AEON Clinic 在迪拜展示 AI 体测与低氧呼吸方案**
+发表在 Nature 的一项[研究](https://lifespan.io/blocking-inflammation-improves-amyloid-clearance-in-mice/)发现，大脑免疫细胞小胶质细胞中一条名为 cGAS-STING 的炎症通路——它本是感知入侵病毒和细菌的防御机制——随衰老和阿尔茨海默病进展而异常激活，会削弱小胶质细胞清除淀粉样斑块的能力。研究团队对携带五种家族性阿尔茨海默基因突变的小鼠，在已出现斑块和记忆缺陷后（13—14 月龄）开始注射 STING 抑制剂，至 17—18 月龄时，小鼠物体位置记忆改善，斑块面积和体积均下降。研究还在人类阿尔茨海默患者死后脑组织的小胶质细胞中发现了相同的分子变化模式，并在人类干细胞来源的小胶质细胞中确认了该通路的作用。目前所有干预均在动物模型和细胞实验阶段，能否在人体获得相同疗效尚需临床验证。
 
-据 [Longevity.Technology 报道](https://longevity.technology/news/dubai-wants-to-scan-your-skin-then-train-your-cells/)，在 2026 年 LIVX 展会上，AEON Clinic 展示了一套综合流程：先用 AI 分析面部特征、再扫描全身形态，数小时内返回结果；随后提供低氧呼吸训练，旨在模拟高原环境刺激生理适应。这些方案属于健康干预概念展示，未说明是否已开展随机对照试验验证其对延寿或健康寿命的实际效果。
+![Blocking Inflammation Improves Amyloid Clearance in Mice](https://lifespan.io/wp-content/uploads/2026/12/Microglia-262x187.png)
 
 ---
 
-## **◎ 行业变化与个人影响**
+### 3. 水母的"逆发育"能给哺乳动物抗衰带来启示吗
 
-### **AI 辅助医学文献挖掘引入偏差修正方法**
+根据 [Fight Aging! 的报道](https://www.fightaging.org/archives/2026/12/can-the-reverse-development-of-jellyfish-shed-any-light-on-rejuvenation/)，一项关于不死水母 *Turritopsis dohrnii* 的开放获取研究，对其"逆向发育"过程进行了基因组、表观基因组和转录组的系统分析。这种水母在压力或衰老条件下能将成体（水母型）退回到早期的无性繁殖阶段，从而实现某种形式的功能性"长生"。研究者用单核转录组技术发现，这一过程依赖体细胞的转分化（细胞不经过中间干细胞状态直接转变为另一类细胞），并找到了 RAS 信号通路和组蛋白去乙酰化修饰的关键作用，这些机制在哺乳动物中也存在。研究者认为这为探索部分表观遗传重编程（即通过改变基因调控状态而非改变 DNA 序列来让细胞"重置"）提供了线索，但从水母生化机制转化为哺乳动物疗法的路径目前尚不明确，这项工作是初步探索。
 
-一篇预印本论文提出“预测赋能语料挖掘”（PPI）流程，用于提升罕见病报告的自动计数准确性。据 [ papers.cool 索引](https://papers.cool/arxiv/2612.27149)，该方法仅需约 100 份专家标注报告即可校正大模型（LLM）的系统性分类偏差，使 95% 置信区间实际覆盖率达 91%–96%，且平均比纯专家标注更窄（减少 15%–21%）。该技术可帮助医学研究者更可靠地从自由文本中统计罕见事件（如药物不良反应），但依赖高质量小样本校准，无法完全替代人工审核。
+---
+
+### 4. 新型阿尔茨海默候选药物在小鼠中恢复学习和记忆
+
+据 [Medical Xpress 报道](https://medicalxpress.com/news/2026-12-drug-experimental-alzheimer-treatment-brain.html)，一项以小鼠阿尔茨海默模型为对象的研究测试了一种新设计的候选药物，核心思路是针对 tau 蛋白——阿尔茨海默病中 tau 蛋白发生异常后会破坏脑细胞内部骨架结构。给药小鼠在学习和记忆测试中恢复至与健康小鼠相当的水平。原文具体样本量、给药方案及详细数据待核查，目前研究仍在动物阶段，还不能说明对人体是否有效。
+
+---
+
+### 5. 每周做一次饭或与较低痴呆风险相关
+
+据 [Science Daily 报道](https://www.sciencedaily.com/releases/2026/12/261209060303.htm)，一项观察性研究发现，每周至少自己做一次家常饭的人，痴呆风险约低 25%；在原本厨艺较差的老年人中，这一关联差距达到 67%。研究者认为烹饪涉及的计划、操作和感官刺激可能对大脑有益，但这属于相关性研究，不能排除身体健康状况本身影响了是否能做饭，因此尚不能确认烹饪直接预防痴呆。具体队列规模和研究设计详见[原始摘要](https://www.sciencedaily.com/releases/2026/12/261209060303.htm)。
+
+[![来源配图：This simple weekly habit is linked to up to 67% lower dementia risk](https://www.sciencedaily.com/images/1920/happy-senior-couple-in-kitchen-cooking-healthy.webp)](https://www.sciencedaily.com/releases/2026/12/261209060303.htm)
+
+---
+
+### 6. 绝经后女性部分脑区灰质体积反而更大
+
+据 [Medical Xpress 报道](https://medicalxpress.com/news/2026-12-postmenopausal-brain.html)，包括 George Mason 大学 Stefanos Tyrovolas 在内的研究团队在《Brain Structure and Function》发表研究，发现绝经后女性在部分与记忆和情绪相关的脑区存在更多灰质（大脑处理信息的神经组织），大脑皮层厚度也在局部区域更厚。这一结果与"绝经后大脑普遍萎缩"的通常预期相反。原文具体样本和分析细节待核查，目前结果为观察性关联，不能说明这些结构差异直接带来认知保护。
+
+---
+
+### 7. 糖分与胶原蛋白的衰老化学
+
+据 [Medical Xpress 报道](https://medicalxpress.com/news/2026-12-sugar-collagen-chemistry-aging.html)，一篇文章探讨了血液中循环糖分如何影响胶原蛋白（皮肤和关节中的结构蛋白）的功能，涉及糖化反应对衰老过程的化学影响。原文具体研究设计、样本和数据结果待核查，目前只能报告该报道涵盖糖分与胶原蛋白衰老化学这一研究方向。
+
+---
+
+### 8. 中佛罗里达大学将在 CES 2027 展示 AI 健康老龄化项目
+
+据 [Google News 转载的机构公告](https://news.google.com/rss/articles/CBMipwFBVV95cUxOLXFud3R4YmxCRGtPXzk1X2x4aGEtRDlFWVRMZmZFUTE3M3d5cmQ2eUc5Vm9HeFJ3OGFGcTJmQi1IQlhsTk5hdlRwRzNmTWdvQk5lRXQxMkZUTlZaeGJSU1hkejRWeldhSWNNenZBelNWLXEwUE1PMEhraFZYZVZWUHVKSEhFQldiV1RRVUk2V0g4bUpTQk1XZFpDLWhPendNVWtId0lYdw?oc=5)，中佛罗里达大学（UCF）将在 2027 年消费电子展（CES）上展示 AI 与健康老龄化相关项目。展示内容和具体研究方向来自二手报道，详细项目信息待核查。
 
 ---
 
 ## **⌘ 开源 TOP 项目**
 
-### **gangchen/epiage-skill：离线运行的 24 种表观遗传时钟工具**
+### PKUDigitalHealth/PPG-age：用手腕光学信号估算心血管生物年龄
 
-据 [GitHub 仓库](https://github.com/gangchen/epiage-skill)，该项目将 24 种已发表的表观遗传衰老时钟（如 GrimAge V1/V2、Horvath、DNAmTL 等）封装为独立 Python 工具，依赖仅为 pandas 与 numpy，无需联网即可运行。表观遗传时钟通过分析 DNA 甲基化位点推算生物年龄，与实际年龄的偏差可能反映衰老速率。使用者若有甲基化芯片数据，可加载后快速获得各模型估算值；但生物年龄差值目前仅作为群体研究指标，尚不能直接用于个人健康评估。
-
-### **katherineek/developing_digital_biomarkers：数字生物标志物研究项目**
-
-据 [GitHub 仓库](https://github.com/katherineek/developing_digital_biomarkers)，该项目尚处早期，仅 1 颗星，最近活跃于 2026 年 12 月 16 日。从目录结构看，其目标应为探索脑电、眼动或可穿戴传感器信号中的可重复生物标志物，但无 README 说明使用方法或已验证结果。目前仅可视为早期研究素材库，尚无法评估其实用性与可靠性。
+这个来自北京大学的[开源项目](https://github.com/PKUDigitalHealth/PPG-age)，将 AI 模型应用于光体积脉搏波（PPG，即可穿戴设备用光学传感器记录的脉搏波形信号）来估算一个人的"心血管生物年龄"，论文已于 2025 年发表在 *Communications Medicine*。生物年龄是相对于实际年龄、反映生理状态的一种估算指标，PPG 信号采集成本低，适合整合进可穿戴设备。仓库提供了代码和论文链接，可在 [GitHub](https://github.com/PKUDigitalHealth/PPG-age) 上查看具体模型实现和数据要求。需注意，PPG 波形特征与心血管状态存在关联，但估算出的生物年龄是统计模型的输出，不能替代临床心血管检查或血液指标检测。
 
 ---
 
-## **😄 AI趣闻**
+### latypovt/pedsBrainAge：儿童脑年龄估算模型
 
-无合格素材。
+这个[GitHub 仓库](https://github.com/latypovt/pedsBrainAge)针对儿童群体构建了脑年龄估算模型。脑年龄是通过大脑影像数据预测一个人的神经发育状态、并与实际年龄进行比较的统计指标，在成人衰老研究中已有较多应用，儿童端的模型相对少见。仓库目前 Stars 数为 1，最近活跃于 2026 年 12 月 18 日，许可证和具体使用条件需在仓库内核查，输入未提供训练数据来源和验证结果的详细信息。
+
+---
+
+## **❓ 相关问题**
+
+### 表观遗传时钟测出来的"生物年龄"可以直接用来评估个人健康吗？
+
+不能直接这样解读。Richard Miller 在[发表于 EMBO 期刊的论文](https://lifespan.io/richard-miller-has-seven-problems-with-geroscience/)中指出，同一个时钟在怀孕、骨折手术和重症感染等短期应激下都会出现读数大幅波动，分娩后又自动"恢复"，说明时钟容易被非衰老因素干扰。单次测量的读数与实际年龄的差值，只是统计模型的估算输出，不能据此判断个人大脑或身体是否已加速老化，也不能作为用药或干预的依据。
