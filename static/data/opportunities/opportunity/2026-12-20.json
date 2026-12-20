@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-12-20",
+  "report_section": "opportunity",
+  "source_page": "/opportunity/2026-12/2026-12-20/",
+  "extraction_note": "机器提取不等于科学或商业核验；所有主推需继续查一手来源与真实需求。",
+  "extraction_status": "candidates_extracted",
+  "opportunities": [
+    {
+      "schema_version": 1,
+      "opportunity_id": "opp_fac766b8d8388b22",
+      "report_date": "2026-12-20",
+      "report_section": "opportunity",
+      "title": "表观遗传时钟开源工具导航与对比表",
+      "source_urls": [
+        "https://github.com/HigginsChenLab/methylCIPHERv2",
+        "https://github.com/IBAR-ROGEN/Aging"
+      ],
+      "source_verified": false,
+      "state": "needs_repository_check",
+      "state_reason": "已提取仓库链接；尚未核验许可证、数据和可运行性",
+      "target_user": "入门老化时钟的学习型健康内容创作者、做生物信息或科研工具的开发者、接科研外包的小团队",
+      "demand_claim": "反复遇到\"哪个时钟工具能跑、输入什么数据、许可证能不能商用\"的检索成本。付费意愿是假设,待验证",
+      "demand_verified": false,
+      "deliverable_hint": "工具导航页(收录项目链接、语言、数据入口、许可证状态)、DNA 甲基化时钟开源工具对比表、项目复盘短文",
+      "suggested_route": "open_source_adaptation",
+      "risk_flags": [
+        "commercial_hypothesis"
+      ],
+      "hypotheses": {
+        "success_metric": "7 天内导航页收藏或转发达到平时的 2 倍,或收到至少 1 条\"能不能讲讲怎么跑\"的私信。若超过阈值,考虑做\"时钟工具跑通记录\"资料包",
+        "stop_condition": "7 天内零收藏、零问询,停在免费盘点层,不投入做教程或陪跑",
+        "upgrade_path": "免费导航页 → 低价\"时钟工具跑通记录\"资料包 → 面向开发者的陪跑或数据整理服务"
+      },
+      "repository_metadata": null
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "opp_fac766b8d8388b22:inspect_repository",
+      "opportunity_id": "opp_fac766b8d8388b22",
+      "kind": "inspect_repository",
+      "status": "pending_automation",
+      "description_zh": "自动核查仓库许可证、数据入口、依赖、维护状态和试跑条件",
+      "depends_on": []
+    },
+    {
+      "task_id": "opp_fac766b8d8388b22:validate_demand",
+      "opportunity_id": "opp_fac766b8d8388b22",
+      "kind": "validate_demand",
+      "status": "pending_automation",
+      "description_zh": "自动整理真实用户问题与替代方案；缺少行为数据时保持需求未验证",
+      "depends_on": []
+    }
+  ]
+}
