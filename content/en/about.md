@@ -6,19 +6,19 @@ sidebar:
 ---
 ## 🏠 About AI Longevity Daily
 
-> **Your daily hub for AI + Longevity / Life Extension / Aging Research**
+> **Your daily feed for AI + Longevity / Life Extension / Aging Research**
 
-AI Longevity Daily is a newsletter platform focused on the intersection of AI with longevity, life extension, aging, biological age, and rejuvenation. It's built to help investors, product managers, founders, and students stay on top of what's happening in this niche — fast and without the noise.
+AI Longevity Daily is a newsletter platform focused on the intersection of AI with longevity, life extension, aging, biological age, and rejuvenation. We help investors, product managers, founders, and students stay on top of what's happening in this niche without drowning in noise.
 
 ### 🎯 What We're About
 
 - **Topic**: AI Longevity Science, covering longevity, life extension, aging, biological age, and rejuvenation
 - **Audience**: Investors, product managers, founders, and students interested in AI + longevity / aging research
-- **Vibe**: Professional but approachable — like a knowledgeable friend sharing what's new in the field
+- **Vibe**: Professional but approachable — like a knowledgeable friend keeping you in the loop
 
 ### ⭐ What We Cover
 
-AI Longevity Daily auto-aggregates the latest developments in the field every single day:
+AI Longevity Daily automatically aggregates the latest developments in the field every day: 🗞️
 
 #### 🧬 Core Coverage Areas
 
@@ -26,8 +26,8 @@ AI Longevity Daily auto-aggregates the latest developments in the field every si
 - **🕰️ Aging Mechanisms**: Cellular senescence, mitochondria, autophagy, telomeres, epigenetic clocks
 - **💊 Life Extension Interventions**: Anti-aging drugs, senolytic therapies, biological age interventions, rejuvenation strategies
 - **🤖 AI-Driven Drug Discovery for Longevity**: Drug screening, molecular generation, target prediction, platform models
-- **📊 Biological Age & Biomarkers**: Biological age clocks, age-related biomarkers, aging assessment
-- **🔬 Tools & Platforms**: Data platforms, models, and open-source tools serving longevity / aging research
+- **📊 Biological Age & Biomarkers**: Biological age clocks, age-related biomarkers, aging assessment tools
+- **🔬 Tools & Platforms**: Data platforms, models, and open-source tools built for longevity / aging research
 
 #### 📡 Sources We Pull From
 
@@ -37,7 +37,7 @@ AI Longevity Daily auto-aggregates the latest developments in the field every si
 - 💬 Expert opinions from the field
 - 🚀 Product and feature updates
 
-All content is automatically fetched, generated, and published by **CloudFlare Workers + AI** — so it's timely and comprehensive.
+All content is automatically fetched, generated, and published by **CloudFlare Workers + AI**, so you always get timely, comprehensive coverage.
 
 ### 🔗 Get in Touch
 
@@ -47,4 +47,4 @@ All content is automatically fetched, generated, and published by **CloudFlare W
 
 ---
 
-**AI Longevity Daily — your fastest way to keep up with what's new in AI + longevity / life extension / aging research. 🧬✨**
+**AI Longevity Daily — your fastest way to stay ahead of what's happening in AI + longevity / life extension / aging research. 🧬**
