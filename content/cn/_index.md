@@ -1,9 +1,9 @@
 ---
 linkTitle: AI生命延续学日报
-title: 'AI生命延续学日报 2026/12/19'
+title: 'AI生命延续学日报 2026/12/20'
 breadcrumbs: false
-next: /2026-12/2026-12-19
-description: '2026-12-19 AI生命延续学日报：老年学家 Richard Miller 点名七个衰老研究的思维误区；阻断脑内炎症信号，小鼠阿尔茨海默症状得到改善；水母的"逆发育"能给哺乳动物抗衰带来启示吗。聚焦来源、证据阶段和实际应用距离。'
+next: /2026-12/2026-12-20
+description: '2026-12-20 AI生命延续学日报：单次注射改装 T 细胞可在小鼠大脑中持久存活并清除阿尔茨海默病斑块；造血干细胞突变（CHIP）与更高死亡风险相关，Y 染色体丢失会进一步叠加；疱疹病毒激活脑内免疫细胞，导致神经突触连接被过度清除。聚焦来源、证据阶段和实际应用距离。'
 cascade:
   type: docs
 ---
@@ -11,83 +11,69 @@ cascade:
 ## **今日摘要**
 
 ```
-资深衰老科学家发文质疑表观遗传时钟的可靠性，认为其读数易受短期应激干扰。
-小鼠研究显示，阻断脑内一条炎症信号通路可改善阿尔茨海默样记忆缺陷并减少斑块。
-这些改善均来自动物实验，能否对人体产生同样效果尚需临床验证。
+经过信号调校的改造免疫细胞单次注射后，可在小鼠脑内持久存活并清除阿尔茨海默病斑块。
+大规模队列观察发现，携带免疫干细胞特定突变的男性全因死亡风险更高，伴Y染色体缺失时风险进一步上升。
+两项发现均来自小鼠实验或相关性分析，尚无法确认人体因果关系。
 ```
 
-## **🔥 今日焦点 TOP 8**
+## **🔥 今日焦点 TOP 7**
 
-### 1. 老年学家 Richard Miller 点名七个衰老研究的思维误区
+### 1. 单次注射改装 T 细胞可在小鼠大脑中持久存活并清除阿尔茨海默病斑块
 
-资深衰老科学家 Richard Miller 在《EMBO 期刊》发表[单作者论文](https://lifespan.io/richard-miller-has-seven-problems-with-geroscience/)，直接批评当前衰老研究领域七项核心预设。其中最具争议的一点是：表观遗传时钟（一种通过 DNA 化学修饰估算生物年龄的工具）可能并不可靠——他援引一项研究指出，怀孕、髋骨骨折手术和重症新冠都会让时钟读数大幅波动，分娩后又自动"倒拨"，这让他质疑时钟测量的究竟是衰老速度还是短期应激。他还提出用"衰老速率指标"（ARIs，即追踪衰老快慢的指标）取代当前生物年龄评分，并认为把健康寿命与寿命对立起来是个误导性框架，小鼠实验中延长寿命的干预往往同步推迟疾病发生。另一位衰老科学家 João Pedro de Magalhães 对论文整体持认同态度，但不认为"多因致衰"是当前领域的主流误解。论文观点基于既有研究的批判性解读，尚不代表领域共识。
+研究人员设计了一种经过信号强度调校的 CAR-T 细胞（即把免疫 T 细胞改造成专门识别特定目标的"导弹"）——命名为 4X3，单次全身注射后可在健康小鼠大脑中稳定存留超过 20 万个细胞，且不破坏血脑屏障。在阿尔茨海默病小鼠模型中，靶向淀粉样蛋白的 4X3 细胞能定位到斑块并促进清除，同时改善认知测试表现。关键发现在于，能否进入并留存脑内，取决于 T 细胞自身所处的"干性记忆"状态，而非单纯识别靶点的能力——用相同识别分子但未调校信号的普通 CAR-T 细胞反复失败。这项研究目前仅在小鼠中完成，能否在人体复现以及长期安全性尚待验证；[Fight Aging! 的报道](https://www.fightaging.org/archives/2026/12/chimeric-antigen-receptor-t-cells-for-the-brain/)中还讨论了以基因疗法替代细胞疗法来降低成本的前景。
 
-![Richard Miller Has Seven Problems With Geroscience](https://lifespan.io/wp-content/uploads/2026/12/DNA-262x187.png)
+### 2. 造血干细胞突变（CHIP）与更高死亡风险相关，Y 染色体丢失会进一步叠加
 
----
+在英国生物银行 20 余万名男性参与者、中位随访 15.3 年的前瞻性队列数据中，携带 CHIP（即免疫干细胞出现特定体细胞突变、但尚未发展为血液恶性肿瘤的状态）的男性全因死亡风险比对照高约 34%（风险比 1.34）；同时出现 Y 染色体体细胞缺失的男性风险比升至 1.39，且心血管、癌症和呼吸系统死亡均有类似规律。研究还发现，携带 SRSF2 突变且伴 Y 染色体缺失的子组风险估计最高，但因样本量极小尚需独立验证。这项研究是相关性分析，不能直接证明因果关系，也不代表所有 CHIP 携带者的个体风险；详细方法见 [Fight Aging! 报道](https://www.fightaging.org/archives/2026/12/clonal-hematopoiesis-of-indeterminate-potential-correlates-with-increased-mortality-risk/)。
 
-### 2. 阻断脑内炎症信号，小鼠阿尔茨海默症状得到改善
+### 3. 疱疹病毒激活脑内免疫细胞，导致神经突触连接被过度清除
 
-发表在 Nature 的一项[研究](https://lifespan.io/blocking-inflammation-improves-amyloid-clearance-in-mice/)发现，大脑免疫细胞小胶质细胞中一条名为 cGAS-STING 的炎症通路——它本是感知入侵病毒和细菌的防御机制——随衰老和阿尔茨海默病进展而异常激活，会削弱小胶质细胞清除淀粉样斑块的能力。研究团队对携带五种家族性阿尔茨海默基因突变的小鼠，在已出现斑块和记忆缺陷后（13—14 月龄）开始注射 STING 抑制剂，至 17—18 月龄时，小鼠物体位置记忆改善，斑块面积和体积均下降。研究还在人类阿尔茨海默患者死后脑组织的小胶质细胞中发现了相同的分子变化模式，并在人类干细胞来源的小胶质细胞中确认了该通路的作用。目前所有干预均在动物模型和细胞实验阶段，能否在人体获得相同疗效尚需临床验证。
+小鼠巨细胞病毒（属于疱疹病毒家族）潜伏在小鼠脑内后，会持续"预激活"小胶质细胞——这是大脑的常驻免疫细胞，正常情况下既防御病原体，也负责修剪和维护神经突触。研究发现，预激活后的小胶质细胞虽然能更有效控制病毒再激活，但同时会过度清除海马区的树突棘（即神经元之间的连接点），导致受感染小鼠的空间记忆测试表现下降。突触清除与病毒控制由不同信号通路驱动，说明两者可能存在干预切入点。这一机制目前只在小鼠模型中确认，疱疹病毒对人类大脑的实际影响量级还需更多研究厘清；[原报道](https://www.fightaging.org/archives/2026/12/herpesviruses-provoke-microglial-activation-to-impair-maintenance-of-synaptic-connections/)可看完整机制分析。
 
-![Blocking Inflammation Improves Amyloid Clearance in Mice](https://lifespan.io/wp-content/uploads/2026/12/Microglia-262x187.png)
+### 4. 视网膜照片训练的衰老时钟，与心脏代谢疾病和痴呆风险相关联
 
----
+研究团队在英国生物银行 71,343 名参与者的眼底照片上微调了一个基础视觉模型（RETFound），预测年龄的平均误差约为 2.85 岁。模型给出的"视网膜年龄差"——即预测年龄比实际年龄大或小多少——与心脏代谢指标、炎症、认知功能、全因死亡率、痴呆和心血管疾病均有关联。性别分析还发现，男性的年龄差与代谢综合征关联更强，而女性在绝经后视网膜年龄差普遍上升、关联模式趋近男性。这类时钟能揭示与年龄相关的系统变化，但视网膜年龄差是统计估算，单次数值不能直接用于判断个人健康或预测疾病；[报道全文](https://www.fightaging.org/archives/2026/12/another-aging-clock-based-on-retinal-images/)含基因组关联分析细节。
 
-### 3. 水母的"逆发育"能给哺乳动物抗衰带来启示吗
+### 5. 周细胞细胞疗法在小鼠中修复血脑屏障渗漏
 
-根据 [Fight Aging! 的报道](https://www.fightaging.org/archives/2026/12/can-the-reverse-development-of-jellyfish-shed-any-light-on-rejuvenation/)，一项关于不死水母 *Turritopsis dohrnii* 的开放获取研究，对其"逆向发育"过程进行了基因组、表观基因组和转录组的系统分析。这种水母在压力或衰老条件下能将成体（水母型）退回到早期的无性繁殖阶段，从而实现某种形式的功能性"长生"。研究者用单核转录组技术发现，这一过程依赖体细胞的转分化（细胞不经过中间干细胞状态直接转变为另一类细胞），并找到了 RAS 信号通路和组蛋白去乙酰化修饰的关键作用，这些机制在哺乳动物中也存在。研究者认为这为探索部分表观遗传重编程（即通过改变基因调控状态而非改变 DNA 序列来让细胞"重置"）提供了线索，但从水母生化机制转化为哺乳动物疗法的路径目前尚不明确，这项工作是初步探索。
+周细胞（pericyte）是包裹脑内毛细血管的关键细胞，负责维持血脑屏障的密封性，并能清除阿尔茨海默病相关的淀粉样蛋白和 tau 蛋白；随年龄增长和神经退行性疾病进展，周细胞数量减少。研究人员将人类诱导多能干细胞分化为脑周细胞（iPSC-PC），蛋白质组分析显示其与原代人脑周细胞共享 96% 的总蛋白。在人为去除周细胞的小鼠中，注射 iPSC-PC 后细胞能定位到脑毛细血管，修复屏障渗漏并减少神经元死亡；在阿尔茨海默病小鼠脑切片中也观察到淀粉样斑块和 tau 的清除。目前使用的是周细胞人为去除的模型，而非疾病自然发展模型，治疗效果能否在真实疾病场景中复现还需进一步验证；[原报道](https://www.fightaging.org/archives/2026/12/pericyte-cell-therapy-repairs-the-blood-brain-barrier-in-a-mouse-model-of-pericyte-deficiency/)含蛋白质组数据。
 
----
+### 6. 睡眠呼吸暂停与血液蛋白质组的加速衰老特征相关联
 
-### 4. 新型阿尔茨海默候选药物在小鼠中恢复学习和记忆
+一项纳入 951 名社区中年人的横断面研究通过居家睡眠监测评估了夜间血氧水平，同时检测了超过 6,000 种血浆蛋白并据此训练了 11 个器官衰老时钟。结果显示，慢性低氧（平均血氧饱和度下降和持续低氧时间增加）与胰腺、肾脏和大脑加速衰老的蛋白质特征相关；而睡眠呼吸暂停特有的间歇性低氧则与免疫系统加速衰老有独立关联。值得注意的是，血氧相关的蛋白组改变在血氧未到达临床诊断低氧阈值（SpO₂ 低于 90%）之前就已出现。这是相关性研究，不能确认因果关系，且蛋白质组衰老时钟仍属研究工具，不能直接用于个人健康判断；[报道](https://www.fightaging.org/archives/2026/12/sleep-apnea-causes-proteomic-shifts-associated-with-accelerated-aging/)含各器官时钟的具体关联数据。
 
-据 [Medical Xpress 报道](https://medicalxpress.com/news/2026-12-drug-experimental-alzheimer-treatment-brain.html)，一项以小鼠阿尔茨海默模型为对象的研究测试了一种新设计的候选药物，核心思路是针对 tau 蛋白——阿尔茨海默病中 tau 蛋白发生异常后会破坏脑细胞内部骨架结构。给药小鼠在学习和记忆测试中恢复至与健康小鼠相当的水平。原文具体样本量、给药方案及详细数据待核查，目前研究仍在动物阶段，还不能说明对人体是否有效。
+### 7. 限制热量的血清可降低年轻细胞的线粒体耗氧，但对老年细胞无效
 
----
-
-### 5. 每周做一次饭或与较低痴呆风险相关
-
-据 [Science Daily 报道](https://www.sciencedaily.com/releases/2026/12/261209060303.htm)，一项观察性研究发现，每周至少自己做一次家常饭的人，痴呆风险约低 25%；在原本厨艺较差的老年人中，这一关联差距达到 67%。研究者认为烹饪涉及的计划、操作和感官刺激可能对大脑有益，但这属于相关性研究，不能排除身体健康状况本身影响了是否能做饭，因此尚不能确认烹饪直接预防痴呆。具体队列规模和研究设计详见[原始摘要](https://www.sciencedaily.com/releases/2026/12/261209060303.htm)。
-
-[![来源配图：This simple weekly habit is linked to up to 67% lower dementia risk](https://www.sciencedaily.com/images/1920/happy-senior-couple-in-kitchen-cooking-healthy.webp)](https://www.sciencedaily.com/releases/2026/12/261209060303.htm)
+研究人员取用了 CALERIE 人体限卡研究（约 12% 总热量减少）中 177 名中年参与者的血清，分别在干预 12 个月和 24 个月时处理体外成纤维细胞（皮肤细胞）。来自年轻捐献者的细胞在接受限卡血清处理 24 个月后，基础和最大线粒体耗氧量均显著低于对照血清；但老年捐献者的细胞对这一效应无响应。研究者认为这种耗氧下降更像是适应性代谢节能，而非线粒体受损，因为细胞的能量转化效率保持稳定。这项研究样本量小、为体外实验，血清因素的具体身份和人体长期意义均待确认；[方法细节见原报道](https://www.fightaging.org/archives/2026/12/factors-from-calorie-restricted-blood-reduce-mitochondrial-respiration/)。
 
 ---
 
-### 6. 绝经后女性部分脑区灰质体积反而更大
+## **🧪 前沿研究**
 
-据 [Medical Xpress 报道](https://medicalxpress.com/news/2026-12-postmenopausal-brain.html)，包括 George Mason 大学 Stefanos Tyrovolas 在内的研究团队在《Brain Structure and Function》发表研究，发现绝经后女性在部分与记忆和情绪相关的脑区存在更多灰质（大脑处理信息的神经组织），大脑皮层厚度也在局部区域更厚。这一结果与"绝经后大脑普遍萎缩"的通常预期相反。原文具体样本和分析细节待核查，目前结果为观察性关联，不能说明这些结构差异直接带来认知保护。
+### CHIP 中常见的 DNMT3A 突变使中性粒细胞更具促炎性
 
----
+研究团队对携带 DNMT3A-R882 突变（CHIP 中最常见的驱动突变之一）的人类造血干细胞进行了单细胞多组学分析，发现这一突变在加速造血系统老化结构的同时，使干细胞产生更多且更成熟的中性粒细胞（即一类前线免疫细胞），且这些中性粒细胞在成熟后会获得促炎性和免疫调节特征。这一结果在人源化小鼠中得到验证，为 CHIP 通过慢性炎症升高疾病风险提供了具体的细胞机制证据。研究对象为离体干细胞和动物模型，能否代表体内完整的 CHIP 进程尚需人体研究确认；[报道](https://www.fightaging.org/archives/2026/12/a-dnmt3a-mutation-in-clonal-hematopoiesis-drives-inflammatory-behavior-in-neurotrophils/)含多组学数据说明。
 
-### 7. 糖分与胶原蛋白的衰老化学
+### 水母逆向发育的分子机制或为哺乳动物表观遗传重编程提供线索
 
-据 [Medical Xpress 报道](https://medicalxpress.com/news/2026-12-sugar-collagen-chemistry-aging.html)，一篇文章探讨了血液中循环糖分如何影响胶原蛋白（皮肤和关节中的结构蛋白）的功能，涉及糖化反应对衰老过程的化学影响。原文具体研究设计、样本和数据结果待核查，目前只能报告该报道涵盖糖分与胶原蛋白衰老化学这一研究方向。
-
----
-
-### 8. 中佛罗里达大学将在 CES 2027 展示 AI 健康老龄化项目
-
-据 [Google News 转载的机构公告](https://news.google.com/rss/articles/CBMipwFBVV95cUxOLXFud3R4YmxCRGtPXzk1X2x4aGEtRDlFWVRMZmZFUTE3M3d5cmQ2eUc5Vm9HeFJ3OGFGcTJmQi1IQlhsTk5hdlRwRzNmTWdvQk5lRXQxMkZUTlZaeGJSU1hkejRWeldhSWNNenZBelNWLXEwUE1PMEhraFZYZVZWUHVKSEhFQldiV1RRVUk2V0g4bUpTQk1XZFpDLWhPendNVWtId0lYdw?oc=5)，中佛罗里达大学（UCF）将在 2027 年消费电子展（CES）上展示 AI 与健康老龄化相关项目。展示内容和具体研究方向来自二手报道，详细项目信息待核查。
+灯塔水母（*Turritopsis dohrnii*）能在压力或"衰老"条件下将成体水母阶段逆向回退至水螅型阶段，是目前已知极少数能在个体层面实现完整逆发育的动物之一。研究团队建立了实验室模型，通过单核转录组学发现这一过程中体细胞经历了研究者命名为"逆向整体变形"的转分化，染色质重塑驱动全基因组重编程；化学遗传学实验进一步显示，抑制 RAS/PI3K-AKT 信号通路可直接触发逆发育，而这一通路在哺乳动物中也与衰老调控有关。研究目前处于基础探索阶段，水母的逆发育机制能否为哺乳动物衰老干预提供实际方向，尚无直接证据；[报道](https://www.fightaging.org/archives/2026/12/can-the-reverse-development-of-jellyfish-shed-any-light-on-rejuvenation/)含表观基因组分析细节。
 
 ---
 
 ## **⌘ 开源 TOP 项目**
 
-### PKUDigitalHealth/PPG-age：用手腕光学信号估算心血管生物年龄
+### HigginsChenLab/methylCIPHERv2：批量计算 DNA 甲基化表观遗传时钟年龄
 
-这个来自北京大学的[开源项目](https://github.com/PKUDigitalHealth/PPG-age)，将 AI 模型应用于光体积脉搏波（PPG，即可穿戴设备用光学传感器记录的脉搏波形信号）来估算一个人的"心血管生物年龄"，论文已于 2025 年发表在 *Communications Medicine*。生物年龄是相对于实际年龄、反映生理状态的一种估算指标，PPG 信号采集成本低，适合整合进可穿戴设备。仓库提供了代码和论文链接，可在 [GitHub](https://github.com/PKUDigitalHealth/PPG-age) 上查看具体模型实现和数据要求。需注意，PPG 波形特征与心血管状态存在关联，但估算出的生物年龄是统计模型的输出，不能替代临床心血管检查或血液指标检测。
+[methylCIPHERv2](https://github.com/HigginsChenLab/methylCIPHERv2) 是 methylCIPHER 的重写版本，输入 CpG 位点的 DNA 甲基化数据，可批量计算多种表观遗传时钟（即通过 DNA 甲基化模式估算生物年龄的算法）对应的年龄得分。适合有甲基化芯片数据的研究者快速比较多个时钟在同一队列中的输出。仓库说明以重写和评分为核心功能，许可证及具体支持的时钟列表可在[仓库页面](https://github.com/HigginsChenLab/methylCIPHERv2)核查。
 
----
+### IBAR-ROGEN/Aging：人类基因组数据的甲基化时钟与长寿变异注释流程
 
-### latypovt/pedsBrainAge：儿童脑年龄估算模型
-
-这个[GitHub 仓库](https://github.com/latypovt/pedsBrainAge)针对儿童群体构建了脑年龄估算模型。脑年龄是通过大脑影像数据预测一个人的神经发育状态、并与实际年龄进行比较的统计指标，在成人衰老研究中已有较多应用，儿童端的模型相对少见。仓库目前 Stars 数为 1，最近活跃于 2026 年 12 月 18 日，许可证和具体使用条件需在仓库内核查，输入未提供训练数据来源和验证结果的详细信息。
+[IBAR-ROGEN/Aging](https://github.com/IBAR-ROGEN/Aging) 是 ROGEN 项目的衰老分析代码库，包含甲基化衰老时钟的计算流程、与长寿相关的基因变异注释，以及不同人群间等位基因频率的比较工具，适合从事人类基因组衰老研究的分析人员参考。仓库目前 1 star，许可证和数据格式要求请在[仓库页面](https://github.com/IBAR-ROGEN/Aging)核查后再决定是否适合自己的数据。
 
 ---
 
 ## **❓ 相关问题**
 
-### 表观遗传时钟测出来的"生物年龄"可以直接用来评估个人健康吗？
+### 视网膜年龄差说明我的大脑或心脏"已经老化"了吗？
 
-不能直接这样解读。Richard Miller 在[发表于 EMBO 期刊的论文](https://lifespan.io/richard-miller-has-seven-problems-with-geroscience/)中指出，同一个时钟在怀孕、骨折手术和重症感染等短期应激下都会出现读数大幅波动，分娩后又自动"恢复"，说明时钟容易被非衰老因素干扰。单次测量的读数与实际年龄的差值，只是统计模型的估算输出，不能据此判断个人大脑或身体是否已加速老化，也不能作为用药或干预的依据。
+不能这样理解。视网膜年龄差是统计模型基于人群平均规律给出的估算值，它与多种疾病风险在群体层面存在关联，但单次数值不能直接判断某个人的器官是否已加速老化或健康已受损。正如[这项研究](https://www.fightaging.org/archives/2026/12/another-aging-clock-based-on-retinal-images/)所指出的，衰老时钟的一个核心挑战是难以确认时钟读数的变化是否真正反映了干预对长期健康结局的影响，而非只是指标本身的波动。
