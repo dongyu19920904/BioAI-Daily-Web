@@ -1,8 +1,8 @@
 ---
 linkTitle: AI生命延续学日报
-title: AI生命延续学日报 2026/12/19
+title: AI生命延续学日报 2026/12/20
 breadcrumbs: false
-next: /en/2026-12/2026-12-19
+next: /en/2026-12/2026-12-20
 description: Daily AI + longevity news and insights, tracking aging biology, rejuvenation,
   biological age, lifespan interventions, and related tools and models.
 cascade:
@@ -11,83 +11,69 @@ cascade:
 ## **Today's Summary**
 
 ```
-A veteran aging scientist published a paper questioning the reliability of epigenetic clocks, arguing their readings are easily thrown off by short-term stress.
-A mouse study shows that blocking an inflammatory signaling pathway in the brain improves Alzheimer's-like memory deficits and reduces plaques.
-Both of these findings come from animal experiments, so whether they translate to the same effects in humans still needs clinical validation.
+Signal-tuned engineered immune cells can persist in mouse brains after a single injection and clear Alzheimer's plaques.
+A large cohort study found that men carrying specific mutations in immune stem cells face higher all-cause mortality risk, which climbs further when Y chromosome loss is also present.
+Both findings come from mouse experiments or correlational analyses — human causal relationships remain unconfirmed.
 ```
 
-## **Today's Top 8 Stories 🧠**
+## **🔥 Today's Top 7 Highlights**
 
-### 1. Geroscientist Richard Miller Calls Out Seven Wrong Ideas in Aging Research
+### 1. A Single Injection of Engineered T Cells Can Persist in Mouse Brains and Clear Alzheimer's Plaques
 
-Richard Miller, a veteran aging scientist, has published a [single-author paper](https://lifespan.io/richard-miller-has-seven-problems-with-geroscience/) in *The EMBO Journal* taking direct aim at seven core assumptions in the current field of aging research. His most controversial point: epigenetic clocks (tools that estimate biological age from chemical modifications to DNA) may not actually be reliable. He cites a study showing that pregnancy, hip fracture surgery, and severe COVID-19 all cause clock readings to swing wildly, with the readings automatically "rolling back" after childbirth. That makes him question whether clocks measure the pace of aging at all, or just short-term stress. He also proposes replacing current biological age scores with "Aging Rate Indicators" (ARIs, i.e., metrics that track how fast someone is aging), and argues that framing healthspan and lifespan as opposites is misleading, since lifespan-extending interventions in mouse studies tend to delay disease onset at the same time. João Pedro de Magalhães, another aging scientist, broadly agrees with the paper but doesn't consider "multiple causes of aging" a mainstream misconception in the field. The paper's arguments rest on critical reinterpretations of existing research and don't represent scientific consensus just yet.
+CAR-T cells tuned for optimal signal strength — engineered immune T cells designed to seek out specific targets like guided missiles — are at the center of a new study. The variant named 4X3, after a single systemic injection, can stably establish over 200,000 cells in healthy mouse brains without disrupting the blood-brain barrier. In Alzheimer's mouse models, amyloid-targeting 4X3 cells homed in on plaques, promoted their clearance, and improved performance on cognitive tests. The key finding is that whether these cells can enter and persist in the brain depends on the T cells' own "stem memory" state, not just their ability to recognize the target — conventional CAR-T cells using the same recognition molecule but without signal tuning failed repeatedly. This research is currently mouse-only; whether it translates to humans and its long-term safety profile remain to be seen. [The Fight Aging! writeup](https://www.fightaging.org/archives/2026/12/chimeric-antigen-receptor-t-cells-for-the-brain/) also discusses the potential of using gene therapy instead of cell therapy to bring costs down. 🧬
 
-![Richard Miller Has Seven Problems With Geroscience](https://lifespan.io/wp-content/uploads/2026/12/DNA-262x187.png)
+### 2. Clonal Hematopoiesis (CHIP) Correlates with Higher Mortality Risk, and Y Chromosome Loss Stacks on Top
 
----
+Data from over 200,000 male UK Biobank participants with a median follow-up of 15.3 years show that men carrying CHIP — a condition where immune stem cells develop specific somatic mutations without progressing to blood malignancy — face roughly 34% higher all-cause mortality risk compared to controls (hazard ratio 1.34). Men with both CHIP and somatic loss of the Y chromosome had a hazard ratio of 1.39, with similar patterns seen across cardiovascular, cancer, and respiratory deaths. The subgroup carrying SRSF2 mutations alongside Y chromosome loss showed the highest risk estimates, though the sample size is too small to draw firm conclusions without independent validation. This is a correlational study and doesn't establish causation, nor does it reflect individual risk for any given CHIP carrier. Full methodology is in the [Fight Aging! report](https://www.fightaging.org/archives/2026/12/clonal-hematopoiesis-of-indeterminate-potential-correlates-with-increased-mortality-risk/). 🧫
 
-### 2. Blocking Brain Inflammation Signaling Improved Alzheimer's Symptoms in Mice
+### 3. Herpesviruses Prime Brain Immune Cells into a State That Causes Excess Synaptic Pruning
 
-A [study](https://lifespan.io/blocking-inflammation-improves-amyloid-clearance-in-mice/) published in *Nature* found that cGAS-STING, an inflammatory pathway inside the brain's immune cells called microglia, normally acts as a defense mechanism for sensing invading viruses and bacteria. But it gets abnormally activated with aging and Alzheimer's progression, weakening the microglia's ability to clear amyloid plaques. The research team worked with mice carrying five familial Alzheimer's gene mutations and started injecting a STING inhibitor only after the mice had already developed plaques and memory deficits (at 13–14 months of age). By 17–18 months, the mice showed improved object-location memory, and both plaque area and volume had dropped. The study also found the same molecular change pattern in microglia from post-mortem brain tissue of human Alzheimer's patients, and confirmed the pathway's role in microglia derived from human stem cells. All of the interventions so far are at the animal-model and cell-experiment stage, so whether the same therapy works in humans awaits clinical validation.
+Murine cytomegalovirus, a member of the herpesvirus family, once latent in mouse brains, persistently "pre-activates" microglia — the brain's resident immune cells that normally both defend against pathogens and maintain neural synapses. The study found that pre-activated microglia do control viral reactivation more effectively, but at a cost: they over-prune dendritic spines (the connection points between neurons) in the hippocampus, and infected mice score worse on spatial memory tests. Synaptic pruning and virus control appear to run through separate signaling pathways, which suggests potential intervention points. This mechanism has only been confirmed in mouse models, and the actual scale of herpesvirus effects on human brains needs more research to pin down. The [original report](https://www.fightaging.org/archives/2026/12/herpesviruses-provoke-microglial-activation-to-impair-maintenance-of-synaptic-connections/) has the full mechanistic breakdown. 🦠
 
-![Blocking Inflammation Improves Amyloid Clearance in Mice](https://lifespan.io/wp-content/uploads/2026/12/Microglia-262x187.png)
+### 4. A Retinal Photo-Based Aging Clock Links to Cardiometabolic Disease and Dementia Risk
 
----
+A research team fine-tuned a foundation vision model (RETFound) on fundus photos from 71,343 UK Biobank participants, achieving a mean age prediction error of about 2.85 years. The model's "retinal age gap" — how much older or younger the predicted age is versus actual age — correlates with cardiometabolic markers, inflammation, cognitive function, all-cause mortality, dementia, and cardiovascular disease. Sex-specific analysis found the age gap associates more strongly with metabolic syndrome in men, while women show a broad rise in retinal age gap after menopause and their association pattern converges toward men's. These clocks can surface age-related systemic changes, but a retinal age gap is a statistical estimate — a single value can't directly tell you whether your health is impaired or predict disease at the individual level. The [full report](https://www.fightaging.org/archives/2026/12/another-aging-clock-based-on-retinal-images/) includes genome-wide association analysis details. 👁️
 
-### 3. Could Jellyfish "Reverse Development" Teach Mammals Something About Anti-Aging? 🪼
+### 5. Pericyte Cell Therapy Repairs Blood-Brain Barrier Leakage in Mice
 
-*Turritopsis dohrnii*, the so-called immortal jellyfish, is the subject of an open-access study that ran a systematic genomic, epigenomic, and transcriptomic analysis of its "reverse development" process, as [reported by Fight Aging!](https://www.fightaging.org/archives/2026/12/can-the-reverse-development-of-jellyfish-shed-any-light-on-rejuvenation/). Under stress or aging conditions, this jellyfish can revert its adult form (the medusa) back to an earlier asexual stage, achieving a kind of functional "immortality." Using single-nucleus transcriptomics, the researchers found the process relies on transdifferentiation of somatic cells (cells converting directly into another cell type without passing through an intermediate stem-cell state), and pinpointed key roles for the RAS signaling pathway and histone deacetylation modifications, mechanisms that also exist in mammals. The researchers think this offers clues for exploring partial epigenetic reprogramming (resetting cells by changing gene regulation rather than DNA sequence). But translating jellyfish biochemistry into mammalian therapies is far from clear-cut, so treat this work as early-stage exploration.
+Pericytes, the cells that wrap around brain capillaries to keep the blood-brain barrier sealed and help clear Alzheimer's-related amyloid and tau, decline in number with age and neurodegeneration. Researchers differentiated human induced pluripotent stem cells into brain pericytes (iPSC-PCs), and proteomic analysis showed these share 96% of total proteins with primary human brain pericytes. In mice with pericytes artificially removed, injected iPSC-PCs homed to brain capillaries, repaired barrier leakage, and reduced neuronal death. Clearance of amyloid plaques and tau was also observed in Alzheimer's mouse brain slices. The model used is one of artificial pericyte depletion rather than natural disease progression, so whether these results hold in a real-disease context needs further testing. The [original report](https://www.fightaging.org/archives/2026/12/pericyte-cell-therapy-repairs-the-blood-brain-barrier-in-a-mouse-model-of-pericyte-deficiency/) includes proteomic data. 🩺
 
----
+### 6. Sleep Apnea Correlates with Proteomic Signatures of Accelerated Aging
 
-### 4. New Alzheimer's Drug Candidate Restored Learning and Memory in Mice
+A cross-sectional study of 951 middle-aged community members used home sleep monitoring to assess nighttime blood oxygen levels and measured over 6,000 plasma proteins to train 11 organ-specific aging clocks. Chronic hypoxia — lower mean oxygen saturation and longer time spent with low blood oxygen — correlates with proteomic signatures of accelerated aging in the pancreas, kidneys, and brain. Intermittent hypoxia specific to sleep apnea shows an independent association with accelerated immune system aging. Notably, blood-oxygen-related proteomic changes appear before blood oxygen drops to the clinical diagnostic threshold for hypoxia (SpO₂ below 90%). This is a correlational study, so causation isn't established, and proteomics-based aging clocks remain research tools — not tools for personal health judgment. The [report](https://www.fightaging.org/archives/2026/12/sleep-apnea-causes-proteomic-shifts-associated-with-accelerated-aging/) includes association data broken down by organ clock. 😴
 
-A candidate drug, newly designed and tested in a mouse model of Alzheimer's, is the focus of a [Medical Xpress report](https://medicalxpress.com/news/2026-12-drug-experimental-alzheimer-treatment-brain.html). Its core idea: target tau protein, which wreaks havoc on the internal skeleton of brain cells once it goes abnormal in Alzheimer's disease. Treated mice recovered to levels comparable to healthy mice in learning and memory tests. The original article's exact sample sizes, dosing regimen, and detailed data still need verification. The research remains at the animal stage for now, so there's nothing here yet that says it will work in humans.
+### 7. Serum from Calorie-Restricted Donors Lowers Mitochondrial Oxygen Consumption in Young Cells, But Not Old Ones
 
----
-
-### 5. Cooking One Meal a Week May Be Linked to Lower Dementia Risk 🍳
-
-An observational study covered by [Science Daily](https://www.sciencedaily.com/releases/2026/12/261209060303.htm) found that people who cook a homemade meal at least once a week have roughly a 25% lower dementia risk, and among older adults who were initially poor cooks, the gap in the association reaches 67%. The researchers suggest that the planning, hands-on work, and sensory stimulation involved in cooking may benefit the brain. But this is correlation research, and it can't rule out the possibility that underlying health status influences who's able to cook in the first place, so we can't yet confirm that cooking directly prevents dementia. See the [original summary](https://www.sciencedaily.com/releases/2026/12/261209060303.htm) for the specific cohort size and study design.
-
-[![Source image: This simple weekly habit is linked to up to 67% lower dementia risk](https://www.sciencedaily.com/images/1920/happy-senior-couple-in-kitchen-cooking-healthy.webp)](https://www.sciencedaily.com/releases/2026/12/261209060303.htm)
+Researchers used serum from 177 middle-aged participants in the CALERIE human caloric restriction study (roughly 12% total calorie reduction), collected at 12 and 24 months into the intervention, to treat fibroblasts (skin cells) in vitro. Cells from young donors showed significantly lower basal and maximal mitochondrial oxygen consumption after 24 months of calorie restriction serum treatment compared to control serum. Cells from older donors showed no such response. The researchers interpret this oxygen consumption drop as adaptive metabolic efficiency rather than mitochondrial damage, since energy conversion efficiency remained stable. The study is small and in vitro, and the specific serum factors responsible — along with their long-term in-human relevance — remain to be identified. [Method details are in the original report](https://www.fightaging.org/archives/2026/12/factors-from-calorie-restricted-blood-reduce-mitochondrial-respiration/). ⚡
 
 ---
 
-### 6. Postmenopausal Women Actually Have Larger Gray Matter Volume in Some Brain Regions
+## **🧪 Frontier Research**
 
-Postmenopausal women show more gray matter (the brain's information-processing neural tissue) in some regions tied to memory and emotion, along with thicker cortical gray matter in localized areas. That's what a research team including Stefanos Tyrovolas of George Mason University reported in *Brain Structure and Function*, according to [Medical Xpress](https://medicalxpress.com/news/2026-12-postmenopausal-brain.html). The finding runs opposite to the usual expectation that the postmenopausal brain shrinks across the board. The original study's sample size and analysis details need verification, and the results are observational associations, so they can't show that these structural differences directly provide cognitive protection.
+### A Common DNMT3A Mutation in CHIP Makes Neutrophils More Pro-Inflammatory
 
----
+Researchers performed single-cell multi-omics on human hematopoietic stem cells carrying the DNMT3A-R882 mutation — one of the most common driver mutations in CHIP — and found that this mutation accelerates the aging structure of the hematopoietic system while pushing stem cells to produce more and more mature neutrophils (frontline immune cells). These neutrophils go on to acquire pro-inflammatory and immunomodulatory characteristics upon maturation. Results were validated in humanized mice, providing concrete cellular mechanistic evidence for how CHIP raises disease risk through chronic inflammation. The subjects were ex vivo stem cells and animal models; whether this represents the full in vivo CHIP process still needs human studies to confirm. The [report](https://www.fightaging.org/archives/2026/12/a-dnmt3a-mutation-in-clonal-hematopoiesis-drives-inflammatory-behavior-in-neurotrophils/) includes multi-omics data notes. 🔬
 
-### 7. The Aging Chemistry of Sugar and Collagen
+### The Molecular Mechanism Behind Jellyfish Reverse Development May Offer Clues for Mammalian Epigenetic Reprogramming
 
-An article covered by [Medical Xpress](https://medicalxpress.com/news/2026-12-sugar-collagen-chemistry-aging.html) explores how sugar circulating in the blood affects the function of collagen (the structural protein in skin and joints), including the chemical effects of glycation on the aging process. The original research design, sample details, and data results still need verification, so for now all we can report is that the piece covers this research direction on the aging chemistry of sugar and collagen.
-
----
-
-### 8. The University of Central Florida Will Showcase AI Healthy-Aging Projects at CES 2027
-
-The University of Central Florida (UCF) will present projects combining AI with healthy aging at the 2027 Consumer Electronics Show (CES), according to an [institutional announcement republished via Google News](https://news.google.com/rss/articles/CBMipwFBVV95cUxOLXFud3R4YmxCRGtPXzk1X2x4aGEtRDlFWVRMZmZFUTE3M3d5cmQ2eUc5Vm9HeFJ3OGFGcTJmQi1IQlhsTk5hdlRwRzNmTWdvQk5lRXQxMkZUTlZaeGJSU1hkejRWeldhSWNNenZBelNWLXEwUE1PMEhraFZYZVZWUHVKSEhFQldiV1RRVUk2V0g4bUpTQk1XZFpDLWhPendNVWtId0lYdw?oc=5). Both the presentation content and the specific research directions come from secondhand coverage, so detailed project information still needs verification.
+*Turritopsis dohrnii* (the "immortal jellyfish") can reverse from its adult medusa stage back to the polyp stage under stress or aging conditions, making it one of the very few animals known to undergo complete reverse development at the individual level. The research team built a lab model and used single-nucleus transcriptomics to find that somatic cells undergo a process the researchers call "reverse whole-body metamorphosis" involving transdifferentiation, with chromatin remodeling driving genome-wide reprogramming. Chemogenetic experiments further showed that inhibiting the RAS/PI3K-AKT signaling pathway — which is also involved in aging regulation in mammals — can directly trigger reverse development. The research is at the basic exploration stage, and there's no direct evidence yet that jellyfish reverse development mechanisms could point to actionable aging interventions in mammals. The [report](https://www.fightaging.org/archives/2026/12/can-the-reverse-development-of-jellyfish-shed-any-light-on-rejuvenation/) includes epigenomic analysis details. 🪼
 
 ---
 
-## **Open-Source Top Projects 🛠️**
+## **⌘ Top Open Source Projects**
 
-### PKUDigitalHealth/PPG-age: Estimating Cardiovascular Biological Age from Wrist Optical Signals
+### HigginsChenLab/methylCIPHERv2: Batch Calculation of DNA Methylation Epigenetic Clock Ages
 
-PPG-age, an [open-source project](https://github.com/PKUDigitalHealth/PPG-age) from Peking University, applies AI models to photoplethysmography (PPG, the pulse waveform signal recorded by the optical sensors in wearables) to estimate a person's "cardiovascular biological age." The paper was published in *Communications Medicine* in 2025. Biological age is an estimated metric that reflects physiological status relative to chronological age, and since PPG signals are cheap to collect, they're a natural fit for integration into wearables. The repo provides the code and a link to the paper, and you can check the specific model implementation and data requirements on [GitHub](https://github.com/PKUDigitalHealth/PPG-age). Worth noting: PPG waveform features do correlate with cardiovascular status, but the estimated biological age is the output of a statistical model, so it can't replace a clinical cardiovascular exam or blood-marker testing.
+[methylCIPHERv2](https://github.com/HigginsChenLab/methylCIPHERv2) is a rewrite of methylCIPHER that takes CpG site DNA methylation data as input and batch-computes age scores across multiple epigenetic clocks — algorithms that estimate biological age from DNA methylation patterns. It's a good fit for researchers with methylation array data who want to quickly compare multiple clock outputs on the same cohort. The repo is focused on the rewrite and scoring functionality; check the [repository page](https://github.com/HigginsChenLab/methylCIPHERv2) for the license and the specific clocks supported.
 
----
+### IBAR-ROGEN/Aging: Methylation Clock and Longevity Variant Annotation Pipeline for Human Genomic Data
 
-### latypovt/pedsBrainAge: A Brain Age Estimation Model for Children
-
-pedsBrainAge, a [GitHub repository](https://github.com/latypovt/pedsBrainAge), builds a brain age estimation model specifically for pediatric populations. Brain age is a statistical metric that predicts someone's neurodevelopmental status from brain imaging data and compares it against their chronological age. It's been widely used in adult aging research, but pediatric models remain relatively rare. The repo currently has 1 star and was last active on December 18, 2026. The license and specific terms of use need to be checked inside the repo, and the input didn't provide details on training data sources or validation results.
+[IBAR-ROGEN/Aging](https://github.com/IBAR-ROGEN/Aging) is the ROGEN project's aging analysis codebase. It includes methylation aging clock computation pipelines, annotation of longevity-associated genetic variants, and tools for comparing allele frequencies across populations — useful for analysts working on human genomic aging research. The repo currently has 1 star. Check the [repository page](https://github.com/IBAR-ROGEN/Aging) for the license and data format requirements before deciding whether it fits your data.
 
 ---
 
-## **Related Questions ❓**
+## **❓ Related Questions**
 
-### Can the "Biological Age" from Epigenetic Clocks Directly Assess an Individual's Health?
+### Does a Retinal Age Gap Mean My Brain or Heart Has "Already Aged"?
 
-No, you can't read it that way. Richard Miller's [paper in *The EMBO Journal*](https://lifespan.io/richard-miller-has-seven-problems-with-geroscience/) points out that the same clock shows wild swings in readings under short-term stressors like pregnancy, fracture surgery, and severe infection, then automatically "recovers" after childbirth, showing the clocks are easily perturbed by non-aging factors. The difference between a single measurement's reading and your actual age is just the output of a statistical model. You can't use it to conclude that an individual's brain or body has aged faster than normal, and it shouldn't serve as a basis for medication or intervention decisions.
+Not quite. The retinal age gap is a statistical estimate from a model trained on population-level averages. It correlates with various disease risks at the group level, but a single value can't tell you whether any individual's organs have accelerated aging or that their health is already compromised. As [this study](https://www.fightaging.org/archives/2026/12/another-aging-clock-based-on-retinal-images/) points out, a core challenge with aging clocks is that it's hard to confirm whether a change in a clock's reading actually reflects a real intervention effect on long-term health outcomes, or just noise in the metric itself. 🤔
