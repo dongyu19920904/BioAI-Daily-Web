@@ -4,47 +4,47 @@ type: about
 sidebar:
   exclude: true
 ---
-## 🏠 About the AI Longevity Daily
+## 🏠 About AI BioLongevity Daily
 
-> **Your daily hub for AI + Longevity / Lifespan Extension / Aging Research**
+> **Your daily hub for AI + longevity / lifespan extension / aging research**
 
-AI Longevity Daily is a curated news platform focused on the intersection of AI and longevity/lifespan extension/aging/biological age/youthification — designed to help investors, product managers, entrepreneurs, and students stay ahead of the curve in this fast-evolving niche.
+AI BioLongevity Daily is a specialized news platform focused on the intersection of AI and longevity science—including lifespan extension, aging, biological age, and rejuvenation—designed to help investors, product managers, entrepreneurs, and students stay up to speed on the latest developments in this niche field.
 
-### 🎯 Our Positioning
+### 🎯 Our Mission
 
-- **Theme**: AI Longevity — spotlighting longevity, lifespan extension, aging, biological age, and youthification  
-- **Audience**: Investors, product managers, entrepreneurs, and students passionate about AI-driven aging research  
-- **Tone**: Professional yet approachable — like a knowledgeable friend sharing industry insights 🧠
+- **Core Theme**: AI-driven longevity science—covering lifespan extension, aging, biological age, and rejuvenation  
+- **Target Audience**: Investors, product managers, entrepreneurs, and students interested in AI + longevity/aging research  
+- **Tone**: Professional yet approachable—like a knowledgeable peer sharing industry insights  
 
-### ⭐ What We Cover
+### ⭐ What We Deliver
 
-We aggregate the latest breakthroughs and trends in AI Longevity every day:
+Every day, we automatically curate the latest trends in AI-driven longevity science:
 
-#### 🧬 Core Coverage Areas
+#### 🧬 Key Coverage Areas
 
-- **🧬 Longevity Research**: Healthspan, lifespan extension, biogerontology  
-- **🕰️ Aging Mechanisms**: Cellular senescence, mitochondria, autophagy, telomeres, epigenetic clocks  
-- **💊 Lifespan Interventions**: Senolytics, geroprotectors, biological age modulation, youthification strategies  
-- **🤖 AI in Drug Discovery for Longevity**: Drug screening, molecular generation, target prediction, platform models  
-- **📊 Biological Age & Biomarkers**: Biological age clocks, aging-associated biomarkers, aging assessment tools  
-- **🔬 Supporting Tools & Platforms**: Data platforms, models, and open-source tools built for longevity/aging research  
+- **🧬 Longevity Research**: Healthspan extension, lifespan augmentation, biogerontology  
+- **🕰️ Aging Mechanisms**: Cellular senescence, mitochondrial function, autophagy, telomeres, epigenetic clocks  
+- **💊 Lifespan Interventions**: Senotherapeutics, senolytics, biological age modulation, rejuvenation strategies  
+- **🤖 AI in Drug Discovery for Longevity**: Compound screening, molecular generation, target prediction, foundational models  
+- **📊 Biological Age & Biomarkers**: Epigenetic age estimators, aging-associated biomarkers, senescence assessment  
+- **🔬 Tools & Platforms for Longevity Research**: Data infrastructure, computational models, and open-source tools tailored to aging studies  
 
 #### 📡 Content Sources
 
 - 🔥 Industry-breaking news  
-- 📦 Discoveries in open-source projects  
-- 📄 cutting-edge academic papers  
-- 💬 Expert opinions from the field  
-- 🚀 Product feature updates  
+- 📦 Notable open-source projects  
+- 📄 High-impact academic papers  
+- 💬 Expert commentary and opinions  
+- 🚀 Product updates and new features  
 
-Everything is automatically scraped, generated, and published using **Cloudflare Workers + AI** — ensuring timeliness and comprehensiveness.
+All content is automatically scraped, generated, and published via **CloudFlare Workers + AI**, ensuring timeliness and comprehensiveness.
 
 ### 🔗 Get in Touch
 
 - **Website**: [https://news.aibioo.cn](https://news.aibioo.cn)  
 - **Email**: [dongyu199209@outlook.com](mailto:dongyu199209@outlook.com)  
-- **WeChat**: [prompt2333](https://weixin.qq.com/)  
+- **WeChat**: [prompt2333](https://wa.me/8618501012345?text=prompt2333)  
 
 ---
 
-**AI Longevity Daily — stay ahead of the curve in AI + longevity / lifespan extension / aging research 🧬**
+**AI BioLongevity Daily—helping you decode the future of AI + longevity science, faster 🧬⚡**
