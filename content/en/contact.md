@@ -4,49 +4,49 @@ type: page
 sidebar:
   exclude: true
 ---
-# Contact Aivora
+# Contact Us at Aivora
 
-Thanks for checking out the Aivora AI Newsletter! 🎉 We'd love to hear from you — your feedback and suggestions mean a lot.
+Thanks for visiting the Aivora AI Newsletter! We truly value your feedback and suggestions.
 
-Got questions, business proposals, or need support for AI tool accounts? Reach out via any of the methods below.
+Got questions, partnership ideas, or need support with AI tool accounts? Reach out to us via any of the channels below.
 
 ---
 
-## 📬 Contact Info
+## 📬 Get in Touch
 
-### WeChat Customer Service
+### WeChat Customer Support
 
-**ID: aiwoola**
+**WeChat ID: aiwoola**
 
-Scan or search to add our客服 for help with:
-- Purchasing AI tool accounts
-- Technical troubleshooting
-- Business partnership discussions
-- Content submissions & feedback
+Scan or search to add our support rep for:
+- Shopping assistance for AI tool accounts 🛒  
+- Technical troubleshooting and usage help 💡  
+- Business partnership discussions 🤝  
+- Content submissions and feedback 📰  
 
-### Email
+### Email Support
 
-**Email: support@aivora.cn**
+**Email: [support@aivora.cn](mailto:support@aivora.cn)**
 
-Best for:
-- Detailed technical questions
-- Business partnership proposals
-- Bulk purchase inquiries
+Ideal for:
+- Detailed technical inquiries  
+- Business partnership proposals  
+- Bulk purchase pricing requests  
 
 ### Official Website
 
-**https://aivora.cn**
+**[https://aivora.cn](https://aivora.cn)**
 
-Check out the site for:
-- Latest account package pricing
-- Terms of service & guarantees
-- User guides & onboarding
+Check out the site to learn about:
+- Current account plan pricing  
+- Service terms and guarantees  
+- Step-by-step usage guides  
 
 ---
 
 ## ⏰ Support Hours
 
-- **WeChat support:** 9:00 AM – 11:00 PM (GMT+8), daily  
-- **Email replies:** Within 24 hours  
+- **WeChat support availability**: 9:00 AM – 11:00 PM daily (GMT+8)  
+- **Email response time**: Within 24 hours  
 
-We’re committed to fast, friendly, and reliable support — every user matters!
+We’re committed to fast, thoughtful service — every user matters! 😊
