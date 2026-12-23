@@ -1,9 +1,9 @@
 ---
 linkTitle: AI生命延续学日报
-title: 'AI生命延续学日报 2026/12/22'
+title: 'AI生命延续学日报 2026/12/23'
 breadcrumbs: false
-next: /2026-12/2026-12-22
-description: '2026-12-22 AI生命延续学日报：1. 电子病历简单提示可将高剂量阿片类药物处方减少近五成；2. APOE2 基因 variant 如何保护大脑？新研究指出关键分子机制；3. 细胞内“核仁”随年龄扩大，可能压垮蛋白质稳态系统。聚焦来源、证据阶段和实际应用距离。'
+next: /2026-12/2026-12-23
+description: '2026-12-23 AI生命延续学日报：抗炎症药物 BGE-102 二期达标，心脏试验却暂停；长寿基因 APOE2 保护阿尔茨海默病的机制有了新线索；AI 病理切片审核框架 Countersign 提升了阴性结果可信度。聚焦来源、证据阶段和实际应用距离。'
 cascade:
   type: docs
 ---
@@ -11,81 +11,81 @@ cascade:
 ## **今日摘要**
 
 ```
-电子病历简单提示可将高剂量阿片处方减少近五成。
-APOE2基因变异通过调控特定分子通路可能保护大脑免受阿尔茨海默病侵袭。
-上述两项结果均基于关联性观察或早期探索，尚无干预后人体获益的直接证据。
+一种口服抗炎药在二期试验中达标，但原定的心脏大型研究已暂停，下一步适应症待定。
+女性在阿尔茨海默病早期的脑部变化对认知冲击相对较小，可能导致她们的诊断时机被推迟。
+抗炎药的试验仅证明它能压低炎症指标，尚未证明这能带来实际健康获益。
 ```
 
-## **🔥 今日焦点 TOP 7**
+## **🔥 今日焦点 TOP 8**
 
-### 1. **1. 电子病历简单提示可将高剂量阿片类药物处方减少近五成**
+### 1. 抗炎症药物 BGE-102 二期达标，心脏试验却暂停
 
-据 [News-Medical 的报道](https://www.news-medical.net/news/20261221/EHR-based-intervention-reduces-high-dose-opioid-prescribing-by-nearly-5025.aspx)，一项干预研究在电子病历（EHR）中加入简洁提示，促使医生重新评估阿片类药物处方。结果显示，整体处方量下降近20%，而在长期接受高剂量治疗的患者中，高剂量处方降幅约50%。电子病历提示属于行为 nudging 干预的一种，通过改变信息呈现方式影响临床决策。该研究为减少阿片类药物滥用提供了非药物路径的实践证据，但尚无数据说明患者疼痛控制或不良事件的变化。
+BioAge Labs 的口服抗炎药 BGE-102 在二期试验中全部三个剂量组均达到主要目标——它能降低血液中一种叫 hsCRP 的炎症指标（反映体内慢性炎症水平的蛋白，年龄增长后往往持续升高）。据 [Longevity.Technology 的报道](https://longevity.technology/news/bioages-pill-quells-inflammation-now-it-has-to-pick-its-battles/)，这项试验原本是为一个心脏健康大型研究提供依据，但该心脏试验目前已暂停。炎症容易测量，难的是证明把它压下去能让人更健康，BGE-102 下一步适应症的选择仍待确认。
 
-### 2. **2. APOE2 基因 variant 如何保护大脑？新研究指出关键分子机制**
+[![来源配图：BioAge’s pill quells inflammation – now it has to pick its battles](https://longevity.technology/wp-content/uploads/2026/12/bioage-pill-quells-inflammation-pick-its-battles-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/bioages-pill-quells-inflammation-now-it-has-to-pick-its-battles/)
 
-据 [News-Medical 的报道](https://www.news-medical.net/news/20261221/Study-uncovers-how-APOE2-protects-against-Alzheimers-disease.aspx)，巴克老龄化研究所科学家发现，携带两份 APOE2 基因 variant 的人对阿尔茨海默病具有显著抵抗力，背后可能涉及特定分子通路的调控。APOE 是载脂蛋白 E，参与胆固醇转运；其 ε2 variant（APOE2）比常见的 ε3 和 ε4 variant 更少与阿尔茨海默病关联。这项研究初步揭示了保护性机制，但尚未说明如何转化为干预手段，仍属于基础发现阶段。
+### 2. 长寿基因 APOE2 保护阿尔茨海默病的机制有了新线索
 
-### 3. **3. 细胞内“核仁”随年龄扩大，可能压垮蛋白质稳态系统**
+APOE 是与阿尔茨海默病关系最密切的遗传因素之一：携带两份风险版本 APOE4 的人患病概率最高，而携带两份 APOE2 的人患病概率比常见的 APOE3 组合低 87%，比 APOE4 携带者低 99.6%。Buck 研究所团队发现，APOE2 的保护作用可能与一个调控蛋白合成的因子有关，该因子能抑制 APOE4 相关神经元的过度活跃。据 [Longevity.Technology 的报道](https://longevity.technology/news/what-a-longevity-gene-gains-in-translation/)，这一发现为 APOE4 携带者的潜在干预提供了方向，目前仍处于基础研究阶段，尚未进入人体试验。
 
-据 [Lifespan.io 的报道](https://lifespan.io/nucleolar-aging-may-overwhelm-cells-protein-handling/)，研究人员提出，衰老过程中核仁（nucleolus）扩大导致核糖体过度生产，可能超出细胞的蛋白质质量控制能力。核仁是细胞核内负责制造核糖体的“工厂”，而核糖体是合成蛋白质的机器；当其产量激增时，错误折叠蛋白易聚集，引发“蛋白质稳态失衡”（loss of proteostasis）——这是衰老相关疾病的核心机制之一。研究在秀丽隐杆线虫中发现，抑制核仁调控因子 NCL-1 会导致大量蛋白质变不溶，并削弱线粒体功能与热应激耐受；若将结果外推到人脑衰老，尚需哺乳动物实验验证。
+[![来源配图：What a longevity gene gains in translation](https://longevity.technology/wp-content/uploads/2026/12/what-a-longevity-gene-gains-in-translation-hero-1200x800-1-1024x683.jpg)](https://longevity.technology/news/what-a-longevity-gene-gains-in-translation/)
 
-[![来源配图：Nucleolar Aging May Overwhelm Cells’ Protein Handling](https://lifespan.io/wp-content/uploads/2026/12/Cells-262x187.png)](https://lifespan.io/nucleolar-aging-may-overwhelm-cells-protein-handling/)### 4. **4. 长期吸烟人群的“生物年龄”加速增长，与燃煤污染暴露相关**
-据 [News-Medical 的报道](https://www.news-medical.net/news/20261221/Coal-plant-pollution-linked-to-faster-aging-in-Indian-women.aspx)，在印度法拉卡燃煤电厂下风向居住的女性，其生物年龄指标显示衰老速度快于男性。生物年龄是通过表型（如DNA甲基化模式）估算的生理年龄，与实际出生年龄的差距可反映环境与生活方式对健康的影响。该研究指出空气污染与加速衰老有关，但未说明具体测量方法及个体暴露水平，无法推断个人风险。
+### 3. AI 病理切片审核框架 Countersign 提升了阴性结果可信度
 
-### 4. **5. 2型糖尿病患者存活时间延长，但带病生存年数大幅上升**
+在 AI 辅助病理诊断中，发现病灶容易，报告"未发现病灶"却难以核实——因为没人知道 AI 究竟看了多少组织。这篇[预印本](https://papers.cool/arxiv/2612.37636)提出的 SlideTwin + Countersign 框架，通过记录 AI 的每一次视野扫描来解决这个问题。研究者测试发现，不受约束时 AI 的正确阴性答案平均只覆盖了 1.6% 的组织面积；在 CAMELYON17 乳腺癌转移检测基准上，12 个 AI 系统的平均均衡准确率从 49.3% 提升至 63.7%。论文还发现大语言模型评判者容易被"已完整筛查"的无依据声明误导。目前这是在标准数据集上的评测结果，尚未在临床部署中验证。
 
-据 [News-Medical 的报道](https://www.news-medical.net/news/20261221/Living-longer-with-type-2-diabetes-may-come-at-a-growing-cost.aspx)，对24个西欧国家1990至2023年数据的分析显示，2型糖尿病导致的早逝年数下降14.9%，但因低体力活动引发的伤残年数却上升63.5%。到2023年，伤残已占全部健康生命年损失的59%，远高于1990年的43%。这一变化说明，公共卫生进步延长了患者生存期，但生活质量挑战加重；结果基于人群层面，不能直接换算为个体预后。
+### 4. 多智能体 AI 框架分析细胞通讯网络
 
-[![来源配图：Living longer with type 2 diabetes may come at a growing cost](https://www.news-medical.net/images/news/ImageForNews_854994_17978956625565503.jpg)](https://www.news-medical.net/news/20261221/Living-longer-with-type-2-diabetes-may-come-at-a-growing-cost.aspx)### 6. **6. 高校本科生用蛋白质工程方法，锁定SIRT7调控肺癌的关键位点**
-据 [GEN 的报道](https://www.genengnews.com/topics/cancer/undergrad-researcher-engineers-proteins-to-study-lung-carcinoma/)，斯坦福本科生 Brian Bahr Goldshtein 在高年级期间通过工程化改造SIRT7蛋白，筛选出仅丢失对组蛋白H3K36ac去乙酰化活性的10点突变体。SIRT7是一种依赖NAD⁺的去乙酰化酶，与癌症、衰老及代谢有关；该突变体可分离功能，证实其H3K36ac活性主导了肺癌细胞增殖与集落形成表型。此工作为后续靶向设计提供了分子工具，仍属细胞与分子机制探索阶段，未进入动物或人体试验。
+细胞之间通过配体和受体（可理解为发送信号的"钥匙"和接收信号的"锁"）互相通讯，这些信号链路出错与癌症和神经退行性疾病密切相关，但从海量单细胞数据中找出哪些链路真正重要一直费时费力。这篇[预印本](https://papers.cool/arxiv/2612.35868)介绍的 MCRN-agent，让研究者用自然语言提问来探索细胞间的调控网络；它综合 12 个数据库和多种统计方法的结果进行交叉验证，并在乳腺癌和阿尔茨海默病数据中找到了有多方证据支持的信号交互。这是计算工具层面的研究，发现的交互链路还需要实验验证。
 
-[![来源配图：Undergrad Researcher Engineers Proteins to Study Lung Carcinoma](https://www.genengnews.com/wp-content/uploads/2026/12/HERO-IMAGE-small-177x300.png)](https://www.genengnews.com/topics/cancer/undergrad-researcher-engineers-proteins-to-study-lung-carcinoma/)### 7. **7. 冷冻MRI基础模型与解剖特征模型结合，提升脑龄预测精度**
-据 [论文预印本](https://papers.cool/arxiv/2612.32929)，研究团队提出一种混合框架：用多层感知机（MLP）处理可解释的形态测量指标（如皮层厚度），再叠加一个预训练好、参数冻结的3D-Neuro-SimCLR模型的表征输出。在多中心OpenBHB数据集的健康受试者中，该方法平均绝对误差为2.816岁，优于单一模型（3.054岁和3.382岁）。脑龄差值（预测年龄减实际年龄）是当前评估脑健康常用的生物标志物，但尚无共识说明差值每增减1年具体对应哪些临床风险。
+### 5. 基因组分析加速工具 ContextOnce 大幅压缩计算时间
 
-### 5. **8. AI代理 benchmark 评测发现：现有模型在真实遗传发现中仅过半任务端到端完成**
+用 AI 模型预测基因变异对功能的影响，往往要对一个基因座上成千上万条人类单倍型（即一个人从父母各继承的一套基因序列版本）逐一计算，但大多数单倍型只在少数几个位点有差异，重复计算浪费大量资源。这篇[预印本](https://papers.cool/arxiv/2612.37554)描述的 ContextOnce 方案，通过标记每段序列的"上下文指纹"避免重复运算：在 1000 个基因组项目的 6404 条单倍型测试中，处理速度比现有方案快 15.6 倍，整条染色体的 10.9 亿个窗口在两张 GPU 上 6.4 分钟内完成。这是针对 AI 基因组模型执行效率的方法改进，不直接产生新的生物学发现。
 
-据 [论文预印本](https://papers.cool/arxiv/2612.34691)，研究者构建 LiveGeneBench 基准，将2022–2026年新发表的湿实验与临床发现转化为“时间锁定”的前瞻性任务，测试AI代理能否在预设知识限制下完成端到端遗传因果推断。最强模型（GPT-6.3-Astra）仅完成53.8%的任务，瓶颈在于证明机制、非编码变异推理与歧义下主动中止。该评测强调，当前AI尚难替代科研人员的逻辑推理与实验设计能力，主要作为增强工具使用。
+### 6. 女性对阿尔茨海默早期脑部变化的耐受力高于男性
 
-### 6. **9. Enzyme反应生成新方法：ZymPro显式建模过渡态，提高酶兼容性排序准确率**
+女性患阿尔茨海默病的概率约是男性的两倍，但[据 News-Medical 的报道](https://www.news-medical.net/news/20261222/Women-show-greater-resilience-to-early-brain-changes-in-Alzheimers.aspx)，有新证据显示，女性在疾病早期的病理变化对认知功能的冲击相对较小，这可能导致她们的诊断和干预时机被推迟。这一发现说明以同一套标准追踪男女两性的早期病情进展可能存在偏差，具体样本量和研究设计的细节待核查。
 
-据 [论文预印本](https://papers.cool/arxiv/2612.34323)，研究者提出 ZymPro，首次在生成模型中显式建模酶促反应的过渡态几何结构。它通过计算反应路径的能量监督，用新型“过程校正扩散”将去噪预测拉向过渡态参考构型，再迁移知识辅助产物生成与酶匹配排序。在对 unseen 反应规则的酶兼容性排名中，ZymPro表现突出，但测试未涉及人体细胞环境，能否预测真实药效仍待实验验证。
+### 7. 迪拜成立全球首个专门针对长寿产业的监管机构
 
-### 7. **10. UAE首次在GITEX设立独立长寿专题舞台，标志产业进入实操阶段**
+据 [Longevity.Technology 的报道](https://longevity.technology/news/dubais-longevity-regulator-wants-the-evidence-behind-the-advert/)，迪拜长寿局（DLA）宣布将于 2027 年第一季度推出首个监管框架及最小可行产品（MVP）测试计划——这意味着在迪拜宣传抗衰产品或服务，将需要提供科学证据支撑，而不只是营销说辞。该机构依据 2026 年第 17 号法律设立，距批准成立不足一年。这是监管层面的动向，不代表任何具体长寿干预手段的疗效已被验证。
 
-据 [Longevity.Technology 原创报道](https://longevity.technology/news/longevity-gets-its-own-stage-and-staging-ground/)，今年迪拜GITEX全球科技展首次设立“长寿”专属议程，由LIVX主办，涵盖生物技术与长寿科学议题。这反映中东地区正快速整合科研、资本与政策资源，将长寿科学从概念讨论推向项目孵化与监管框架建设；但会议议程本身不构成疗效或技术成熟度证据。
+[![来源配图：Dubai’s longevity regulator wants the evidence behind the advert](https://longevity.technology/wp-content/uploads/2026/12/dubai-longevity-regulator-evidence-behind-advert-hero-1200x800-1-1024x683.jpg)](https://longevity.technology/news/dubais-longevity-regulator-wants-the-evidence-behind-the-advert/)
 
-## **⚡ 产品与功能更新**
+### 8. 蛋白质结构学习工具 AlphaSurf 去掉了耗时预处理步骤
 
-[![来源配图：Longevity gets its own stage – and staging ground](https://longevity.technology/wp-content/uploads/2026/12/Longevity-gets-its-own-stage-and-staging-ground-01-Hero-1024x683.jpg)](https://longevity.technology/news/longevity-gets-its-own-stage-and-staging-ground/)### **rsinghlab/TimeFlies：果蝇头部snRNA-seq衰老时钟开源工具**
-GitHub 项目 [rsinghlab/TimeFlies](https://github.com/rsinghlab/TimeFlies) 提供针对果蝇头部单细胞核RNA测序（snRNA-seq）数据的衰老预测模型，配套代码对应Tennant等人2026年发表于《Scientific Reports》的研究。它基于已发表数据训练，可对新样本输出估计的生理年龄；适合衰老研究中果蝇模型的标准化分析。当前Stars数为2，许可证与部署依赖见仓库说明，尚未提供在线使用入口。
+分析蛋白质表面形状是药物发现的重要环节，以往需要先把蛋白质表面转换成三角网格，计算开销大。这篇[预印本](https://papers.cool/arxiv/2612.37254)的 AlphaSurf 用一种叫 α-复形的几何结构替代传统网格，可以在训练过程中实时计算，配套代码已发布在 [GitHub](https://github.com/VictorGtn/AlphaSurf)。论文称在蛋白质功能预测任务上性能与传统方法相当，同时省去了预处理瓶颈。这是方法工具层面的改进，实际预测能力需在各类蛋白质任务上进一步验证。
+
+---
 
 ## **🧪 前沿研究**
 
-### **语义感知的单细胞表示框架：SPORE让细胞身份更易读**
+### 图扩散模型补全代谢通路空白
 
-据 [论文预印本](https://papers.cool/arxiv/2612.34783)，SPORE 是一种单细胞模型的后训练框架，通过整合基因语义嵌入对齐、本体感知的细胞标签与结构化生物上下文约束，使预训练模型产出的隐层表征更清晰地分离细胞类型、组织背景与功能通路信息。测试表明，其在未做任务专用微调的情况下，仍优于同类方法在下游迁移任务中的表现。该工作面向工具开发者，旨在提升模型结果的可解释性与复用性，尚未报告具体生物学新发现。
+代谢通路（细胞内一系列化学反应的完整链条）的已知数据库至今仍不完整，存在许多"断头路"。这篇[预印本](https://papers.cool/arxiv/2612.36060)用图扩散模型——一种在分子关系网络上做生成推断的 AI 方法——对人类和大肠杆菌的代谢图谱进行补全测试，生成的候选通路与基因共表达独立证据的吻合程度是随机对照的 1.6 到 2.3 倍，并为 42 种"断头"代谢物提出了修复建议。这是计算预测，提出的候选反应还需要实验验证。
+
+### 肽段测序新框架 FreeDIA 无需数据库参照
+
+质谱技术可以从血液或组织样本中读出蛋白质的片段序列（肽段），通常依赖已有数据库做参照，但许多未知肽段因此被漏掉。[FreeDIA 预印本](https://papers.cool/arxiv/2612.36468)提出用色谱信号（即肽段随时间洗脱的强度曲线）作为无需数据库的预训练监督，让模型学会从混合质谱中分离和解读信号。在两个数据集的未知肽段泛化测试中取得了当前最优结果，代码已发布在 [GitHub](https://github.com/dmis-lab/FreeDIA)。这是方法研究，尚未在大规模临床蛋白质组学流程中验证。
+
+---
+
+## **◎ 行业变化与个人影响**
+
+### 免疫学家 Derya Unutmaz 谈 AI 与逆转衰老
+
+杰克逊实验室免疫学教授 Derya Unutmaz 在接受 [Lifespan.io 的长篇专访](https://lifespan.io/derya-unutmaz-on-how-ai-will-defeat-aging/)中，系统阐述了他对 AI 加速生命科学的判断：他认为 GLP-1 类药物（一类最初用于糖尿病的激素类似物，近年发现对心脏和免疫系统也有影响）已经在延长平均寿命，肌肉和骨骼药物会是下一波；"长寿逃逸速度"——即每活一年，科学进步为你多争取的预期寿命超过一年——他预计在八到十年内可达到。访谈中他明确区分了"减缓衰老"和"逆转衰老"两件难度不同的事，也承认临床试验周期是当前最大瓶颈。这是个人观点和预测，不是已发表的研究结论。
+
+[![来源配图：Derya Unutmaz on How AI Will Defeat Aging](https://lifespan.io/wp-content/uploads/2026/12/Derya_Unutmaz_LRI_Interview26-262x187.png)](https://lifespan.io/derya-unutmaz-on-how-ai-will-defeat-aging/)
+
+---
 
 ## **⌘ 开源 TOP 项目**
 
-### rsinghlab/TimeFlies：果蝇头部snRNA-seq衰老时钟工具  
+### stevanjokic/rws-ppg-datasets-vascular：用手机摄像头采集的脉搏信号数据集
 
-[rsinghlab/TimeFlies](https://github.com/rsinghlab/TimeFlies) 提供针对果蝇头部单细胞核RNA测序（snRNA-seq）数据的衰老预测模型，配套代码对应Tennant等人2026年发表于《Scientific Reports》的研究。它基于已发表数据训练，可对新样本输出估计的生理年龄；适合衰老研究中果蝇模型的标准化分析。当前Stars数为2，许可证与部署依赖见仓库说明，尚未提供在线使用入口。
+这个[仓库](https://github.com/stevanjokic/rws-ppg-datasets-vascular)提供两个大规模 PPG 数据集——PPG 是光电容积脉搏波，原理是手机摄像头照射皮肤，通过血流引起的光反射变化记录脉搏信号。数据来自超过一百万条真实场景（非实验室受控）的录像，标注了血管形态分类和血管生物年龄回归两类任务。适合做脉搏信号处理、生物年龄估算或血管健康研究的开发者使用；仓库最近活跃于 2026 年 12 月 15 日，Stars 3，许可证和完整数据文档情况需进入仓库核查。
 
-## **◉ 社媒精选**
+### Jaaiwanth/brain-age-fairness-xai：脑年龄预测的公平性与可解释性研究
 
-（当日无符合真实原帖标准的社媒内容，该栏省略）
-
-## **😄 AI趣闻**
-
-（当日无合格素材，该栏省略）
-
-## **❓ 相关问题**
-
-### Q：APOE2保护机制的发现，是否意味着很快能开发出类似效果的药物？  
-
-**A**：目前仅在分子机制层面初步揭示原因，尚未在细胞或动物模型中验证干预效果。据 [News-Medical 报道](https://www.news-medical.net/news/20261221/Study-uncovers-how-APOE2-protects-against-Alzheimers-disease.aspx)，这是基础科学发现的第一步，从理解机制到可用药仍有很长距离，需后续多个阶段的实验验证。
-
-### Q：TimeFlies 工具能用于人类衰老时钟分析吗？  
-
-**A**：不能。项目明确用于果蝇（Drosophila）头部 snRNA-seq 数据；人类衰老时钟需不同训练数据与特征工程。据 [GitHub 仓库描述](https://github.com/rsinghlab/TimeFlies) 与所引文献，该工具仅适用于模式生物果蝇研究场景。
+这个[仓库](https://github.com/Jaaiwanth/brain-age-fairness-xai)基于 IXI MRI 数据集，对两个脑年龄预测模型（SFCN 和 DeepBrainNet）进行了微调，核心关注点是预测结果在不同性别和不同扫描设备之间的公平性，同时引入可解释 AI 分析模型依据。脑年龄是用脑结构影像估算的参考年龄，与实际年龄的差值是研究大脑健康状态的一个指标，但单次差值不能直接解释为某个人大脑已加速老化。适合研究医学 AI 偏差或脑影像分析的开发者参考；Stars 1，仓库最近活跃于 2026 年 12 月 15 日，运行环境和许可证需自行核查。
