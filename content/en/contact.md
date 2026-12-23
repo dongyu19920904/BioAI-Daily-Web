@@ -4,49 +4,49 @@ type: page
 sidebar:
   exclude: true
 ---
-# Contact Us at Aivora
+# Contact Aivora
 
-Thanks for visiting the Aivora AI Newsletter! We truly value your feedback and suggestions.
+Thanks for visiting the Aivora AI Newsletter! We genuinely value your feedback and suggestions.
 
-Got questions, partnership ideas, or need support with AI tool accounts? Reach out to us via any of the channels below.
+If you have questions, partnership proposals, or need support for AI tool accounts, reach out to us via the channels below.
 
 ---
 
-## 📬 Get in Touch
+## 📬 Contact Methods
 
-### WeChat Customer Support
+### Customer Service WeChat
 
-**WeChat ID: aiwoola**
+**WeChat ID: `aiwoola`**
 
-Scan or search to add our support rep for:
-- Shopping assistance for AI tool accounts 🛒  
-- Technical troubleshooting and usage help 💡  
-- Business partnership discussions 🤝  
-- Content submissions and feedback 📰  
+Scan or search to add our customer service for:
+- Shopping assistance with AI tool accounts
+- Technical troubleshooting for product usage
+- Business partnership discussions
+- Content submissions and feedback
 
-### Email Support
+### Email
 
 **Email: [support@aivora.cn](mailto:support@aivora.cn)**
 
 Ideal for:
-- Detailed technical inquiries  
-- Business partnership proposals  
-- Bulk purchase pricing requests  
+- In-depth technical inquiries
+- Business partnership proposals
+- Bulk purchase quotations
 
 ### Official Website
 
 **[https://aivora.cn](https://aivora.cn)**
 
-Check out the site to learn about:
-- Current account plan pricing  
-- Service terms and guarantees  
-- Step-by-step usage guides  
+Check out the site for:
+- Current account package pricing
+- Terms of service and guarantees
+- User onboarding guides
 
 ---
 
-## ⏰ Support Hours
+## ⏰ Service Hours
 
-- **WeChat support availability**: 9:00 AM – 11:00 PM daily (GMT+8)  
+- **WeChat support availability**: 9:00 AM – 11:00 PM (GMT+8), daily  
 - **Email response time**: Within 24 hours  
 
-We’re committed to fast, thoughtful service — every user matters! 😊
+We’re committed to swift responses and top-tier service for every user!

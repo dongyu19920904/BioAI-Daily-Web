@@ -8,92 +8,92 @@ description: Daily AI + longevity news and insights, tracking aging biology, rej
 cascade:
   type: docs
 ---
-## **Summary for Today**
+## **Today’s Summary**
 
 ```
-A simple EHR prompt can cut high-dose opioid prescriptions by nearly half.
-The APOE2 gene variant may protect the brain against Alzheimer’s by modulating specific molecular pathways.
-Both findings are based on observational or early exploratory data—no direct evidence yet shows patient benefit from interventions.
+A simple EHR prompt can cut high-dose opioid prescriptions by nearly half.  
+The APOE2 gene variant may protect the brain from Alzheimer’s via regulation of a specific molecular pathway.  
+Both findings are based on observational or early exploratory data — direct evidence of patient benefit from intervention is still lacking.  
 ```
 
-## **🔥 Top 7 Highlights Today**
+## **📊 Today’s Top 7**
 
-### 1. **Simple EHR prompts slash high-dose opioid prescriptions by nearly 50%**
+### 1. **Simple EHR prompts cut high-dose opioid prescriptions by nearly 50%**
 
-Per [News-Medical](https://www.news-medical.net/news/20261221/EHR-based-intervention-reduces-high-dose-opioid-prescribing-by-nearly-5025.aspx), an intervention study embedded concise prompts into electronic health records (EHRs), nudging clinicians to reevaluate opioid prescriptions. Overall prescribing dropped ~20%, and high-dose prescriptions fell ~50% among patients on long-term, high-dose therapy. EHR nudges—behavioral “nudging” interventions—alter how information is presented to influence clinical decisions. While this offers real-world evidence for non-pharmacological approaches to curb opioid misuse, there’s currently no data on impacts to pain control or adverse events.
+Per [News-Medical](https://www.news-medical.net/news/20261221/EHR-based-intervention-reduces-high-dose-opioid-prescribing-by-nearly-5025.aspx), an intervention study added brief prompts to electronic health records (EHRs), prompting clinicians to re-evaluate opioid prescriptions. Overall prescribing dropped ~20%, while high-dose prescriptions for long-term users fell by ~50%. These EHR nudges—behavioral “nudges” that subtly shape clinical decisions—offer real-world evidence for non-pharmacologic strategies to curb opioid overuse. That said, no data yet exist on how this affects patients’ pain control or adverse event rates.
 
-### 2. **How does the APOE2 gene shield the brain? New study pinpoints key molecular mechanisms**
+### 2. **How APOE2 shields the brain: study uncovers a key molecular mechanism**
 
-Per [News-Medical](https://www.news-medical.net/news/20261221/Study-uncovers-how-APOE2-protects-against-Alzheimers-disease.aspx), scientists at the Buck Institute for Research on Aging found that individuals carrying two copies of the APOE2 variant show strong resistance to Alzheimer’s disease—potentially due to regulation of specific molecular pathways. APOE encodes apolipoprotein E, involved in cholesterol transport; its ε2 variant (APOE2) is less associated with Alzheimer’s than the more common ε3 and ε4 variants. This work offers initial mechanistic insights but hasn’t yet translated into therapeutic strategies and remains at the basic research stage.
+Scientists at the Buck Institute for Aging report in [News-Medical](https://www.news-medical.net/news/20261221/Study-uncovers-how-APOE2-protects-against-Alzheimers-disease.aspx) that individuals carrying two copies of the APOE2 allele show strong resistance to Alzheimer’s disease—potentially due to modulation of a specific pathway. APOE encodes apolipoprotein E, which shuttles cholesterol; its ε2 variant (APOE2) is less linked to Alzheimer’s than the common ε3 and ε4 variants. While this study sheds light on the protective mechanism, translating those insights into clinical interventions remains unexplored — it’s still early-stage basic science.
 
-### 3. **Enlarged nucleoli with age may overwhelm the cellular protein-quality-control system**
+### 3. **Age-related nucleolar enlargement may overwhelm cellular protein-handling capacity**
 
-Per [Lifespan.io](https://lifespan.io/nucleolar-aging-may-overwhelm-cells-protein-handling/), researchers propose that age-related nucleolar expansion drives excess ribosome production, potentially exceeding the cell’s capacity for protein quality control. The nucleolus—the nucleus’s “ribosome factory”—builds ribosomes, the machines that synthesize proteins; when their output surges, misfolded proteins accumulate, triggering “loss of proteostasis,” a core mechanism in age-related diseases. In *C. elegans*, inhibiting the nucleolar regulator NCL-1 caused massive protein insolubilization, impaired mitochondrial function, and reduced热 (heat) stress tolerance. Extrapolating these findings to human brain aging still requires validation in mammalian models.
+Per [Lifespan.io](https://lifespan.io/nucleolar-aging-may-overwhelm-cells-protein-handling/), researchers propose that nucleolar expansion during aging drives ribosome overproduction — potentially exceeding the cell’s protein quality-control capacity. The nucleolus, the nucleus’s ribosome “factory,” becomes hyperactive with age, raising the risk of misfolded-protein aggregation and proteostasis collapse — a core hallmark of age-related disease. In *C. elegans*, inhibiting the nucleolar regulator NCL-1 caused widespread protein insolubility and impaired mitochondrial function and heat-stress resistance. Extrapolating to human brain aging will require validation in mammalian models.
 
-[![Source figure: Nucleolar Aging May Overwhelm Cells’ Protein Handling](https://lifespan.io/wp-content/uploads/2026/12/Cells-262x187.png)](https://lifespan.io/nucleolar-aging-may-overwhelm-cells-protein-handling/)  
-### 4. **Long-term smoking accelerates biological aging, and coal pollution may amplify this effect**
+[![Source: Nucleolar Aging May Overwhelm Cells’ Protein Handling](https://lifespan.io/wp-content/uploads/2026/12/Cells-262x187.png)](https://lifespan.io/nucleolar-aging-may-overwhelm-cells-protein-handling/)  
+### 4. **Long-term smoking linked to accelerated biological aging, especially with coal pollution exposure**
 
-Per [News-Medical](https://www.news-medical.net/news/20261221/Coal-plant-pollution-linked-to-faster-aging-in-Indian-women.aspx), women residing downwind of the Farakka coal power plant in India show faster biological aging, measured via phenotypic age—often inferred from DNA methylation patterns. This metric reflects cumulative physiological wear-and-tear, diverging from chronological age and revealing how environment and lifestyle impact health. Though the study links air pollution to accelerated aging, it lacks detailed exposure metrics and measurement methodology, limiting individual risk inference.
+Per [News-Medical](https://www.news-medical.net/news/20261221/Coal-plant-pollution-linked-to-faster-aging-in-Indian-women.aspx), women living downwind of the Farakka coal power plant in India show accelerated biological aging — measured via epigenetic clocks such as DNA methylation patterns — compared to men. Biological age reflects physiological wear-and-tear, diverging from chronological age in response to environmental and lifestyle stressors. Though the study ties air pollution to aging, it doesn’t specify exposure metrics or individual-level data, limiting personal risk inference.
 
-### 5. **Longer survival for people with type 2 diabetes—but far more years lived with disability**
+### 5. **Type 2 diabetes survival improves, but disability burden grows**
 
-Per [News-Medical](https://www.news-medical.net/news/20261221/Living-longer-with-type-2-diabetes-may-come-at-a-growing-cost.aspx), analysis of data from 24 Western European countries (1990–2023) shows a 14.9% decline in premature deaths from type 2 diabetes, yet disability years rose 63.5%—largely driven by low physical activity. By 2023, disability accounted for 59% of total healthy life-year loss, up from 43% in 1990. This shift suggests public health advances extend survival but amplify quality-of-life challenges. Bear in mind: these are population-level trends—not individual prognoses.
+Per [News-Medical](https://www.news-medical.net/news/20261221/Living-longer-with-type-2-diabetes-may-come-at-a-growing-cost.aspx), analysis of data from 24 Western European countries (1990–2023) shows a 14.9% decline in premature deaths from type 2 diabetes, yet a 63.5% rise in disability years driven by low physical activity. By 2023, disability accounted for 59% of total healthy life-year loss — up from 43% in 1990. This shift highlights how public health gains extend lifespan, but quality-of-life challenges intensify. Remember: population-level trends don’t predict individual outcomes.
 
-[![Source figure: Living longer with type 2 diabetes may come at a growing cost](https://www.news-medical.net/images/news/ImageForNews_854994_17978956625565503.jpg)](https://www.news-medical.net/news/20261221/Living-longer-with-type-2-diabetes-may-come-at-a-growing-cost.aspx)  
+[![Source: Living longer with type 2 diabetes may come at a growing cost](https://www.news-medical.net/images/news/ImageForNews_854994_17978956625565503.jpg)](https://www.news-medical.net/news/20261221/Living-longer-with-type-2-diabetes-may-come-at-a-growing-cost.aspx)  
 ### 6. **Undergrad uses protein engineering to pinpoint SIRT7’s key role in lung cancer**
 
-Per [GEN](https://www.genengnews.com/topics/cancer/undergrad-researcher-engineers-proteins-to-study-lung-carcinoma/), Stanford undergraduate Brian Bahr Goldshtein engineered SIRT7—a NAD⁺-dependent deacetylase linked to cancer, aging, and metabolism—during his senior year, identifying a ten-point mutant that selectively loses activity toward histone H3K36ac. This functional separation confirmed that H3K36ac deacetylation drives lung cancer cell proliferation and colony formation. The work supplies a crucial molecular tool for future targeted design but remains confined to cell-based mechanistic studies—no animal or human trials yet.
+Per [GEN](https://www.genengnews.com/topics/cancer/undergrad-researcher-engineers-proteins-to-study-lung-carcinoma/), Stanford undergrad Brian Bahr Goldshtein engineered a SIRT7 mutant lacking only its H3K36ac deacetylase activity — a ten-point mutant that uncouples SIRT7’s functions. As an NAD⁺-dependent deacetylase, SIRT7 is implicated in cancer, aging, and metabolism. His work confirms that H3K36ac activity drives lung cancer cell proliferation and colony formation, providing a precise tool for future targeted development. Still strictly in the cell- and molecular-modeling phase — no animal or human trials yet.
 
-[![Source figure: Undergrad Researcher Engineers Proteins to Study Lung Carcinoma](https://www.genengnews.com/wp-content/uploads/2026/12/HERO-IMAGE-small-177x300.png)](https://www.genengnews.com/topics/cancer/undergrad-researcher-engineers-proteins-to-study-lung-carcinoma/)  
+[![Source: Undergrad Researcher Engineers Proteins to Study Lung Carcinoma](https://www.genengnews.com/wp-content/uploads/2026/12/HERO-IMAGE-small-177x300.png)](https://www.genengnews.com/topics/cancer/undergrad-researcher-engineers-proteins-to-study-lung-carcinoma/)  
 ### 7. **Hybrid冷冻 MRI model boosts brain-age prediction accuracy**
 
-Per [preprint](https://papers.cool/arxiv/2612.32929), a hybrid framework combines a multilayer perceptron (MLP) processing interpretable morphometric metrics (e.g., cortical thickness) with frozen embeddings from a pre-trained 3D-Neuro-SimCLR model. On the multi-center OpenBHB dataset of healthy participants, this approach achieves a mean absolute error of 2.816 years—better than either standalone model (3.054 and 3.382 years). Brain age gap (predicted minus chronological age) is a widely used biomarker of brain health, yet consensus on the clinical implications of a ±1-year gap remains elusive.
+Per [preprint](https://papers.cool/arxiv/2612.32929), a hybrid framework combines a multilayer perceptron (MLP) processing interpretable morphometric features (e.g., cortical thickness) with frozen embeddings from a pre-trained 3D-Neuro-SimCLR model. On the multi-center OpenBHB dataset, it achieves an MAE of 2.816 years — better than either model alone (3.054 and 3.382 years). Brain age gap (predicted minus chronological age) is a widely used biomarker of brain health, though clinical interpretation of a ±1-year deviation remains inconsistent across studies.
 
-### 8. **AI-agent benchmark reveals current models struggle in real-world genetic discovery**
+### 8. **AI agent benchmark reveals: current models struggle in real-world genetic discovery**
 
-Per [preprint](https://papers.cool/arxiv/2612.34691), researchers created LiveGeneBench—a benchmark that turns 2022–2026 wet-lab and clinical genetic discoveries into “time-locked” prospective tasks, testing whether AI agents can complete end-to-end causal inference under strict knowledge constraints. The top model (GPT-6.3-Astra) succeeded in just 53.8% of tasks; key bottlenecks included mechanistic proof, non-coding variant inference, and ambiguity-driven early termination. This evaluation underscores that current AI tools excel as assistants but can’t yet replace human researchers’ logical reasoning and experimental design.
+Per [preprint](https://papers.cool/arxiv/2612.34691), researchers introduced LiveGeneBench — a benchmark built around *prospective*, time-locked tasks derived from wet-lab and clinical discoveries published between 2022 and 2026. The best model (GPT-6.3-Astra) completed only 53.8% of tasks end-to-end. Bottlenecks included mechanistic proof, non-coding variant reasoning, and deciding when to abort under ambiguity. In short: today’s AI remains a powerful assistant, not a replacement, for human scientists.
 
-### 9. **ZymPro: A new enzyme-reaction generator with explicit transition-state modeling**
+### 9. **ZymPro: a new enzyme-reaction generative model with explicit transition-state modeling**
 
-Per [preprint](https://papers.cool/arxiv/2612.34323), ZymPro is the first generative model to explicitly model the transition-state geometry of enzymatic reactions. By energy-supervised “process-corrected diffusion,” it nudges denoising predictions toward reference transition-state conformations, then transfers knowledge to product generation and enzyme compatibility ranking. ZymPro outperforms baselines in predicting enzyme compatibility for unseen reaction rules—but the tests were in silico; no cell-based or in vivo validation yet means clinical relevance remains unproven.
+Per [preprint](https://papers.cool/arxiv/2612.34323), ZymPro is the first generative model to explicitly simulate the transition-state geometry of enzyme-catalyzed reactions. It uses energy-based supervision of reaction paths and a novel “process-corrected diffusion” scheme to pull denoising predictions toward transition-state references, then transfers knowledge to product generation and enzyme compatibility ranking. ZymPro excels at ranking enzyme compatibility for unseen reaction rules — but validation remains in silico or in vitro; human-cell relevance and therapeutic predictivity are still unproven.
 
-### 10. **UAE debuts standalone longevity stage at GITEX—signaling real-world industry maturation**
+### 10. **UAE launches first dedicated longevity stage at GITEX — a sign the field is maturing**
 
-Per [Longevity.Technology](https://longevity.technology/news/longevity-gets-its-own-stage-and-staging-ground/), this year’s GITEX Global Tech Expo in Dubai introduced a dedicated longevity agenda, hosted by LIVX and covering biotech and longevity science topics. It reflects the Middle East’s rapid convergence of research, capital, and policy to move longevity science from concept to孵化 (incubation) and regulatory framework building. Still, a conference agenda ≠ clinical efficacy or technology readiness.
+Per [Longevity.Technology](https://longevity.technology/news/longevity-gets-its-own-stage-and-staging-ground/), this year’s GITEX Global in Dubai introduced a standalone “Longevity” track, hosted by LIVX and covering biotech and longevity science topics. The move signals rapid consolidation of research, capital, and policy efforts across the Middle East — moving longevity from conceptual talks toward real-world pilot projects and regulatory frameworks. That said, a conference agenda is not proof of efficacy or technological readiness.
 
 ## **⚡ Product & Feature Updates**
 
-[![Source figure: Longevity gets its own stage – and staging ground](https://longevity.technology/wp-content/uploads/2026/12/Longevity-gets-its-own-stage-and-staging-ground-01-Hero-1024x683.jpg)](https://longevity.technology/news/longevity-gets-its-own-stage-and-staging-ground/)  
-### **rsinghlab/TimeFlies: A fruit-fly-head snRNA-seq aging clock**
+[![Source: Longevity gets its own stage – and staging ground](https://longevity.technology/wp-content/uploads/2026/12/Longevity-gets-its-own-stage-and-staging-ground-01-Hero-1024x683.jpg)](https://longevity.technology/news/longevity-gets-its-own-stage-and-staging-ground/)  
+### **rsinghlab/TimeFlies: a fruit-fly-head snRNA-seq aging clock tool**
 
-GitHub project [rsinghlab/TimeFlies](https://github.com/rsinghlab/TimeFlies) delivers an aging-prediction model tailored to *Drosophila* head single-nucleus RNA-seq (snRNA-seq) data—backed by code from Tennant et al.’s 2026 *Scientific Reports* paper. Trained on published data, it estimates physiological age for new samples, supporting standardized aging analyses in fly models. Currently at 2 stars; license and deployment dependencies are in the repo, and there’s no web interface yet.
+The GitHub repo [rsinghlab/TimeFlies](https://github.com/rsinghlab/TimeFlies) provides an aging-prediction model trained on *Drosophila* head single-nucleus RNA-seq data. Its code accompanies Tennant et al.’s 2026 paper in *Scientific Reports*. Given new samples, it outputs estimated physiological age — useful for standardizing age-estimation workflows in fly-based aging research. Currently at 2 stars; license and deployment dependencies are detailed in the repo. No web interface is available yet.
 
 ## **🧪 Frontiers in Research**
 
-### **SPORE: A semantic-aware framework to make single-cell representations more interpretable**
+### **SPORE: a semantic-aware framework for clearer single-cell representations**
 
-Per [preprint](https://papers.cool/arxiv/2612.34783), SPORE is a post-training framework that aligns gene semantic embeddings, leverages ontology-aware cell-type labels, and enforces structured biological-context constraints—making pre-trained model outputs better separate cell type, tissue context, and pathway activity. In downstream transfer tasks—without task-specific fine-tuning—it outperforms comparable methods. Targeted at tool developers, it aims to improve model interpretability and reuse; no novel biology has been reported yet.
+Per [preprint](https://papers.cool/arxiv/2612.34783), SPORE is a post-training framework that aligns gene semantic embeddings, imposes ontology-aware cell-type labels, and enforces structured biological context — making pre-trained cell-embedding models more interpretable. On downstream transfer tasks (without task-specific fine-tuning), it outperforms competing methods. The goal is tool development: improved interpretability and reusability. No novel biology has been reported yet.
 
 ## **⌘ Top Open-Source Projects**
 
-### **rsinghlab/TimeFlies: A fruit-fly-head snRNA-seq aging clock**
+### **rsinghlab/TimeFlies: a fruit-fly-head snRNA-seq aging clock tool**  
 
-[rsinghlab/TimeFlies](https://github.com/rsinghlab/TimeFlies) delivers an aging-prediction model tailored to *Drosophila* head single-nucleus RNA-seq (snRNA-seq) data—backed by code from Tennant et al.’s 2026 *Scientific Reports* paper. Trained on published data, it estimates physiological age for new samples, supporting standardized aging analyses in fly models. Currently at 2 stars; license and deployment dependencies are in the repo, and there’s no web interface yet.
+The GitHub repo [rsinghlab/TimeFlies](https://github.com/rsinghlab/TimeFlies) provides an aging-prediction model trained on *Drosophila* head single-nucleus RNA-seq data. Its code accompanies Tennant et al.’s 2026 paper in *Scientific Reports*. Given new samples, it outputs estimated physiological age — useful for standardizing age-estimation workflows in fly-based aging research. Currently at 2 stars; license and deployment dependencies are detailed in the repo. No web interface is available yet.
 
 ## **◉ Social Media Highlights**
 
-(No qualifying social-media posts today—section omitted)
+*(No qualifying social posts this day — section omitted)*
 
-## **🤖 Fun with AI**
+## **🤖 AI Fun**
 
-(No suitable素材 today—section omitted)
+*(No suitable content this day — section omitted)*
 
-## **❓ Related Questions**
+## **❓ FAQs**
 
-### **Q:** Does the discovery of APOE2’s protective mechanism mean a drug mimicking its effect is imminent?  
+### **Q: Does the APOE2 protection mechanism imply imminent drug development?**  
 
-**A:** Not yet. Mechanistic insights remain at the molecular level, with no cellular or animal-model validation of interventions. Per [News-Medical](https://www.news-medical.net/news/20261221/Study-uncovers-how-APOE2-protects-against-Alzheimers-disease.aspx), this is step one of basic discovery—bridge to drug development remains long and requires extensive downstream validation.
+**A**: Not yet. The study identifies a *correlation* at the molecular level — no intervention has been tested in cells or animals. As [News-Medical notes](https://www.news-medical.net/news/20261221/Study-uncovers-how-APOE2-protects-against-Alzheimers-disease.aspx), this is step one: understanding the mechanism. Turning that into a therapy requires years of iterative validation.
 
-### **Q:** Can the TimeFlies tool be used for human aging-clock analysis?  
+### **Q: Can TimeFlies be used for human aging clocks?**  
 
-**A:** No. It’s explicitly designed for *Drosophila* (fruit fly) head snRNA-seq data; human aging clocks require distinct training data and feature engineering. Per [the GitHub repo](https://github.com/rsinghlab/TimeFlies) and cited literature, TimeFlies is strictly for fruit-fly research.
+**A**: No. The tool is explicitly built for *Drosophila* head snRNA-seq data. Human aging clocks require different training cohorts, features, and calibration. As stated in the [GitHub repo description](https://github.com/rsinghlab/TimeFlies) and cited paper, this is a *Drosophila*-only tool.
