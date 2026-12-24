@@ -4,47 +4,47 @@ type: about
 sidebar:
   exclude: true
 ---
-## 🏠 About the AI Longevity Outlook Daily
+## 🏠 About AI Longevity Daily
 
-> **Your daily hub for AI + Longevity / Lifespan Extension / Aging Research news**
+> **Your daily feed for AI + Longevity / Life Extension / Aging Research**
 
-The AI Longevity Outlook Daily is a specialized news aggregator focused on the intersection of AI and longevity science — covering lifespan extension, aging, biological age, and rejuvenation. We help investors, product managers, entrepreneurs, and students stay up to speed on this fast-moving field with concise, timely updates.
+AI Longevity Daily is a newsletter platform focused on the intersection of AI with longevity, life extension, aging, biological age, and rejuvenation. It's built to help investors, product managers, founders, and students stay on top of what's happening in this niche — without the noise.
 
-### 🎯 Our mission
+### 🎯 What We're About
 
-- **Topic**: AI Longevity — with emphasis on longevity research, lifespan extension, aging biology, biological age, and rejuvenation
-- **Audience**: Investors, product managers, entrepreneurs, and students passionate about AI-driven advances in aging science
-- **Tone**: Professional yet approachable — like an informed friend sharing the latest industry insights
+- **Topic**: AI Longevity Science, covering longevity, life extension, aging, biological age, and rejuvenation
+- **Audience**: Investors, product managers, founders, and students interested in AI + longevity / aging research
+- **Vibe**: Professional but approachable — like a knowledgeable friend sharing what's worth knowing
 
-### ⭐ What we cover
+### ⭐ What We Cover
 
-Every day, we automatically curate the most impactful updates in AI Longevity:
+AI Longevity Daily automatically aggregates the latest developments in the field every day:
 
-#### 🧬 Core coverage areas
+#### 🧬 Core Coverage Areas
 
-- **🧬 Longevity Research**: Healthspan, lifespan extension, biogerontology
+- **🧬 Longevity Research**: Healthspan, lifespan extension, longevity biology
 - **🕰️ Aging Mechanisms**: Cellular senescence, mitochondria, autophagy, telomeres, epigenetic clocks
-- **💊 Lifespan Extension Interventions**: Senolytics, aging-cell clearance, biological age modulation, rejuvenation strategies
-- **🤖 AI in Drug Discovery for Longevity**: Compound screening, molecular generation, target prediction, platform models
-- **📊 Biological Age & Biomarkers**: Epigenetic aging clocks, age-related biomarkers, aging assessment tools
-- **🔬 Tools & Platforms for Aging Research**: Data infrastructure, computational models, and open-source tools tailored for longevity and aging science
+- **💊 Life Extension Interventions**: Anti-aging drugs, senolytic therapies, biological age intervention, rejuvenation strategies
+- **🤖 AI-Driven Drug Discovery for Longevity**: Drug screening, molecular generation, target prediction, platform models
+- **📊 Biological Age & Biomarkers**: Biological age clocks, age-related biomarkers, aging assessment
+- **🔬 Tools & Platforms**: Data platforms, models, and open-source tools serving longevity / aging research
 
-#### 📡 News sources
+#### 📡 Sources
 
-- 🔥 Industry-breaking headlines
-- 📦 Notable open-source projects
-- 📄 cutting-edge academic papers
-- 💬 Expert commentary and analysis
-- 🚀 New product features and capabilities
+- 🔥 Industry news and trending topics
+- 📦 Open-source project discoveries
+- 📄 Cutting-edge academic papers
+- 💬 Expert opinions and commentary
+- 🚀 Product and feature updates
 
-All content is automatically scraped, generated, and published using **Cloudflare Workers + AI**, ensuring speed, breadth, and consistency.
+All content is automatically fetched, generated, and published by **CloudFlare Workers + AI** — keeping things timely and comprehensive.
 
-### 🔗 Get in touch
+### 🔗 Get in Touch
 
-- **Website**: [https://news.aibioo.cn](https://news.aibioo.cn)  
-- **Email**: [dongyu199209@outlook.com](mailto:dongyu199209@outlook.com)  
-- **WeChat**: [prompt2333](https://wechat.com/prompt2333)
+- **Website**: [https://news.aibioo.cn](https://news.aibioo.cn)
+- **Email**: dongyu199209@outlook.com
+- **WeChat**: prompt2333
 
 ---
 
-**AI Longevity Outlook Daily — cut through the noise and get the latest AI + longevity breakthroughs, faster. 🧬⚡**
+**AI Longevity Daily — your fastest way to stay current on AI + longevity / life extension / aging research. 🧬**

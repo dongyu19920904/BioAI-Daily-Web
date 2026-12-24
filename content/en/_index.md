@@ -1,99 +1,91 @@
 ---
 linkTitle: AI生命延续学日报
-title: AI生命延续学日报 2026/12/22
+title: AI生命延续学日报 2026/12/23
 breadcrumbs: false
-next: /en/2026-12/2026-12-22
+next: /en/2026-12/2026-12-23
 description: Daily AI + longevity news and insights, tracking aging biology, rejuvenation,
   biological age, lifespan interventions, and related tools and models.
 cascade:
   type: docs
 ---
-## **Today’s Summary**
+## **Today's Summary**
 
 ```
-A simple EHR prompt can cut high-dose opioid prescriptions by nearly half.  
-The APOE2 gene variant may protect the brain from Alzheimer’s via regulation of a specific molecular pathway.  
-Both findings are based on observational or early exploratory data — direct evidence of patient benefit from intervention is still lacking.  
+An oral anti-inflammatory drug hit its Phase 2 endpoints, but the originally planned large cardiac study has been paused — next indication TBD.
+Women experience less cognitive impact from early Alzheimer's brain changes than men, which may push back when they get diagnosed.
+The anti-inflammatory trial only proved the drug can lower inflammation markers, not that doing so actually improves health outcomes.
 ```
 
-## **📊 Today’s Top 7**
+## **🔥 Top 8 Today**
 
-### 1. **Simple EHR prompts cut high-dose opioid prescriptions by nearly 50%**
+### 1. BGE-102 Hits Phase 2 Targets, But the Cardiac Trial Is on Hold
 
-Per [News-Medical](https://www.news-medical.net/news/20261221/EHR-based-intervention-reduces-high-dose-opioid-prescribing-by-nearly-5025.aspx), an intervention study added brief prompts to electronic health records (EHRs), prompting clinicians to re-evaluate opioid prescriptions. Overall prescribing dropped ~20%, while high-dose prescriptions for long-term users fell by ~50%. These EHR nudges—behavioral “nudges” that subtly shape clinical decisions—offer real-world evidence for non-pharmacologic strategies to curb opioid overuse. That said, no data yet exist on how this affects patients’ pain control or adverse event rates.
+BioAge Labs' oral anti-inflammatory BGE-102 hit its primary endpoint across all three dose groups in Phase 2 — it lowers hsCRP, an inflammation marker in the blood that reflects chronic low-grade inflammation and tends to creep up with age. According to [Longevity.Technology](https://longevity.technology/news/bioages-pill-quells-inflammation-now-it-has-to-pick-its-battles/), the trial was originally meant to lay the groundwork for a large cardiac health study, but that cardiac trial is now on pause. Measuring inflammation is easy; proving that suppressing it actually makes people healthier is the hard part, and BGE-102's next indication is still up in the air. 🧬
 
-### 2. **How APOE2 shields the brain: study uncovers a key molecular mechanism**
+[![Source image: BioAge's pill quells inflammation – now it has to pick its battles](https://longevity.technology/wp-content/uploads/2026/12/bioage-pill-quells-inflammation-pick-its-battles-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/bioages-pill-quells-inflammation-now-it-has-to-pick-its-battles/)
 
-Scientists at the Buck Institute for Aging report in [News-Medical](https://www.news-medical.net/news/20261221/Study-uncovers-how-APOE2-protects-against-Alzheimers-disease.aspx) that individuals carrying two copies of the APOE2 allele show strong resistance to Alzheimer’s disease—potentially due to modulation of a specific pathway. APOE encodes apolipoprotein E, which shuttles cholesterol; its ε2 variant (APOE2) is less linked to Alzheimer’s than the common ε3 and ε4 variants. While this study sheds light on the protective mechanism, translating those insights into clinical interventions remains unexplored — it’s still early-stage basic science.
+### 2. APOE2, the Longevity Gene, May Protect Against Alzheimer's Through Protein Synthesis Control
 
-### 3. **Age-related nucleolar enlargement may overwhelm cellular protein-handling capacity**
+APOE is one of the genes most closely tied to Alzheimer's risk: carrying two copies of the risk variant APOE4 puts you at the highest end of the probability range, while two copies of APOE2 drop your risk 87% compared to the common APOE3 combination — and 99.6% compared to APOE4 carriers. A Buck Institute team found that APOE2's protective effect may involve a factor that regulates protein synthesis and suppresses the hyperactivity of APOE4-associated neurons. As [Longevity.Technology reports](https://longevity.technology/news/what-a-longevity-gene-gains-in-translation/), the finding points toward potential interventions for APOE4 carriers, though it's still basic research with no human trials yet. 🧪
 
-Per [Lifespan.io](https://lifespan.io/nucleolar-aging-may-overwhelm-cells-protein-handling/), researchers propose that nucleolar expansion during aging drives ribosome overproduction — potentially exceeding the cell’s protein quality-control capacity. The nucleolus, the nucleus’s ribosome “factory,” becomes hyperactive with age, raising the risk of misfolded-protein aggregation and proteostasis collapse — a core hallmark of age-related disease. In *C. elegans*, inhibiting the nucleolar regulator NCL-1 caused widespread protein insolubility and impaired mitochondrial function and heat-stress resistance. Extrapolating to human brain aging will require validation in mammalian models.
+[![Source image: What a longevity gene gains in translation](https://longevity.technology/wp-content/uploads/2026/12/what-a-longevity-gene-gains-in-translation-hero-1200x800-1-1024x683.jpg)](https://longevity.technology/news/what-a-longevity-gene-gains-in-translation/)
 
-[![Source: Nucleolar Aging May Overwhelm Cells’ Protein Handling](https://lifespan.io/wp-content/uploads/2026/12/Cells-262x187.png)](https://lifespan.io/nucleolar-aging-may-overwhelm-cells-protein-handling/)  
-### 4. **Long-term smoking linked to accelerated biological aging, especially with coal pollution exposure**
+### 3. Countersign, an AI Pathology Audit Framework, Makes Negative Results More Trustworthy
 
-Per [News-Medical](https://www.news-medical.net/news/20261221/Coal-plant-pollution-linked-to-faster-aging-in-Indian-women.aspx), women living downwind of the Farakka coal power plant in India show accelerated biological aging — measured via epigenetic clocks such as DNA methylation patterns — compared to men. Biological age reflects physiological wear-and-tear, diverging from chronological age in response to environmental and lifestyle stressors. Though the study ties air pollution to aging, it doesn’t specify exposure metrics or individual-level data, limiting personal risk inference.
+In AI-assisted pathology, spotting lesions is the easy part — the tricky bit is verifying a "nothing found" report, because there's no way to tell how much tissue the AI actually looked at. The [preprint](https://papers.cool/arxiv/2612.37636) introducing SlideTwin + Countersign addresses this by logging every field of view the AI scans. Without constraints, the AI's correct negative answers covered only 1.6% of tissue on average; on the CAMELYON17 breast cancer metastasis detection benchmark, balanced accuracy across 12 AI systems jumped from 49.3% to 63.7%. The paper also found that LLM-based judges are easily fooled by unsupported "fully screened" claims. These are benchmark results — clinical deployment validation is still pending. 🔬
 
-### 5. **Type 2 diabetes survival improves, but disability burden grows**
+### 4. MCRN-Agent, a Multi-Agent AI Framework, Tackles Cell Communication Networks
 
-Per [News-Medical](https://www.news-medical.net/news/20261221/Living-longer-with-type-2-diabetes-may-come-at-a-growing-cost.aspx), analysis of data from 24 Western European countries (1990–2023) shows a 14.9% decline in premature deaths from type 2 diabetes, yet a 63.5% rise in disability years driven by low physical activity. By 2023, disability accounted for 59% of total healthy life-year loss — up from 43% in 1990. This shift highlights how public health gains extend lifespan, but quality-of-life challenges intensify. Remember: population-level trends don’t predict individual outcomes.
+Cells talk to each other through ligands and receptors — think of them as signal-sending "keys" and signal-receiving "locks." When these signaling pathways go wrong, the results include cancer and neurodegeneration, but picking out which links actually matter from massive single-cell datasets has always been a slog. The [preprint](https://papers.cool/arxiv/2612.35868) on MCRN-agent lets researchers explore intercellular regulatory networks using plain-language queries. It cross-validates findings across 12 databases and multiple statistical methods, and found multi-evidence-supported signaling interactions in both breast cancer and Alzheimer's datasets. This is a computational tool — the interactions it finds still need experimental confirmation. 🤖
 
-[![Source: Living longer with type 2 diabetes may come at a growing cost](https://www.news-medical.net/images/news/ImageForNews_854994_17978956625565503.jpg)](https://www.news-medical.net/news/20261221/Living-longer-with-type-2-diabetes-may-come-at-a-growing-cost.aspx)  
-### 6. **Undergrad uses protein engineering to pinpoint SIRT7’s key role in lung cancer**
+### 5. ContextOnce Cuts Genomic Analysis Time Dramatically
 
-Per [GEN](https://www.genengnews.com/topics/cancer/undergrad-researcher-engineers-proteins-to-study-lung-carcinoma/), Stanford undergrad Brian Bahr Goldshtein engineered a SIRT7 mutant lacking only its H3K36ac deacetylase activity — a ten-point mutant that uncouples SIRT7’s functions. As an NAD⁺-dependent deacetylase, SIRT7 is implicated in cancer, aging, and metabolism. His work confirms that H3K36ac activity drives lung cancer cell proliferation and colony formation, providing a precise tool for future targeted development. Still strictly in the cell- and molecular-modeling phase — no animal or human trials yet.
+Predicting how genetic variants affect function with AI models typically means running calculations on thousands of human haplotypes (the set of gene sequences you inherit from each parent) at a given locus — but most haplotypes differ at only a handful of positions, so a lot of that computation is redundant. [ContextOnce](https://papers.cool/arxiv/2612.37554) stamps each sequence segment with a "context fingerprint" to skip the repeat work. Tested on 6,404 haplotypes from the 1000 Genomes Project, it ran 15.6x faster than existing approaches, completing 1.09 billion windows across a full chromosome in 6.4 minutes on two GPUs. This is a performance improvement for AI genomic models, not a new biological discovery in itself. ⚡
 
-[![Source: Undergrad Researcher Engineers Proteins to Study Lung Carcinoma](https://www.genengnews.com/wp-content/uploads/2026/12/HERO-IMAGE-small-177x300.png)](https://www.genengnews.com/topics/cancer/undergrad-researcher-engineers-proteins-to-study-lung-carcinoma/)  
-### 7. **Hybrid冷冻 MRI model boosts brain-age prediction accuracy**
+### 6. Women Show Greater Resilience to Early Alzheimer's Brain Changes — Which May Delay Their Diagnosis
 
-Per [preprint](https://papers.cool/arxiv/2612.32929), a hybrid framework combines a multilayer perceptron (MLP) processing interpretable morphometric features (e.g., cortical thickness) with frozen embeddings from a pre-trained 3D-Neuro-SimCLR model. On the multi-center OpenBHB dataset, it achieves an MAE of 2.816 years — better than either model alone (3.054 and 3.382 years). Brain age gap (predicted minus chronological age) is a widely used biomarker of brain health, though clinical interpretation of a ±1-year deviation remains inconsistent across studies.
+Women develop Alzheimer's at roughly twice the rate of men, but [new evidence reported by News-Medical](https://www.news-medical.net/news/20261222/Women-show-greater-resilience-to-early-brain-changes-in-Alzheimers.aspx) suggests that early-stage pathological changes hit women's cognitive function less hard, which could push back when they get diagnosed and when they start receiving interventions. The finding implies that tracking early disease progression with the same benchmarks for both sexes may introduce bias — though the specific sample sizes and study design still need verification. 🧠
 
-### 8. **AI agent benchmark reveals: current models struggle in real-world genetic discovery**
+### 7. Dubai Launches the World's First Dedicated Longevity Industry Regulator
 
-Per [preprint](https://papers.cool/arxiv/2612.34691), researchers introduced LiveGeneBench — a benchmark built around *prospective*, time-locked tasks derived from wet-lab and clinical discoveries published between 2022 and 2026. The best model (GPT-6.3-Astra) completed only 53.8% of tasks end-to-end. Bottlenecks included mechanistic proof, non-coding variant reasoning, and deciding when to abort under ambiguity. In short: today’s AI remains a powerful assistant, not a replacement, for human scientists.
+The Dubai Longevity Authority (DLA) has announced it will roll out its first regulatory framework and minimum viable product (MVP) testing program in Q1 2027, [according to Longevity.Technology](https://longevity.technology/news/dubais-longevity-regulator-wants-the-evidence-behind-the-advert/). In practice, this means anyone advertising anti-aging products or services in Dubai will need scientific evidence to back their claims — not just marketing copy. The authority was established under Dubai Law No. 17 of 2026, less than a year after it was approved. This is a regulatory development, not a validation of any specific longevity intervention. 🏛️
 
-### 9. **ZymPro: a new enzyme-reaction generative model with explicit transition-state modeling**
+[![Source image: Dubai's longevity regulator wants the evidence behind the advert](https://longevity.technology/wp-content/uploads/2026/12/dubai-longevity-regulator-evidence-behind-advert-hero-1200x800-1-1024x683.jpg)](https://longevity.technology/news/dubais-longevity-regulator-wants-the-evidence-behind-the-advert/)
 
-Per [preprint](https://papers.cool/arxiv/2612.34323), ZymPro is the first generative model to explicitly simulate the transition-state geometry of enzyme-catalyzed reactions. It uses energy-based supervision of reaction paths and a novel “process-corrected diffusion” scheme to pull denoising predictions toward transition-state references, then transfers knowledge to product generation and enzyme compatibility ranking. ZymPro excels at ranking enzyme compatibility for unseen reaction rules — but validation remains in silico or in vitro; human-cell relevance and therapeutic predictivity are still unproven.
+### 8. AlphaSurf Drops the Slow Preprocessing Step from Protein Structure Analysis
 
-### 10. **UAE launches first dedicated longevity stage at GITEX — a sign the field is maturing**
+Analyzing protein surface geometry is central to drug discovery, and traditionally requires converting the protein surface into a triangle mesh — a computationally expensive step. [AlphaSurf](https://papers.cool/arxiv/2612.37254) replaces the mesh with a geometric structure called an alpha complex, which can be computed on the fly during training. Code is available on [GitHub](https://github.com/VictorGtn/AlphaSurf). The paper reports performance on par with traditional methods on protein function prediction tasks, while eliminating the preprocessing bottleneck. As a methodological improvement, its practical gains still need validation across a wider range of protein tasks. 💊
 
-Per [Longevity.Technology](https://longevity.technology/news/longevity-gets-its-own-stage-and-staging-ground/), this year’s GITEX Global in Dubai introduced a standalone “Longevity” track, hosted by LIVX and covering biotech and longevity science topics. The move signals rapid consolidation of research, capital, and policy efforts across the Middle East — moving longevity from conceptual talks toward real-world pilot projects and regulatory frameworks. That said, a conference agenda is not proof of efficacy or technological readiness.
+---
 
-## **⚡ Product & Feature Updates**
+## **🧪 Frontier Research**
 
-[![Source: Longevity gets its own stage – and staging ground](https://longevity.technology/wp-content/uploads/2026/12/Longevity-gets-its-own-stage-and-staging-ground-01-Hero-1024x683.jpg)](https://longevity.technology/news/longevity-gets-its-own-stage-and-staging-ground/)  
-### **rsinghlab/TimeFlies: a fruit-fly-head snRNA-seq aging clock tool**
+### A Graph Diffusion Model Fills in the Gaps in Metabolic Pathways
 
-The GitHub repo [rsinghlab/TimeFlies](https://github.com/rsinghlab/TimeFlies) provides an aging-prediction model trained on *Drosophila* head single-nucleus RNA-seq data. Its code accompanies Tennant et al.’s 2026 paper in *Scientific Reports*. Given new samples, it outputs estimated physiological age — useful for standardizing age-estimation workflows in fly-based aging research. Currently at 2 stars; license and deployment dependencies are detailed in the repo. No web interface is available yet.
+Known metabolic pathway databases — the complete chains of chemical reactions inside cells — are still incomplete, with plenty of dead ends. This [preprint](https://papers.cool/arxiv/2612.36060) applies graph diffusion models, an AI approach that does generative inference over molecular relationship networks, to fill in metabolic maps for humans and E. coli. The generated candidate pathways aligned with independent gene co-expression evidence at 1.6 to 2.3 times the rate of random controls, and the method proposed fixes for 42 "dead-end" metabolites. These are computational predictions — the proposed reactions still need experimental validation.
 
-## **🧪 Frontiers in Research**
+### FreeDIA: Peptide Sequencing Without a Database
 
-### **SPORE: a semantic-aware framework for clearer single-cell representations**
+Mass spectrometry can read protein fragment sequences (peptides) from blood or tissue samples, but the process usually relies on a reference database, leaving many unknown peptides on the floor. The [FreeDIA preprint](https://papers.cool/arxiv/2612.36468) uses chromatographic signals — the intensity curves showing how peptides elute over time — as database-free pretraining supervision, teaching the model to separate and interpret signals from mixed spectra. It achieved state-of-the-art results on generalizing to unknown peptides across two datasets, and code is on [GitHub](https://github.com/dmis-lab/FreeDIA). This is methods research; validation in large-scale clinical proteomics pipelines is still ahead.
 
-Per [preprint](https://papers.cool/arxiv/2612.34783), SPORE is a post-training framework that aligns gene semantic embeddings, imposes ontology-aware cell-type labels, and enforces structured biological context — making pre-trained cell-embedding models more interpretable. On downstream transfer tasks (without task-specific fine-tuning), it outperforms competing methods. The goal is tool development: improved interpretability and reusability. No novel biology has been reported yet.
+---
 
-## **⌘ Top Open-Source Projects**
+## **◎ Industry Moves & What They Mean for You**
 
-### **rsinghlab/TimeFlies: a fruit-fly-head snRNA-seq aging clock tool**  
+### Immunologist Derya Unutmaz on AI and Reversing Aging
 
-The GitHub repo [rsinghlab/TimeFlies](https://github.com/rsinghlab/TimeFlies) provides an aging-prediction model trained on *Drosophila* head single-nucleus RNA-seq data. Its code accompanies Tennant et al.’s 2026 paper in *Scientific Reports*. Given new samples, it outputs estimated physiological age — useful for standardizing age-estimation workflows in fly-based aging research. Currently at 2 stars; license and deployment dependencies are detailed in the repo. No web interface is available yet.
+Derya Unutmaz, an immunology professor at the Jackson Laboratory, laid out his case for AI-accelerated life science in a [long-form Lifespan.io interview](https://lifespan.io/derya-unutmaz-on-how-ai-will-defeat-aging/). His take: GLP-1 drugs — a class of hormone analogs originally developed for diabetes, now showing effects on the heart and immune system — are already extending average lifespan, with muscle and bone drugs as the next wave. He puts "longevity escape velocity" — the point where each additional year of life buys you more than a year of added life expectancy from scientific progress — at eight to ten years away. He also draws a clear line between slowing aging and reversing it, calling them very different challenges, and identifies clinical trial timelines as the biggest current bottleneck. These are his personal views and predictions, not published research conclusions. 🎙️
 
-## **◉ Social Media Highlights**
+[![Source image: Derya Unutmaz on How AI Will Defeat Aging](https://lifespan.io/wp-content/uploads/2026/12/Derya_Unutmaz_LRI_Interview26-262x187.png)](https://lifespan.io/derya-unutmaz-on-how-ai-will-defeat-aging/)
 
-*(No qualifying social posts this day — section omitted)*
+---
 
-## **🤖 AI Fun**
+## **⌘ Open Source Picks**
 
-*(No suitable content this day — section omitted)*
+### stevanjokic/rws-ppg-datasets-vascular: Phone-Camera Pulse Signal Datasets for Vascular Research
 
-## **❓ FAQs**
+This [repo](https://github.com/stevanjokic/rws-ppg-datasets-vascular) offers two large-scale PPG datasets — PPG (photoplethysmography) works by shining a phone camera on skin and tracking pulse signals through the changes in light reflection caused by blood flow. The data comes from over a million real-world (non-lab) recordings, labeled for two tasks: vascular morphology classification and vascular biological age regression. It's a solid starting point for developers working on pulse signal processing, biological age estimation, or vascular health research. Last active December 15, 2026, 3 stars — check the repo directly for license and full data documentation. 📱
 
-### **Q: Does the APOE2 protection mechanism imply imminent drug development?**  
+### Jaaiwanth/brain-age-fairness-xai: Fairness and Explainability in Brain Age Prediction
 
-**A**: Not yet. The study identifies a *correlation* at the molecular level — no intervention has been tested in cells or animals. As [News-Medical notes](https://www.news-medical.net/news/20261221/Study-uncovers-how-APOE2-protects-against-Alzheimers-disease.aspx), this is step one: understanding the mechanism. Turning that into a therapy requires years of iterative validation.
-
-### **Q: Can TimeFlies be used for human aging clocks?**  
-
-**A**: No. The tool is explicitly built for *Drosophila* head snRNA-seq data. Human aging clocks require different training cohorts, features, and calibration. As stated in the [GitHub repo description](https://github.com/rsinghlab/TimeFlies) and cited paper, this is a *Drosophila*-only tool.
+This [repo](https://github.com/Jaaiwanth/brain-age-fairness-xai) fine-tunes two brain age prediction models (SFCN and DeepBrainNet) on the IXI MRI dataset, with a focus on how well predictions hold up across different sexes and different scanning devices — plus explainable AI analysis of what drives the model's decisions. Brain age is a reference age estimated from structural brain imaging; the gap between brain age and chronological age is a research indicator of brain health, though a single reading can't be directly interpreted as evidence that someone's brain is aging faster. Good reference material for developers studying medical AI bias or neuroimaging. 1 star, last active December 15, 2026 — verify the runtime environment and license before diving in. 🧠

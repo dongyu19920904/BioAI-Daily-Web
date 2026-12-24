@@ -6,47 +6,47 @@ sidebar:
 ---
 # Contact Aivora
 
-Thanks for visiting the Aivora AI Newsletter! We genuinely value your feedback and suggestions.
+Thanks for visiting the Aivora AI Daily! We'd love to hear your thoughts and feedback.
 
-If you have questions, partnership proposals, or need support for AI tool accounts, reach out to us via the channels below.
+Got questions, partnership ideas, or need help with AI tool accounts? Reach out through any of the channels below.
 
 ---
 
-## 📬 Contact Methods
+## 📬 Contact Us
 
-### Customer Service WeChat
+### WeChat Customer Service
 
-**WeChat ID: `aiwoola`**
+**WeChat ID: aiwoola**
 
-Scan or search to add our customer service for:
-- Shopping assistance with AI tool accounts
-- Technical troubleshooting for product usage
-- Business partnership discussions
-- Content submissions and feedback
+Scan the QR code or search the ID to add our support team. Here's what we can help with:
+- 🛒 AI tool account purchase inquiries
+- 💡 Technical support for usage questions
+- 🤝 Business partnership discussions
+- 📰 Content submissions and suggestions
 
 ### Email
 
-**Email: [support@aivora.cn](mailto:support@aivora.cn)**
+**[support@aivora.cn](mailto:support@aivora.cn)**
 
-Ideal for:
-- In-depth technical inquiries
+Best for:
+- Detailed technical questions
 - Business partnership proposals
-- Bulk purchase quotations
+- Bulk purchase inquiries
 
 ### Official Website
 
 **[https://aivora.cn](https://aivora.cn)**
 
-Check out the site for:
-- Current account package pricing
+Visit the site to check out:
+- Latest account package pricing
 - Terms of service and guarantees
-- User onboarding guides
+- User guides
 
 ---
 
 ## ⏰ Service Hours
 
-- **WeChat support availability**: 9:00 AM – 11:00 PM (GMT+8), daily  
-- **Email response time**: Within 24 hours  
+- **Live support hours**: Daily, 9:00 AM – 11:00 PM (GMT+8)
+- **Email response time**: Within 24 hours
 
-We’re committed to swift responses and top-tier service for every user!
+We're committed to getting back to you fast and taking good care of every user! 💪
