@@ -14,27 +14,27 @@ AI Longevity Daily is a newsletter platform focused on the intersection of AI wi
 
 - **Topic**: AI Longevity Science, covering longevity, life extension, aging, biological age, and rejuvenation
 - **Audience**: Investors, product managers, founders, and students interested in AI + longevity / aging research
-- **Vibe**: Professional but approachable — like a knowledgeable friend sharing what's worth knowing
+- **Vibe**: Professional but approachable — like a knowledgeable friend keeping you in the loop
 
 ### ⭐ What We Cover
 
-AI Longevity Daily automatically aggregates the latest developments in the field every day:
+Every day, we automatically pull together the latest from the AI longevity space: 🗞️
 
 #### 🧬 Core Coverage Areas
 
 - **🧬 Longevity Research**: Healthspan, lifespan extension, longevity biology
 - **🕰️ Aging Mechanisms**: Cellular senescence, mitochondria, autophagy, telomeres, epigenetic clocks
-- **💊 Life Extension Interventions**: Anti-aging drugs, senolytic therapies, biological age intervention, rejuvenation strategies
+- **💊 Life Extension Interventions**: Anti-aging drugs, senolytic therapies, biological age interventions, rejuvenation strategies
 - **🤖 AI-Driven Drug Discovery for Longevity**: Drug screening, molecular generation, target prediction, platform models
 - **📊 Biological Age & Biomarkers**: Biological age clocks, age-related biomarkers, aging assessment
 - **🔬 Tools & Platforms**: Data platforms, models, and open-source tools serving longevity / aging research
 
-#### 📡 Sources
+#### 📡 Sources We Tap
 
-- 🔥 Industry news and trending topics
+- 🔥 Industry news and hot takes
 - 📦 Open-source project discoveries
 - 📄 Cutting-edge academic papers
-- 💬 Expert opinions and commentary
+- 💬 Expert opinions from the field
 - 🚀 Product and feature updates
 
 All content is automatically fetched, generated, and published by **CloudFlare Workers + AI** — keeping things timely and comprehensive.
@@ -47,4 +47,4 @@ All content is automatically fetched, generated, and published by **CloudFlare W
 
 ---
 
-**AI Longevity Daily — your fastest way to stay current on AI + longevity / life extension / aging research. 🧬**
+**AI Longevity Daily — your fastest way to stay ahead of what's new in AI + longevity / life extension / aging research. 🧬🚀**
