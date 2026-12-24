@@ -1,9 +1,9 @@
 ---
 linkTitle: AI生命延续学日报
-title: 'AI生命延续学日报 2026/12/23'
+title: 'AI生命延续学日报 2026/12/24'
 breadcrumbs: false
-next: /2026-12/2026-12-23
-description: '2026-12-23 AI生命延续学日报：抗炎症药物 BGE-102 二期达标，心脏试验却暂停；长寿基因 APOE2 保护阿尔茨海默病的机制有了新线索；AI 病理切片审核框架 Countersign 提升了阴性结果可信度。聚焦来源、证据阶段和实际应用距离。'
+next: /2026-12/2026-12-24
+description: '2026-12-24 AI生命延续学日报："不死水母"返老还童的分子机制被解开；Gemini 4 在医疗 AI 基准上领先，但临床审核仍不可少；AI 检测工具 ALIBI：从序列识别 AI 设计的蛋白质。聚焦来源、证据阶段和实际应用距离。'
 cascade:
   type: docs
 ---
@@ -11,81 +11,81 @@ cascade:
 ## **今日摘要**
 
 ```
-一种口服抗炎药在二期试验中达标，但原定的心脏大型研究已暂停，下一步适应症待定。
-女性在阿尔茨海默病早期的脑部变化对认知冲击相对较小，可能导致她们的诊断时机被推迟。
-抗炎药的试验仅证明它能压低炎症指标，尚未证明这能带来实际健康获益。
+不死水母的返老还童机制已在基础研究层面得到解析，部分相关基因在人类体内同样存在。
+一款改善深度睡眠的候选药物已获批进入早期人体试验，安全性与有效性数据尚未获取。
+水母机制的发现属于基础生物学研究，能否转化为人体抗衰手段还需大量后续研究验证。
 ```
 
-## **🔥 今日焦点 TOP 8**
+## **🔥 今日焦点 TOP 10**
 
-### 1. 抗炎症药物 BGE-102 二期达标，心脏试验却暂停
+### 1. "不死水母"返老还童的分子机制被解开
 
-BioAge Labs 的口服抗炎药 BGE-102 在二期试验中全部三个剂量组均达到主要目标——它能降低血液中一种叫 hsCRP 的炎症指标（反映体内慢性炎症水平的蛋白，年龄增长后往往持续升高）。据 [Longevity.Technology 的报道](https://longevity.technology/news/bioages-pill-quells-inflammation-now-it-has-to-pick-its-battles/)，这项试验原本是为一个心脏健康大型研究提供依据，但该心脏试验目前已暂停。炎症容易测量，难的是证明把它压下去能让人更健康，BGE-102 下一步适应症的选择仍待确认。
+Cell 期刊发表的一项研究揭示了水母 *Turritopsis dohrnii*（俗称"不死水母"）如何在逆境中将成体退回到幼体状态。研究者发现，这一过程由一套协调的基因重编程程序驱动：NFI 蛋白（负责打开染色质、让基因调控蛋白得以结合）和 FoxO 信号通路（在线虫、果蝇等多种生物中都与长寿相关）在返老过程中均显著激活；抑制 RAS/PI3K 通路也能直接触发这种逆向发育。据 [Lifespan.io 的报道](https://lifespan.io/investigating-how-jellyfish-rejuvenate-themselves/)，部分相关基因在人类体内同样存在，但这些发现目前仍属基础生物学研究，能否转化为人体抗衰手段还需大量后续研究。
 
-[![来源配图：BioAge’s pill quells inflammation – now it has to pick its battles](https://longevity.technology/wp-content/uploads/2026/12/bioage-pill-quells-inflammation-pick-its-battles-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/bioages-pill-quells-inflammation-now-it-has-to-pick-its-battles/)
+![Medusa reverse development](https://lifespan.io/wp-content/uploads/2026/12/Medusa-reverse-development-e1798050783950.png)
 
-### 2. 长寿基因 APOE2 保护阿尔茨海默病的机制有了新线索
+### 2. Gemini 4 在医疗 AI 基准上领先，但临床审核仍不可少
 
-APOE 是与阿尔茨海默病关系最密切的遗传因素之一：携带两份风险版本 APOE4 的人患病概率最高，而携带两份 APOE2 的人患病概率比常见的 APOE3 组合低 87%，比 APOE4 携带者低 99.6%。Buck 研究所团队发现，APOE2 的保护作用可能与一个调控蛋白合成的因子有关，该因子能抑制 APOE4 相关神经元的过度活跃。据 [Longevity.Technology 的报道](https://longevity.technology/news/what-a-longevity-gene-gains-in-translation/)，这一发现为 APOE4 携带者的潜在干预提供了方向，目前仍处于基础研究阶段，尚未进入人体试验。
+据[论文索引/摘要](https://papers.cool/arxiv/2612.38225)，谷歌 Gemini 4 系列（Neon、Carbon、Helium、Hydrogen 四个版本）在涵盖 11,359 个任务的 12 套医疗基准上与 Claude Opus 5.5、GPT-6 Astra 比较，在 10 个基准上以最高峰值成绩领先，同时 Neon 的 API 成本约为 Opus 5.5 的 1/2.6。评测任务包括扫描病历、影像、远程医疗和临床软件操作等多模态场景，但事后审计仍发现事实错误和规划缺陷，报告明确强调需要来源核查与临床医生监督，这是一份企业内部评测，不代表独立验证的临床疗效结论。
 
-[![来源配图：What a longevity gene gains in translation](https://longevity.technology/wp-content/uploads/2026/12/what-a-longevity-gene-gains-in-translation-hero-1200x800-1-1024x683.jpg)](https://longevity.technology/news/what-a-longevity-gene-gains-in-translation/)
+### 3. AI 检测工具 ALIBI：从序列识别 AI 设计的蛋白质
 
-### 3. AI 病理切片审核框架 Countersign 提升了阴性结果可信度
+[这篇论文](https://papers.cool/arxiv/2612.38435)提出了一个名为 ALIBI 的筛查模型，只需蛋白质序列就能判断它是否由 AI 生成，解决了开源蛋白质设计工具泛滥后难以追溯来源的生物安全问题。在针对 ProteinMPNN、ESM-IF 等主流设计工具的测试中，ALIBI 在 1% 假阳性率下能识别出 97.5%–98.8% 的 AI 生成序列，且未经额外训练就能泛化到 RFdiffusion3 等其他模型。值得注意的是，能逃过 ALIBI 检测的序列，其蛋白质折叠成功率也明显更低（23.5% vs 66.4%），这是预印本阶段的结果，尚未经过同行评审。
 
-在 AI 辅助病理诊断中，发现病灶容易，报告"未发现病灶"却难以核实——因为没人知道 AI 究竟看了多少组织。这篇[预印本](https://papers.cool/arxiv/2612.37636)提出的 SlideTwin + Countersign 框架，通过记录 AI 的每一次视野扫描来解决这个问题。研究者测试发现，不受约束时 AI 的正确阴性答案平均只覆盖了 1.6% 的组织面积；在 CAMELYON17 乳腺癌转移检测基准上，12 个 AI 系统的平均均衡准确率从 49.3% 提升至 63.7%。论文还发现大语言模型评判者容易被"已完整筛查"的无依据声明误导。目前这是在标准数据集上的评测结果，尚未在临床部署中验证。
+### 4. 可穿戴设备进入 N-of-1 试验：测量误差与 AI 辅助的边界
 
-### 4. 多智能体 AI 框架分析细胞通讯网络
+[这篇论文](https://papers.cool/arxiv/2612.39165)讨论了一个容易被忽视的问题：在"N-of-1 试验"（即对同一个人反复比较干预与对照、为个人量身定制方案的研究方式）中，可穿戴设备本身的测量误差会随干预和行为变化而改变，佩戴者看到数据后调整行为还会反过来影响结果。论文提出 AI 可以帮助收集背景信息、判断何时需要提醒，但明确指出 AI 无法确认设备是否测量正确，所有决策仍需由人完成。这一论点尚未在真实试验中验证。
 
-细胞之间通过配体和受体（可理解为发送信号的"钥匙"和接收信号的"锁"）互相通讯，这些信号链路出错与癌症和神经退行性疾病密切相关，但从海量单细胞数据中找出哪些链路真正重要一直费时费力。这篇[预印本](https://papers.cool/arxiv/2612.35868)介绍的 MCRN-agent，让研究者用自然语言提问来探索细胞间的调控网络；它综合 12 个数据库和多种统计方法的结果进行交叉验证，并在乳腺癌和阿尔茨海默病数据中找到了有多方证据支持的信号交互。这是计算工具层面的研究，发现的交互链路还需要实验验证。
+### 5. 有氧能力与延寿：现有干预证据与新兴疗法的差距
 
-### 5. 基因组分析加速工具 ContextOnce 大幅压缩计算时间
+[Fight Aging! 引述的一篇综述](https://www.fightaging.org/archives/2026/12/respiration-and-aerobic-capacity-as-targets-for-longevity-enhancing-therapies/)梳理了肺功能和有氧能力作为抗衰靶点的证据。综述指出，有氧运动、肺康复等传统干预在功能保留和减少残障上证据最强；而 Senolytics（清除衰老细胞的药物）、NAD+ 前体、雷帕霉素等新兴疗法多数只完成了小规模短期人体试验。一个具体的阴性发现是：二甲双胍（一种糖尿病药物，也被研究用于抗衰）在老年人中反而抑制了有氧训练带来的线粒体适应效果。综述强调，改善某项测量指标不等于逆转衰老。
 
-用 AI 模型预测基因变异对功能的影响，往往要对一个基因座上成千上万条人类单倍型（即一个人从父母各继承的一套基因序列版本）逐一计算，但大多数单倍型只在少数几个位点有差异，重复计算浪费大量资源。这篇[预印本](https://papers.cool/arxiv/2612.37554)描述的 ContextOnce 方案，通过标记每段序列的"上下文指纹"避免重复运算：在 1000 个基因组项目的 6404 条单倍型测试中，处理速度比现有方案快 15.6 倍，整条染色体的 10.9 亿个窗口在两张 GPU 上 6.4 分钟内完成。这是针对 AI 基因组模型执行效率的方法改进，不直接产生新的生物学发现。
+### 6. AI 科研代理批准实验的标准在逻辑上存在缺陷
 
-### 6. 女性对阿尔茨海默早期脑部变化的耐受力高于男性
+[这篇论文](https://papers.cool/arxiv/2612.39205)用数学模型说明：用"AI评审与人类评审的一致率达到人类自我重复率"来判断 AI 是否可以替代科学家筛选实验，这个标准在逻辑上可能让更差的决策规则通过、反而淘汰更准确的模型。在四组全基因组 CRISPR 筛选的回溯模拟中，以"获批实验"为训练信号的 AI 代理整体命中率更高，但对预设"可信基因"范围之外目标的命中比例下降了 79%–83%。这提示直接用审批记录训练 AI 评审者存在系统性偏差，目前是预印本阶段。
 
-女性患阿尔茨海默病的概率约是男性的两倍，但[据 News-Medical 的报道](https://www.news-medical.net/news/20261222/Women-show-greater-resilience-to-early-brain-changes-in-Alzheimers.aspx)，有新证据显示，女性在疾病早期的病理变化对认知功能的冲击相对较小，这可能导致她们的诊断和干预时机被推迟。这一发现说明以同一套标准追踪男女两性的早期病情进展可能存在偏差，具体样本量和研究设计的细节待核查。
+### 7. MPTL 框架：用多参数拓扑方法预测药物与蛋白质结合
 
-### 7. 迪拜成立全球首个专门针对长寿产业的监管机构
+[这篇论文](https://papers.cool/arxiv/2612.39413)开发了一种名为多参数持久拓扑拉普拉斯（MPTL）的分子指纹方法，用于预测药物小分子与蛋白质的结合强度（即结合亲和力）。与以往只按一个维度排序分子结构的方法不同，MPTL 同时整合多种分子属性。在 CASF-2007/2013/2016 三个标准基准上，Pearson 相关系数分别达到 0.826、0.788 和 0.834，在六个分子分类任务中三项排名最高。这是计算阶段的结果，尚不代表实际药物研发中的临床表现。
 
-据 [Longevity.Technology 的报道](https://longevity.technology/news/dubais-longevity-regulator-wants-the-evidence-behind-the-advert/)，迪拜长寿局（DLA）宣布将于 2027 年第一季度推出首个监管框架及最小可行产品（MVP）测试计划——这意味着在迪拜宣传抗衰产品或服务，将需要提供科学证据支撑，而不只是营销说辞。该机构依据 2026 年第 17 号法律设立，距批准成立不足一年。这是监管层面的动向，不代表任何具体长寿干预手段的疗效已被验证。
+### 8. 局部层谱方法预测蛋白质-配体结合能
 
-[![来源配图：Dubai’s longevity regulator wants the evidence behind the advert](https://longevity.technology/wp-content/uploads/2026/12/dubai-longevity-regulator-evidence-behind-advert-hero-1200x800-1-1024x683.jpg)](https://longevity.technology/news/dubais-longevity-regulator-wants-the-evidence-behind-the-advert/)
+[这篇论文](https://papers.cool/arxiv/2612.39648)提出了"持久局部层拉普拉斯"（PLSL）方法，通过捕捉原子邻域的几何与拓扑特征来预测蛋白质与配体（通常是药物小分子）之间的结合亲和力。核心思路是：即便两种分子排列产生相同的接触图（即相同的原子对数量），它们的空间几何差异仍可被 PLSL 区分。在 PDBbind 三个版本基准上 Pearson 相关系数达到 0.800–0.843，与序列模型的预测平均后在大多数基准上进一步提升。这是计算方法研究，结果待独立验证。
 
-### 8. 蛋白质结构学习工具 AlphaSurf 去掉了耗时预处理步骤
+### 9. 细菌基因组分析代理 BG-AGT 在 84% 场景中选对流程
 
-分析蛋白质表面形状是药物发现的重要环节，以往需要先把蛋白质表面转换成三角网格，计算开销大。这篇[预印本](https://papers.cool/arxiv/2612.37254)的 AlphaSurf 用一种叫 α-复形的几何结构替代传统网格，可以在训练过程中实时计算，配套代码已发布在 [GitHub](https://github.com/VictorGtn/AlphaSurf)。论文称在蛋白质功能预测任务上性能与传统方法相当，同时省去了预处理瓶颈。这是方法工具层面的改进，实际预测能力需在各类蛋白质任务上进一步验证。
+[这篇论文](https://papers.cool/arxiv/2612.38052)介绍了 BG-AGT（细菌基因组代理），一个用自然语言驱动细菌基因组下游分析的系统，包括基因组拼接、基因注释、泛基因组和变异检测等固定流程。设计特点是"计算固定、调用灵活"：用户用自然语言描述需求，系统选择对应预设流程，参数不可修改，错误请求直接拒绝。用 15 个大语言模型跑 750 个测试案例，84.1% 的案例三次试验均正确，小型 API 模型与旗舰模型表现相当。这是预印本研究，系统针对细菌基因组，不直接适用于其他生物。
+
+### 10. 延长寿命还需要解决生物钟之外的问题
+
+《Aging》期刊 2026 年 12 月 22 日发表了一篇题为"延长人类寿命超越生物钟的挑战"的研究视角文章。据 [News-Medical 的报道](https://www.news-medical.net/news/20261223/Extending-healthy-lifespan-requires-more-than-reversing-biological-aging.aspx)，文章指出仅逆转生物衰老时钟不足以真正延长健康寿命，还需应对其他复杂挑战，但具体论点和数据超出了当前摘要范围，完整论据可沿来源继续阅读。
+
+---
+
+## **⚡ 产品与功能更新**
+
+### AstronauTx 深度睡眠候选药物 ATX1225 进入人体试验
+
+英国监管机构已批准 AstronauTx 公司将候选药物 ATX1225 用于人体试验。慢波睡眠（深度睡眠）是睡眠中最难被替代的阶段，与记忆巩固和代谢修复密切相关。据 [Longevity.Technology 的报道](https://longevity.technology/news/astronautx-takes-its-deep-sleep-drug-into-human-trials/)，本次试验将探索 ATX1225 能否改善深度睡眠质量及次日认知状态，目前处于进入人体的早期阶段，安全性和有效性数据尚待获取。
+
+[![来源配图：AstronauTx takes its deep-sleep drug into human trials](https://longevity.technology/wp-content/uploads/2026/12/astronautx-takes-its-deep-sleep-drug-into-human-trials-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/astronautx-takes-its-deep-sleep-drug-into-human-trials/)
 
 ---
 
 ## **🧪 前沿研究**
 
-### 图扩散模型补全代谢通路空白
+### StrandXAI：基因组模型会识别基序，但不代表真正理解间距关系
 
-代谢通路（细胞内一系列化学反应的完整链条）的已知数据库至今仍不完整，存在许多"断头路"。这篇[预印本](https://papers.cool/arxiv/2612.36060)用图扩散模型——一种在分子关系网络上做生成推断的 AI 方法——对人类和大肠杆菌的代谢图谱进行补全测试，生成的候选通路与基因共表达独立证据的吻合程度是随机对照的 1.6 到 2.3 倍，并为 42 种"断头"代谢物提出了修复建议。这是计算预测，提出的候选反应还需要实验验证。
-
-### 肽段测序新框架 FreeDIA 无需数据库参照
-
-质谱技术可以从血液或组织样本中读出蛋白质的片段序列（肽段），通常依赖已有数据库做参照，但许多未知肽段因此被漏掉。[FreeDIA 预印本](https://papers.cool/arxiv/2612.36468)提出用色谱信号（即肽段随时间洗脱的强度曲线）作为无需数据库的预训练监督，让模型学会从混合质谱中分离和解读信号。在两个数据集的未知肽段泛化测试中取得了当前最优结果，代码已发布在 [GitHub](https://github.com/dmis-lab/FreeDIA)。这是方法研究，尚未在大规模临床蛋白质组学流程中验证。
+[这篇论文](https://papers.cool/arxiv/2612.37993)系统测试了基因组深度学习模型在三个维度上的表现：基序定位（能否找到关键 DNA 片段）、间距泛化（能否理解两个基序之间的距离关系）和互补链一致性（正反链预测是否一致）。核心发现是，可解释性工具能准确定位基序，不代表模型真正学会了基序之间的间距规律；将卷积感受野（决定模型能"看到"多大范围的序列）从 25 bp 扩大到 71 bp，对错误间距的拒绝率从 19.0% 升至 89.0%。在涉及 7,949 个菌株的利福平耐药性预测实验中，加入互补链数据增强后，预测一致性从 38.09% 升至 97.60%。这是方法评估研究，结论影响如何选择和评价基因组 AI 模型。
 
 ---
 
 ## **◎ 行业变化与个人影响**
 
-### 免疫学家 Derya Unutmaz 谈 AI 与逆转衰老
+### 阿斯利康 100 亿美元收购 Rhythm，押注罕见遗传性肥胖
 
-杰克逊实验室免疫学教授 Derya Unutmaz 在接受 [Lifespan.io 的长篇专访](https://lifespan.io/derya-unutmaz-on-how-ai-will-defeat-aging/)中，系统阐述了他对 AI 加速生命科学的判断：他认为 GLP-1 类药物（一类最初用于糖尿病的激素类似物，近年发现对心脏和免疫系统也有影响）已经在延长平均寿命，肌肉和骨骼药物会是下一波；"长寿逃逸速度"——即每活一年，科学进步为你多争取的预期寿命超过一年——他预计在八到十年内可达到。访谈中他明确区分了"减缓衰老"和"逆转衰老"两件难度不同的事，也承认临床试验周期是当前最大瓶颈。这是个人观点和预测，不是已发表的研究结论。
+阿斯利康宣布以约 100 亿美元收购 Rhythm Pharmaceuticals，后者拥有一款针对特定遗传性肥胖的已获批药物。这类患者由于基因缺陷或脑损伤导致饱腹感信号失效，进食后持续感到饥饿，与普通肥胖的机制不同。据 [Longevity.Technology 的报道](https://longevity.technology/news/astrazeneca-bets-10b-on-hunger-that-wont-quit/)，收购金额是对一个已有获批产品但患者群体较小的公司的押注；这是商业并购，不代表该药对更广泛肥胖人群的疗效已获验证。
 
-[![来源配图：Derya Unutmaz on How AI Will Defeat Aging](https://lifespan.io/wp-content/uploads/2026/12/Derya_Unutmaz_LRI_Interview26-262x187.png)](https://lifespan.io/derya-unutmaz-on-how-ai-will-defeat-aging/)
+[![来源配图：AstraZeneca bets $10b on hunger that won’t quit](https://longevity.technology/wp-content/uploads/2026/12/astrazeneca-bets-10b-on-hunger-that-wont-quit-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/astrazeneca-bets-10b-on-hunger-that-wont-quit/)
 
 ---
-
-## **⌘ 开源 TOP 项目**
-
-### stevanjokic/rws-ppg-datasets-vascular：用手机摄像头采集的脉搏信号数据集
-
-这个[仓库](https://github.com/stevanjokic/rws-ppg-datasets-vascular)提供两个大规模 PPG 数据集——PPG 是光电容积脉搏波，原理是手机摄像头照射皮肤，通过血流引起的光反射变化记录脉搏信号。数据来自超过一百万条真实场景（非实验室受控）的录像，标注了血管形态分类和血管生物年龄回归两类任务。适合做脉搏信号处理、生物年龄估算或血管健康研究的开发者使用；仓库最近活跃于 2026 年 12 月 15 日，Stars 3，许可证和完整数据文档情况需进入仓库核查。
-
-### Jaaiwanth/brain-age-fairness-xai：脑年龄预测的公平性与可解释性研究
-
-这个[仓库](https://github.com/Jaaiwanth/brain-age-fairness-xai)基于 IXI MRI 数据集，对两个脑年龄预测模型（SFCN 和 DeepBrainNet）进行了微调，核心关注点是预测结果在不同性别和不同扫描设备之间的公平性，同时引入可解释 AI 分析模型依据。脑年龄是用脑结构影像估算的参考年龄，与实际年龄的差值是研究大脑健康状态的一个指标，但单次差值不能直接解释为某个人大脑已加速老化。适合研究医学 AI 偏差或脑影像分析的开发者参考；Stars 1，仓库最近活跃于 2026 年 12 月 15 日，运行环境和许可证需自行核查。
