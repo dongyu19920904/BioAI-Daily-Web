@@ -1,8 +1,8 @@
 ---
 linkTitle: AI生命延续学日报
-title: AI生命延续学日报 2026/12/23
+title: AI生命延续学日报 2026/12/24
 breadcrumbs: false
-next: /en/2026-12/2026-12-23
+next: /en/2026-12/2026-12-24
 description: Daily AI + longevity news and insights, tracking aging biology, rejuvenation,
   biological age, lifespan interventions, and related tools and models.
 cascade:
@@ -11,81 +11,82 @@ cascade:
 ## **Today's Summary**
 
 ```
-An oral anti-inflammatory drug hit its Phase 2 endpoints, but the planned large cardiac study has been paused — next indication TBD.
-Women show less cognitive impact from early Alzheimer's brain changes, which may push back the timing of their diagnosis.
-The anti-inflammatory trial only proved the drug can lower inflammation markers, not that doing so produces real health benefits.
+The rejuvenation mechanism of the immortal jellyfish has been decoded at the basic research level,
+and some related genes also exist in humans.
+A candidate drug for improving deep sleep has been approved for early human trials;
+safety and efficacy data are not yet available.
+The jellyfish mechanism is a basic biology finding — whether it can be translated into
+human anti-aging therapies requires substantial further research.
 ```
 
-## **🔥 Top 8 Today**
+## **🔥 Today's Top 10 Highlights**
 
-### 1. BGE-102 Hits Phase 2 Targets, But the Cardiac Trial Is on Ice
+### 1. The Molecular Mechanism Behind the "Immortal Jellyfish's" Rejuvenation Has Been Cracked
 
-BioAge Labs' oral anti-inflammatory BGE-102 hit its primary endpoint across all three dose groups in Phase 2 — it lowers hsCRP, a blood marker of chronic inflammation that tends to creep up with age. According to [Longevity.Technology](https://longevity.technology/news/bioages-pill-quells-inflammation-now-it-has-to-pick-its-battles/), the trial was originally meant to lay the groundwork for a large cardiac health study, but that trial is now paused. Inflammation is easy to measure; proving that suppressing it actually makes people healthier is the hard part, and BGE-102's next indication is still up in the air.
+A study published in *Cell* reveals how *Turritopsis dohrnii* (a.k.a. the "immortal jellyfish") reverts from its adult form back to a juvenile state under stress. The process is driven by a coordinated gene reprogramming program: NFI proteins (which open up chromatin so regulatory proteins can bind) and the FoxO signaling pathway (linked to longevity across worms, flies, and other organisms) are both significantly activated during rejuvenation; suppressing the RAS/PI3K pathway can also directly trigger this reverse development. According to [a report from Lifespan.io](https://lifespan.io/investigating-how-jellyfish-rejuvenate-themselves/), some of the relevant genes exist in humans too — but these findings are still basic biology, and whether they can be translated into human anti-aging interventions requires a lot more follow-up research. 🪼
 
-[![Source image: BioAge's pill quells inflammation – now it has to pick its battles](https://longevity.technology/wp-content/uploads/2026/12/bioage-pill-quells-inflammation-pick-its-battles-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/bioages-pill-quells-inflammation-now-it-has-to-pick-its-battles/)
+![Medusa reverse development](https://lifespan.io/wp-content/uploads/2026/12/Medusa-reverse-development-e1798050783950.png)
 
-### 2. APOE2's Alzheimer's Protection Has a New Clue Behind It
+### 2. Gemini 4 Leads on Medical AI Benchmarks — But Clinical Review Is Still a Must
 
-APOE is the most closely linked genetic factor to Alzheimer's disease: people carrying two copies of the risk variant APOE4 have the highest odds of developing it, while those with two copies of APOE2 have an 87% lower risk than the common APOE3 combination and 99.6% lower than APOE4 carriers. A Buck Institute team found that APOE2's protective effect may come down to a factor that regulates protein synthesis and suppresses the hyperactivity seen in APOE4-associated neurons. Per [Longevity.Technology](https://longevity.technology/news/what-a-longevity-gene-gains-in-translation/), this points toward potential interventions for APOE4 carriers, though the work is still at the basic research stage and hasn't moved into human trials yet.
+According to a [paper abstract](https://papers.cool/arxiv/2612.38225), Google's Gemini 4 family (four versions: Neon, Carbon, Helium, and Hydrogen) was benchmarked against Claude Opus 5.5 and GPT-6 Astra across 12 medical benchmark suites covering 11,359 tasks. Gemini 4 came out on top in 10 of those benchmarks, and Neon's API cost is roughly 1/2.6th that of Opus 5.5. The evaluation covered multimodal tasks like scanning medical records, imaging, telemedicine, and clinical software interactions — but post-hoc audits still flagged factual errors and planning gaps. The report explicitly calls for source verification and clinician oversight. Worth noting: this is an internal corporate evaluation, not an independently validated clinical efficacy study. 🏥
 
-[![Source image: What a longevity gene gains in translation](https://longevity.technology/wp-content/uploads/2026/12/what-a-longevity-gene-gains-in-translation-hero-1200x800-1-1024x683.jpg)](https://longevity.technology/news/what-a-longevity-gene-gains-in-translation/)
+### 3. ALIBI: An AI Detection Tool That Spots AI-Designed Proteins from Sequence Alone
 
-### 3. Countersign, an AI Pathology Audit Framework, Makes Negative Results More Trustworthy 🔬
+[This paper](https://papers.cool/arxiv/2612.38435) introduces ALIBI, a screening model that can determine whether a protein was AI-generated using only its sequence — addressing the biosecurity challenge that came with the explosion of open-source protein design tools. Tested against popular design tools like ProteinMPNN and ESM-IF, ALIBI correctly identified 97.5%–98.8% of AI-generated sequences at a 1% false positive rate, and generalized to other models like RFdiffusion3 without additional training. One interesting side finding: sequences that evade ALIBI detection have a noticeably lower protein folding success rate (23.5% vs. 66.4%). This is a preprint and hasn't been peer-reviewed yet. 🧬
 
-In AI-assisted pathology, spotting lesions is the easy part — the hard part is verifying a "nothing found" result, since there's no way to know how much tissue the AI actually looked at. The SlideTwin + Countersign framework in this [preprint](https://papers.cool/arxiv/2612.37636) tackles this by logging every field-of-view the AI scans. Without constraints, AI correct-negative answers covered only 1.6% of tissue on average; on the CAMELYON17 breast cancer metastasis detection benchmark, balanced accuracy across 12 AI systems jumped from 49.3% to 63.7%. The paper also found that LLM judges are easily fooled by unsupported claims of "complete screening." These results are from standard datasets and haven't been validated in clinical deployment. 🏥
+### 4. Wearables in N-of-1 Trials: Where Measurement Error Ends and AI Assistance Begins
 
-### 4. MCRN-Agent, a Multi-Agent AI Framework, Maps Cell Communication Networks 🧬
+[This paper](https://papers.cool/arxiv/2612.39165) tackles an easy-to-overlook problem: in N-of-1 trials (where the same person alternates between intervention and control phases to find a personalized protocol), measurement error from wearables can shift depending on the intervention and behavioral changes — and when participants see their own data and adjust their behavior, that can feed back into the results. The paper argues AI can help gather contextual information and flag when alerts are needed, but is explicit that AI cannot verify whether a device is actually measuring correctly, and that all final decisions must remain with humans. This argument hasn't been validated in real-world trials yet. ⌚
 
-Cells talk to each other through ligands and receptors — think of them as signal-sending "keys" and signal-receiving "locks." When these signaling pathways go wrong, they're closely tied to cancer and neurodegenerative disease, but picking out which links actually matter from massive single-cell datasets is slow, tedious work. MCRN-agent, introduced in this [preprint](https://papers.cool/arxiv/2612.35868), lets researchers query cell regulatory networks in plain language. It cross-validates results across 12 databases and multiple statistical methods, and found multi-evidence-supported signaling interactions in breast cancer and Alzheimer's data. This is a computational tool — the interactions it flags still need experimental validation.
+### 5. Aerobic Capacity and Longevity: The Gap Between Existing Interventions and Emerging Therapies
 
-### 5. ContextOnce Cuts Genomic Analysis Time by More Than 15x ⚡
+[A review cited by Fight Aging!](https://www.fightaging.org/archives/2026/12/respiration-and-aerobic-capacity-as-targets-for-longevity-enhancing-therapies/) surveys the evidence on lung function and aerobic capacity as anti-aging targets. Traditional interventions like aerobic exercise and pulmonary rehab have the strongest evidence for preserving function and reducing disability. Emerging therapies — senolytics, NAD+ precursors, rapamycin — have mostly only completed small, short-term human trials. One specific negative finding: metformin (a diabetes drug also being studied for anti-aging) actually blunted the mitochondrial adaptations from aerobic training in older adults. The review emphasizes that improving a measurement isn't the same as reversing aging. 🏃
 
-Predicting how genetic variants affect function often means running AI models on thousands of human haplotypes (the gene sequence versions each person inherits from each parent) for a single locus, but most haplotypes differ at only a handful of positions — making most of that computation redundant. ContextOnce, described in this [preprint](https://papers.cool/arxiv/2612.37554), avoids that redundancy by tagging each sequence segment with a "context fingerprint." On 6,404 haplotypes from the 1000 Genomes Project, it ran 15.6x faster than existing methods and processed 1.09 billion windows across a full chromosome in 6.4 minutes on two GPUs. This is an efficiency improvement for running AI genomic models, not a source of new biological discoveries on its own.
+### 6. The Approval Criteria for AI Research Agents Are Logically Flawed
 
-### 6. Women Are More Resilient to Early Alzheimer's Brain Changes — and That Could Delay Their Diagnosis 🧠
+[This paper](https://papers.cool/arxiv/2612.39205) uses a mathematical model to show that using "AI-to-human agreement rate matching human self-agreement rate" as the bar for letting AI replace scientists in experiment screening is logically broken — it can allow worse decision rules to pass while filtering out more accurate models. In retrospective simulations across four genome-wide CRISPR screens, AI agents trained on "approved experiments" as the signal achieved higher overall hit rates, but their hit rate on targets outside a predefined set of "credible genes" dropped by 79%–83%. This suggests training AI reviewers directly on approval records introduces systematic bias. Currently a preprint. 🔬
 
-Women are roughly twice as likely as men to develop Alzheimer's disease, but [according to News-Medical](https://www.news-medical.net/news/20261222/Women-show-greater-resilience-to-early-brain-changes-in-Alzheimers.aspx), new evidence suggests that early-stage pathological changes hit women's cognitive function less hard — which could push back the timing of their diagnosis and intervention. This finding raises questions about whether using the same tracking standards for both sexes introduces bias in monitoring early disease progression. Sample size and study design details are still to be confirmed.
+### 7. MPTL: Predicting Drug-Protein Binding with Multi-Parameter Topological Methods
 
-### 7. Dubai Stands Up the World's First Dedicated Longevity Regulator 🏛️
+[This paper](https://papers.cool/arxiv/2612.39413) develops a molecular fingerprinting method called Multi-Parameter Topological Laplacian (MPTL) for predicting how strongly a small drug molecule binds to a protein (binding affinity). Unlike prior methods that rank molecular structures along a single dimension, MPTL integrates multiple molecular properties simultaneously. On the CASF-2007/2013/2016 benchmarks, it achieves Pearson correlations of 0.826, 0.788, and 0.834 respectively, with top rankings in three of six molecular classification tasks. These are computational results and don't reflect clinical performance in actual drug development. 💊
 
-The Dubai Longevity Authority (DLA) has announced it will launch its first regulatory framework and minimum viable product (MVP) testing program in Q1 2027, [according to Longevity.Technology](https://longevity.technology/news/dubais-longevity-regulator-wants-the-evidence-behind-the-advert/). In practice, this means marketing anti-aging products or services in Dubai will require scientific evidence, not just ad copy. The DLA was established under Dubai Law No. 17 of 2026 and is less than a year old. This is a regulatory development — it doesn't validate the efficacy of any specific longevity intervention.
+### 8. Persistent Local Sheaf Laplacian (PLSL) for Protein-Ligand Binding Energy Prediction
 
-[![Source image: Dubai's longevity regulator wants the evidence behind the advert](https://longevity.technology/wp-content/uploads/2026/12/dubai-longevity-regulator-evidence-behind-advert-hero-1200x800-1-1024x683.jpg)](https://longevity.technology/news/dubais-longevity-regulator-wants-the-evidence-behind-the-advert/)
+[This paper](https://papers.cool/arxiv/2612.39648) proposes the Persistent Local Sheaf Laplacian (PLSL) method, which captures geometric and topological features of atomic neighborhoods to predict binding affinity between proteins and ligands (typically small-molecule drugs). The key idea: even when two molecular arrangements produce the same contact graph (same number of atomic pairs), their spatial geometric differences can still be distinguished by PLSL. Pearson correlations of 0.800–0.843 are achieved across three versions of the PDBbind benchmark, with further gains on most benchmarks when ensemble-averaged with sequence-based model predictions. This is computational methods research; results await independent validation. 🧪
 
-### 8. AlphaSurf Drops the Preprocessing Bottleneck in Protein Structure Analysis 🧪
+### 9. BG-AGT Picks the Right Bacterial Genomics Pipeline 84% of the Time
 
-Analyzing protein surface geometry is a key step in drug discovery, but it traditionally requires converting the protein surface into a triangle mesh first — a computationally expensive step. AlphaSurf, described in this [preprint](https://papers.cool/arxiv/2612.37254), swaps the mesh for a geometric structure called an alpha complex, which can be computed on the fly during training. Code is available on [GitHub](https://github.com/VictorGtn/AlphaSurf). The paper reports performance on par with traditional methods on protein function prediction tasks, without the preprocessing bottleneck. This is a methodological improvement — actual predictive power still needs broader validation across protein task types.
+[This paper](https://papers.cool/arxiv/2612.38052) introduces BG-AGT (Bacterial Genome Agent), a system that drives downstream bacterial genome analysis using natural language — covering genome assembly, gene annotation, pan-genomics, and variant detection. The design philosophy is "fixed computation, flexible invocation": users describe their needs in plain language, the system selects the corresponding preset pipeline, parameters can't be modified, and invalid requests are simply rejected. Across 750 test cases run with 15 large language models, 84.1% of cases were answered correctly across all three trials, with smaller API models performing comparably to flagship models. This is a preprint, and the system is specific to bacterial genomes — it doesn't directly apply to other organisms. 🦠
+
+### 10. Extending Lifespan Requires Solving More Than Just the Biological Clock
+
+The journal *Aging* published a research perspective on December 22, 2026, titled "Challenges of Extending Human Lifespan Beyond the Biological Clock." [As reported by News-Medical](https://www.news-medical.net/news/20261223/Extending-healthy-lifespan-requires-more-than-reversing-biological-aging.aspx), the article argues that simply reversing the biological aging clock isn't enough to genuinely extend healthy lifespan — other complex challenges remain. The specific arguments and data go beyond the current summary scope; follow the source link for the full case. ⏳
+
+---
+
+## **⚡ Product & Feature Updates**
+
+### AstronauTx's Deep-Sleep Drug Candidate ATX1225 Enters Human Trials
+
+AstronauTx has received UK regulatory approval to move its candidate drug ATX1225 into human trials. Slow-wave sleep (deep sleep) is the hardest sleep stage to replace — it's tightly linked to memory consolidation and metabolic repair. According to [a report from Longevity.Technology](https://longevity.technology/news/astronautx-takes-its-deep-sleep-drug-into-human-trials/), the trial will explore whether ATX1225 can improve deep sleep quality and next-day cognitive performance. ATX1225 is at an early stage of human testing, and safety and efficacy data are not yet available. 😴
+
+[![Source image: AstraZeneca bets $10b on hunger that won't quit](https://longevity.technology/wp-content/uploads/2026/12/astronautx-takes-its-deep-sleep-drug-into-human-trials-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/astronautx-takes-its-deep-sleep-drug-into-human-trials/)
 
 ---
 
 ## **🧪 Frontier Research**
 
-### A Graph Diffusion Model Fills Gaps in Metabolic Pathways
+### StrandXAI: Genomic Models Can Identify Motifs — But That Doesn't Mean They Understand Spacing
 
-Metabolic pathways — the complete chains of chemical reactions inside cells — are still incompletely mapped, with plenty of dead ends in the known databases. This [preprint](https://papers.cool/arxiv/2612.36060) applies a graph diffusion model, an AI method that does generative inference over molecular relationship networks, to fill gaps in human and E. coli metabolic maps. The generated candidate pathways aligned with independent gene co-expression evidence at 1.6 to 2.3 times the rate of random controls, and the model proposed fixes for 42 "dead-end" metabolites. These are computational predictions — the proposed reactions still need experimental validation. 🔬
-
-### FreeDIA, a Peptide Sequencing Framework, Works Without a Reference Database
-
-Mass spectrometry can read protein fragment sequences (peptides) from blood or tissue samples, but most approaches rely on a reference database — meaning many unknown peptides get missed. The [FreeDIA preprint](https://papers.cool/arxiv/2612.36468) uses chromatographic signals (the intensity curves of peptides eluting over time) as database-free pretraining supervision, teaching the model to separate and interpret signals from mixed mass spectra. It achieved state-of-the-art results on unknown peptide generalization across two datasets, and the code is on [GitHub](https://github.com/dmis-lab/FreeDIA). This is methods research and hasn't been validated in large-scale clinical proteomics pipelines yet.
+[This paper](https://papers.cool/arxiv/2612.37993) systematically evaluates genomic deep learning models across three dimensions: motif localization (can it find key DNA segments?), spacing generalization (can it understand distance relationships between motifs?), and complementary strand consistency (are predictions consistent across both strands?). The core finding: interpretability tools accurately localizing motifs does not mean the model has actually learned the spacing rules between them. Expanding the convolutional receptive field (which determines how wide a sequence window the model can "see") from 25 bp to 71 bp pushed the rejection rate for incorrect spacing from 19.0% to 89.0%. In a rifampicin resistance prediction experiment involving 7,949 strains, adding complementary strand data augmentation raised prediction consistency from 38.09% to 97.60%. This is a methodology evaluation study; the conclusions affect how genomic AI models should be selected and assessed. 🧫
 
 ---
 
-## **◎ Industry Moves & What They Mean for You**
+## **◎ Industry Shifts & What They Mean for You**
 
-### Immunologist Derya Unutmaz on AI and Reversing Aging 🤖
+### AstraZeneca's $10B Acquisition of Rhythm Is a Big Bet on Rare Genetic Obesity
 
-Derya Unutmaz, an immunology professor at the Jackson Laboratory, laid out his full view on AI accelerating life science in a [long-form interview with Lifespan.io](https://lifespan.io/derya-unutmaz-on-how-ai-will-defeat-aging/). His takes: GLP-1 drugs — a class of hormone analogs originally developed for diabetes, now showing effects on the heart and immune system — are already extending average lifespan, and muscle and bone drugs will be the next wave. He puts "longevity escape velocity" (the point where each year you survive, science buys you more than a year of additional expected lifespan) within eight to ten years. He also draws a clear line between slowing aging and reversing it, treating them as problems of very different difficulty, and flags clinical trial timelines as the biggest current bottleneck. These are his personal predictions, not published research conclusions.
+AstraZeneca has announced an approximately $10 billion acquisition of Rhythm Pharmaceuticals, which holds an approved drug targeting a specific form of genetic obesity. Patients with this condition have a genetic defect or brain injury that breaks the satiety signal — they remain hungry after eating, in a way that's mechanistically distinct from common obesity. According to [a report from Longevity.Technology](https://longevity.technology/news/astrazeneca-bets-10b-on-hunger-that-wont-quit/), the deal is a major bet on a company with an approved product but a relatively small patient population. This is a commercial acquisition and does not imply the drug's efficacy has been validated for broader obesity populations. 💰
 
-[![Source image: Derya Unutmaz on How AI Will Defeat Aging](https://lifespan.io/wp-content/uploads/2026/12/Derya_Unutmaz_LRI_Interview26-262x187.png)](https://lifespan.io/derya-unutmaz-on-how-ai-will-defeat-aging/)
-
----
-
-## **⌘ Top Open Source Projects**
-
-### stevanjokic/rws-ppg-datasets-vascular: A Real-World Pulse Signal Dataset Captured with Phone Cameras 📱
-
-This [repo](https://github.com/stevanjokic/rws-ppg-datasets-vascular) provides two large-scale PPG datasets — PPG (photoplethysmography) works by shining a phone camera on skin and recording pulse signals through changes in light reflection caused by blood flow. The data comes from over one million real-world (non-lab-controlled) recordings, labeled for two tasks: vascular morphology classification and vascular biological age regression. It's a good fit for developers working on pulse signal processing, biological age estimation, or vascular health research. The repo was last active on December 15, 2026, has 3 stars, and license and full data documentation need to be checked in the repo itself.
-
-### Jaaiwanth/brain-age-fairness-xai: Fairness and Explainability in Brain Age Prediction 🧠
-
-This [repo](https://github.com/Jaaiwanth/brain-age-fairness-xai) fine-tunes two brain age prediction models (SFCN and DeepBrainNet) on the IXI MRI dataset, with a focus on how fair the predictions are across different sexes and different scanning devices, alongside explainable AI analysis of what the models rely on. Brain age is a reference age estimated from brain structural imaging; the gap between it and chronological age is a marker researchers use to study brain health, though a single gap measurement can't be directly interpreted as evidence that someone's brain is aging faster. Good reference for developers exploring medical AI bias or brain imaging analysis. Stars: 1, last active December 15, 2026 — runtime environment and license need to be checked independently.
+[![Source image: AstraZeneca bets $10b on hunger that won't quit](https://longevity.technology/wp-content/uploads/2026/12/astrazeneca-bets-10b-on-hunger-that-wont-quit-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/astrazeneca-bets-10b-on-hunger-that-wont-quit/)

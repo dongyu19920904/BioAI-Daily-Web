@@ -29,15 +29,15 @@ Every day, we automatically pull together the latest from the AI longevity space
 - **📊 Biological Age & Biomarkers**: Biological age clocks, age-related biomarkers, aging assessment
 - **🔬 Tools & Platforms**: Data platforms, models, and open-source tools serving longevity / aging research
 
-#### 📡 Sources We Tap
+#### 📡 Sources
 
-- 🔥 Industry news and hot takes
+- 🔥 Industry news and trending topics
 - 📦 Open-source project discoveries
 - 📄 Cutting-edge academic papers
-- 💬 Expert opinions from the field
+- 💬 Expert opinions and commentary
 - 🚀 Product and feature updates
 
-All content is automatically fetched, generated, and published by **CloudFlare Workers + AI** — keeping things timely and comprehensive.
+All content is automatically fetched, generated, and published by **CloudFlare Workers + AI**, keeping things timely and comprehensive.
 
 ### 🔗 Get in Touch
 
@@ -47,4 +47,4 @@ All content is automatically fetched, generated, and published by **CloudFlare W
 
 ---
 
-**AI Longevity Daily — your fastest way to stay ahead of what's new in AI + longevity / life extension / aging research. 🧬🚀**
+**AI Longevity Daily — your fastest way to stay sharp on the latest in AI + longevity / life extension / aging research. 🧬**
