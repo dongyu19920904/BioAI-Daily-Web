@@ -4,41 +4,41 @@ type: page
 sidebar:
   exclude: true
 ---
-# Contact Aivora
+# Contact Aiwoola
 
-Thanks for visiting the Aivora AI Daily! We'd love to hear your thoughts and feedback.
+Thanks for stopping by the Aiwoola AI Daily! We'd genuinely love to hear your thoughts and suggestions.
 
-Got questions, partnership ideas, or need help with AI tool accounts? Reach out through any of the channels below.
+Aiwoola can be reached through any of the channels below, whether you have questions, partnership ideas, or need support with your AI tool accounts.
 
 ---
 
-## 📬 Contact Us
+## 📬 How to Reach Us
 
-### WeChat Customer Support
+### Customer Service WeChat
 
 **WeChat ID: aiwoola**
 
-Scan the QR code or search the ID to add our support team. Here's what we can help you with:
-- 🛒 AI tool account purchase inquiries
-- 💡 Technical support for usage issues
+Scan the QR code or search for the ID to add our support team, and get help with any of the following:
+- 🛒 Advice on purchasing AI tool accounts
+- 💡 Tech support for usage issues
 - 🤝 Business partnership discussions
-- 📰 Content submissions and suggestions
+- 📰 Content submissions and feedback
 
 ### Email
 
 **Email: [support@aivora.cn](mailto:support@aivora.cn)**
 
-Best for:
+Email works best for:
 - Detailed technical questions
-- Business partnership proposals
+- Business cooperation proposals
 - Bulk purchase inquiries
 
 ### Official Website
 
 **[https://aivora.cn](https://aivora.cn)**
 
-Head to our site to check out:
-- Latest account plan pricing
+Our website has everything you need to know about:
+- The latest account plans and pricing
 - Terms of service and guarantees
 - User guides
 
@@ -46,7 +46,7 @@ Head to our site to check out:
 
 ## ⏰ Service Hours
 
-- **Live support hours**: Daily, 9:00 AM – 11:00 PM (GMT+8)
+- **Live support hours**: Daily, 9:00 AM - 11:00 PM (GMT+8)
 - **Email response time**: Within 24 hours
 
-We're committed to getting back to you fast and taking good care of every user! 💪
+Fast replies are our promise, and every user gets our full attention! 💪
