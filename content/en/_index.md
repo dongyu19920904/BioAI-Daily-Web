@@ -8,114 +8,114 @@ description: Daily AI + longevity news and insights, tracking aging biology, rej
 cascade:
   type: docs
 ---
-## **Today's Digest**
+## **Today's Summary**
 
 ```
-An experimental antibody cleared an Alzheimer's-linked protein fragment with a good safety profile.
-An observational study found that older adults with higher blood inflammation levels showed faster memory decline.
-But brain scans showed protein buildup didn't slow down — better biomarkers don't equal a slower disease.
+An experimental antibody cleared Alzheimer's-related protein fragments with a good safety profile.
+An observational study found that older adults with higher blood inflammation markers decline faster cognitively.
+But brain scans showed protein buildup didn't slow down — improved markers don't equal slower disease.
 ```
 
-## **🔥 Today's Top 10 Focus**
+## **🔥 Top 10 Today**
 
-### 1. VY7523 cleared its target protein — yet Alzheimer's brain pathology didn't slow
+### 1. Alzheimer's Drug Hit Its Target Protein but Didn't Slow Brain Pathology
 
-VY7523, an experimental antibody drug from Voyager Therapeutics, delivered a genuinely puzzling result in early clinical trials. The drug was well tolerated, spinal fluid tests showed MTBR-tau — the protein fragment most tightly linked to neurofibrillary tangle formation — dropping by more than 70%, and patients showed none of the known side effects like brain swelling or microbleeds, with no immune rejection of the drug either. But according to [Longevity.Technology's report](https://longevity.technology/news/the-alzheimers-drug-that-hit-its-mark-and-failed/), brain scans revealed that actual tau protein accumulation did not slow as a result. This means we can't yet draw an equals sign between clearing one protein fragment and halting disease progression, and it hints that Alzheimer's underlying mechanisms may be more complex than a single-target story.
+Voyager Therapeutics' experimental antibody VY7523 delivered a puzzling result in early clinical trials: the drug was safe, spinal fluid tests showed MTBR-tau (the protein fragment most closely tied to neurofibrillary tangle formation) dropped by over 70%, patients didn't develop brain swelling or microbleeds, and the immune system didn't reject it. But according to [a report from Longevity.Technology](https://longevity.technology/news/the-alzheimers-drug-that-hit-its-mark-and-failed/), brain scans showed actual tau protein buildup didn't slow down. That gap raises a real question: does clearing a protein fragment actually stop disease progression? Not necessarily — and it hints that Alzheimer's pathology may be more complex than any single target can explain.
 
-![Report image for the Alzheimer's drug](https://longevity.technology/wp-content/uploads/2026/12/the-alzheimers-drug-that-hit-its-mark-and-failed-hero-1200x800-1-1024x683.png)
-
----
-
-### 2. Blood inflammation markers linked to faster memory decline in older adults
-
-Inflammation markers in the blood — measurable indicators of how much inflammation is running through the body, commonly used in cardiovascular and neurological research — took center stage in a study published in Neurology Open Access. Seniors with higher levels of these markers showed faster decline in thinking and memory over time. Per [News-Medical's report](https://www.news-medical.net/news/20261224/Blood-inflammation-marker-linked-to-faster-memory-decline-in-seniors.aspx), the study was published on December 23, 2026, and details like the specific marker types, sample size, and follow-up duration still need checking against the original paper. Keep in mind this is a correlation study: it can't show that inflammation directly causes memory decline, and it doesn't mean lowering inflammation markers would slow cognitive loss.
+![Alzheimer's drug report cover image](https://longevity.technology/wp-content/uploads/2026/12/the-alzheimers-drug-that-hit-its-mark-and-failed-hero-1200x800-1-1024x683.png)
 
 ---
 
-### 3. Brain waste clearance and microglial inflammation may feed each other
+### 2. Blood Inflammation Markers Are Linked to Faster Memory Decline in Older Adults
 
-A review article compiled by [Fight Aging!](https://www.fightaging.org/archives/2026/12/a-feedback-loop-between-microglial-inflammation-and-glymphatic-dysfunction-in-the-aging-brain/) proposes that two mechanisms of brain aging may form a vicious cycle. The drainage channels for cerebrospinal fluid (the liquid the brain uses to flush out metabolic waste) gradually clog with age, and the resulting waste buildup keeps microglia — the brain's immune cleanup crew — in a state of constant inflammation. That inflammation, in turn, further damages the transport machinery behind waste clearance. 🔄 The review carefully distinguishes mouse experiment results from human brain single-cell sequencing data, noting gene expression overlap between the two, but the causal chain from mice to humans hasn't been established. For now, this remains a mechanistic hypothesis.
-
----
-
-### 4. AI benchmark study shows biology leaderboards don't reliably crown a winner
-
-A preprint study examined 16 evaluation configurations across six biology AI benchmarks — covering protein structure, genomics, pathology, drug discovery, and more — and found that in 12 of those configurations, no single best model could be determined at all. Benchmarks are the standard way to measure model capability with standardized test questions, but the study found that merely changing how test questions are sampled or scored was enough to flip roughly 16% of the relative ordering among top-ranked models. The paper recommends publishing a "candidate set of top models" instead of one lone leader. You can dig into the full analysis at the [paper index page](https://papers.cool/arxiv/2612.40659). Heads up: this analysis is itself a preprint and hasn't been peer reviewed.
+A study published in Neurology Open Access found that older adults with higher blood inflammation marker levels show faster decline in thinking and memory over time. Inflammation markers are blood-test indicators of systemic inflammation, commonly used in cardiovascular and neuroscience research. Per [News-Medical's report](https://www.news-medical.net/news/20261224/Blood-inflammation-marker-linked-to-faster-memory-decline-in-seniors.aspx), the paper was published December 23, 2026 — specific marker types, sample size, and follow-up duration need verification from the primary source. This is correlational research: it doesn't show inflammation directly causes memory decline, and it doesn't mean lowering inflammation markers will slow cognitive deterioration.
 
 ---
 
-### 5. Gut microbes may weaken the impact of obesity-related genes
+### 3. Brain Waste Clearance and Microglial Inflammation May Fuel Each Other in a Vicious Cycle
 
-Eisenbergiella, a gut microbe, took the spotlight in a Digbi Health study reported by [Longevity.Technology](https://longevity.technology/news/where-obesity-genes-count-for-less/). Among people carrying more of this microbe, genetic factors lost much of their predictive power over body mass index (BMI) — meaning people with the same genetic background but different gut microbiome compositions could have notably different weights. 🦠 Worth noting: this is an observational study from a commercial health company, and specifics like sample size, study design, and independent review status still need checking. For now, there's no evidence that tweaking this microbe would change anyone's weight outcome.
+[A review compiled by Fight Aging!](https://www.fightaging.org/archives/2026/12/a-feedback-loop-between-microglial-inflammation-and-glymphatic-dysfunction-in-the-aging-brain/) makes the case that two aging mechanisms in the brain may lock into a feedback loop: the glymphatic system (the brain's cerebrospinal fluid drainage network for flushing metabolic waste) gradually clogs with age, waste accumulates and triggers sustained inflammation in microglia (the brain's immune cleanup cells), and that inflammation then further damages the waste-clearance machinery. The review distinguishes between mouse experiment findings and human single-cell sequencing data, noting overlapping gene expression patterns between the two — but the causal chain from mouse to human brain hasn't been established yet. This remains a mechanistic hypothesis.
+
+---
+
+### 4. AI Biology Benchmarks Can't Reliably Identify a Single Best Model, Study Finds
+
+A preprint analyzed 16 evaluation configurations across six biology AI benchmarks covering protein structure, genomics, pathology, and drug discovery — and found that in 12 of those configurations, no single best model could be identified with confidence. Benchmarks use standardized test sets to measure model capability, but the study found that simply changing how test questions are sampled or how scoring rules are set could swap the relative ranking of top models about 16% of the time. The authors recommend reporting a "set of candidate top models" rather than a single leaderboard winner. Full analysis is available at the [paper index page](https://papers.cool/arxiv/2612.40659). Note: this analysis is itself a preprint and hasn't been peer-reviewed.
+
+---
+
+### 5. Gut Bacteria May Weaken the Influence of Obesity Genes
+
+A study by Digbi Health, [reported by Longevity.Technology](https://longevity.technology/news/where-obesity-genes-count-for-less/), found that among people carrying higher levels of the gut microbe *Eisenbergiella*, genetic factors had noticeably less predictive power over BMI — meaning people with identical genetic backgrounds but different gut microbiome compositions could have meaningfully different body weights. This is observational research from a commercial health company; sample size, study design, and independent review status all need verification. It doesn't show that modulating this microbe will change anyone's weight outcome.
 
 [![Source image: Where obesity genes count for less](https://longevity.technology/wp-content/uploads/2026/12/where-obesity-genes-count-for-less-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/where-obesity-genes-count-for-less/)
 
 ---
 
-### 6. Human single-cell atlas analysis suffers massive batch bias — a new method slashes false positives
+### 6. Human Single-Cell Atlas Analyses Have a Massive Batch Bias Problem — New Method Cuts False Positives
 
-External reference datasets introduce serious bias when analyzing single-cell gene atlases of human tissue (a technique measuring gene activity in each individual cell), according to a preprint, because paired healthy controls are often missing. Across tests spanning six organs and more than 2,000 donors, external references produced false positives in up to 64.6% of "discoveries" — biological noise that could even flip the direction of microglia disease conclusions. The team's answer is ENRL, a method that uses non-target cells collected alongside biopsy samples as internal negative controls, cutting false positives by 3.8 to 4.4 times across five organs in testing. See the [paper index page](https://papers.cool/arxiv/2612.40173) for details — and remember this is a preprint that hasn't gone through peer review yet.
-
----
-
-### 7. AI agents hit a 67% solve rate on comprehensive molecular biology tasks
-
-DogmaBench, an open-source benchmark of 46 long-horizon biomolecular research tasks, covers DNA, RNA, proteins, and cross-modal complexes, with questions drawn from published wet-lab data and validated offline in isolated containers. After testing 15 frontier agent configurations, the best system solved 67.4% of the tasks. But here's the catch: strong coding skills didn't guarantee scientific validity — agents often built pipelines that ran just fine while ignoring key biophysical constraints. ⚠️ The [paper index page](https://papers.cool/arxiv/2612.40388) offers the full task list. This is a preprint evaluation and doesn't reflect performance in real research deployments.
+A preprint argues that human tissue single-cell gene expression studies (which measure gene activity cell by cell) carry serious bias when researchers lack paired healthy controls and use external reference datasets instead. Across six organs and over 2,000 donors, external references produced findings where up to 64.6% were biologically false positives — and could even reverse conclusions about the direction of microglial disease states. The team's proposed fix, ENRL, uses non-target cells collected simultaneously from the same biopsy as internal negative controls, reducing false positives by 3.8 to 4.4 times across five organs. See the [paper index page](https://papers.cool/arxiv/2612.40173) for details. This is a preprint and has not yet been peer-reviewed.
 
 ---
 
-### 8. Amgen bets $7.1 billion on RNA drug delivery tech
+### 7. AI Agents Solve 67% of Molecular Biology Tasks on a New Comprehensive Benchmark
 
-Amgen announced a deal worth up to $7.1 billion with Soufflé Therapeutics, aiming squarely at the core problem that has haunted RNA medicine: how to deliver genetic material precisely to the right target cells. Think of RNA drugs like a letter with instructions already written — the hard part is reliably getting it delivered to the correct address. ✉️ Per [Longevity.Technology's report](https://longevity.technology/news/amgens-7-1b-deal-targets-the-missing-link-in-rna-drugs/), the specific technical approach and indication details remain to be verified, the deal amount includes milestone payments, and none of this confirms clinical efficacy.
+DogmaBench is an open-source benchmark of 46 long-horizon biomolecular research tasks covering DNA, RNA, proteins, and cross-modal complexes, drawn from published wet-lab data and verified offline in isolated containers. Testing 15 frontier agent configurations, the best system solved 67.4% of tasks — but strong coding ability didn't guarantee scientific validity. Agents frequently built pipelines that ran correctly while ignoring critical biophysical constraints. The [paper index page](https://papers.cool/arxiv/2612.40388) has the full task list. This is a preprint benchmark, not a measure of real-world research deployment.
+
+---
+
+### 8. Amgen Is Betting $7.1 Billion on RNA Drug Delivery
+
+Amgen has announced a $7.1 billion deal with Soufflé Therapeutics targeting one of RNA medicine's core unsolved problems: getting genetic material reliably to the right cells. RNA drugs work like a written set of instructions — the challenge is delivering the envelope to the correct address. Per [Longevity.Technology's report](https://longevity.technology/news/amgens-7-1b-deal-targets-the-missing-link-in-rna-drugs/), specific technology details and target indications are still pending verification. The deal total includes milestone payments and doesn't reflect confirmed clinical efficacy.
 
 ![Amgen RNA drug delivery deal image](https://longevity.technology/wp-content/uploads/2026/12/amgens-7-1b-deal-targets-the-missing-link-in-rna-drugs-revised-hero-1200x800-1-1024x683.png)
 
 ---
 
-### 9. Frequency-band filtering boosts AI dementia detection accuracy by nearly 10%
+### 9. Restricting EEG to Low Frequency Bands Boosts AI Dementia Detection by Nearly 10%
 
-A preprint reports that when training a Transformer model on EEG (a non-invasive test recording the brain's electrical activity) to detect dementia, keeping only the low-frequency 1–13 Hz signal — corresponding to the delta, theta, and alpha bands, all three linked to dementia — improved subject-level macro F1 score by 9.6% compared with feeding in the full frequency spectrum. F1 score combines detection accuracy and coverage into one measure, with 1 as a perfect score. The preprocessing step itself is dead simple, but the study is at preprint stage, sample size and datasets need verification, and independent validation is required before any clinical diagnostic use. Details are at the [paper index page](https://papers.cool/arxiv/2612.40004).
+A preprint reports that when training a Transformer model on EEG data (a non-invasive test recording the brain's electrical activity) to identify dementia, limiting input to the 1–13 Hz low-frequency range — covering the delta, theta, and alpha bands associated with dementia — improved subject-level macro F1 score by 9.6% over using the full frequency spectrum. F1 score measures the balance between precision and recall, with 1.0 as the maximum. The preprocessing step itself is simple, but this is a preprint — sample size and specific datasets need verification, and clinical diagnostic use requires independent validation. See the [paper index page](https://papers.cool/arxiv/2612.40004).
 
 ---
 
-### 10. CellScientist autonomous agent outperforms baseline systems on data traceability and reproducibility
+### 10. CellScientist Autonomous Agent Outperforms Baseline on Data Traceability and Reproducibility in Single-Cell Analysis
 
-CellScientist, an autonomous research agent built for single-cell and spatial omics (techniques that measure gene activity cell by cell while preserving spatial location), has a core design quirk: before generating any analysis plan, it checks whether the data design actually matches the research question, then pulls from a biology knowledge base to constrain hypothesis generation. In a blind evaluation across 20 topics and 300 auto-generated reports, CellScientist clearly beat the baseline system OpenScientist on both data-conclusion traceability (7.75 vs 5.73) and reproducibility (6.05 vs 4.42), with an average score gap of 0.81 on a 10-point scale. The [paper index page](https://papers.cool/arxiv/2612.39806) lays out the evaluation framework — though note the judging was done by the same automated system, with no independent peer review yet.
+CellScientist is an autonomous research agent built for single-cell and spatial omics (measuring gene activity per cell while preserving spatial location). Its core mechanism: before generating an analysis plan, it checks whether the data design actually matches the research question, then uses a biological knowledge base to constrain hypothesis generation. In a blind evaluation of 300 auto-generated reports across 20 topics, CellScientist clearly outperformed the baseline system OpenScientist on data traceability (7.75 vs 5.73) and reproducibility (6.05 vs 4.42), with an overall mean difference of 0.81 out of 10. The [paper index page](https://papers.cool/arxiv/2612.39806) has evaluation framework details. Reviews were conducted by the same automated system and have not been independently peer-reviewed.
 
 ---
 
 ## **⚡ Product & Feature Updates**
 
-### Innovent's PCSK9 antibody seeks a new indication in China
+### SINTBILO (Tafolecimab) Files for New Indication in China
 
-SINTBILO (tafolecimab), a PCSK9 antibody drug from Innovent Biologics' lineup, has been accepted for review by China's National Medical Products Administration (NMPA) for a new indication: use as monotherapy for non-familial hypercholesterolemia and mixed dyslipidemia. PCSK9 antibodies are injectable drugs that block a specific protein to help the liver clear LDL cholesterol from the blood, and this one was previously approved for familial hypercholesterolemia. Per [Longevity.Technology's report](https://longevity.technology/news/innovent-seeks-expanded-use-of-pcsk9-antibody-in-china/), this is only the acceptance-for-review stage — it doesn't mean approval or confirmed efficacy.
-
----
-
-## **🧪 Cutting-Edge Research**
-
-### DemenCare: an evaluation framework for AI support systems serving dementia caregivers
-
-DemenCare, an evaluation framework for large language models introduced in a preprint, targets informal dementia caregivers — family members and other non-professional caregivers — and defines ten metrics across five categories: safety, actionability, empathy, readability, and grounding. In a small pilot with 25 real caregiver questions and 45 responses, AI-generated answers scored higher than human responses sampled from peer forums on most dimensions. But retrieval-augmented generation (RAG — having the model consult relevant sources before answering) didn't bring any extra gains in empathy or crisis handling. 💬 This is a preliminary evaluation at the hypothesis-testing stage with a tiny sample, so it can't be generalized into a verdict on real-world caregiving support. See the [paper index page](https://papers.cool/arxiv/2612.41344).
+Innovent Biologics' PCSK9 antibody SINTBILO (tafolecimab) has been accepted for review by China's National Medical Products Administration (NMPA) for a new indication: monotherapy for non-familial hypercholesterolemia and mixed dyslipidemia. PCSK9 antibodies work by blocking a specific protein to help the liver clear LDL cholesterol from the bloodstream and were previously approved for familial hypercholesterolemia. Per [Longevity.Technology's report](https://longevity.technology/news/innovent-seeks-expanded-use-of-pcsk9-antibody-in-china/), this is an acceptance for review — not an approval, and not a confirmation of efficacy.
 
 ---
 
-## **⌘ Open Source Top Projects**
+## **🧪 Frontier Research**
 
-### MHKhan50/longevity-clock-audit: auditing the real added value of biological age clocks for mortality prediction
+### DemenCare: An Evaluation Framework for AI Systems Supporting Dementia Caregivers
 
-Biological age clocks — algorithms that estimate how physiologically old a person is from blood markers or other measures — are exactly what this project puts under the microscope. Building on NHANES (the US National Health and Nutrition Examination Survey database), it evaluates how much various clocks can independently predict mortality after controlling for chronological age. For researchers and data analysts who want to fact-check the popular claim that "biological age predicts health better than actual age," this repo offers a reproducible audit pipeline. You can find it on [GitHub](https://github.com/MHKhan50/longevity-clock-audit); license and runtime environment details still need checking.
+A preprint introduces DemenCare, an LLM evaluation framework specifically designed for informal dementia caregivers (family members and other non-professional caregivers), defining ten metrics across five categories: safety, actionability, empathy, readability, and information grounding. In a small pilot covering 25 real caregiver questions and 45 responses, AI-generated answers scored higher than human responses sampled from peer forums on most dimensions — but retrieval-augmented generation (RAG, where the model consults relevant sources before answering) didn't deliver additional gains on empathy or crisis response. This is a small-scale pilot at the hypothesis-testing stage and can't be generalized to actual caregiving support effectiveness. See the [paper index page](https://papers.cool/arxiv/2612.41344).
 
 ---
 
-### Odey340/Scallion: a hackathon project for estimating biological age from blood markers
+## **⌘ Top Open Source Projects**
 
-Scallion is a HackRice 16 hackathon entry that took home two awards, and its whole job is estimating biological age from the values in a standard blood panel. It's a nice fit for developers and students curious about biological age algorithms who want to see how modeling on routine blood markers works. ⚠️ Fair warning: hackathon projects usually sit at prototype stage, and these estimates are not clinically validated diagnostic tools. The repo lives on [GitHub](https://github.com/Odey340/Scallion), with dependencies and license yet to be verified.
+### MHKhan50/longevity-clock-audit: Auditing Whether Biological Age Clocks Actually Add Mortality Prediction Value
+
+This project uses NHANES (the U.S. National Health and Nutrition Examination Survey) to evaluate how well various biological age clocks — algorithms that estimate physiological aging from blood or other biomarkers — independently predict mortality after controlling for chronological age. For researchers or data analysts who want to test whether "biological age predicts health better than chronological age" actually holds up, this repo provides a reproducible audit pipeline. The repo is on [GitHub](https://github.com/MHKhan50/longevity-clock-audit); license and runtime environment details need verification.
+
+---
+
+### Odey340/Scallion: A Hackathon Project for Estimating Biological Age from Blood Markers
+
+Scallion is a HackRice 16 hackathon entry that won two awards, built to estimate biological age from blood panel values. It's a good fit for developers and students interested in biological age algorithms who want to understand how modeling from standard blood markers works. Worth noting: hackathon projects are typically prototypes — the estimates it produces are not a clinically validated diagnostic tool. The repo is on [GitHub](https://github.com/Odey340/Scallion); dependencies and license need verification.
 
 ---
 
 ## **❓ Related Questions**
 
-### VY7523 cleared a tau protein fragment but didn't slow pathology — what does that tell us?
+### VY7523 cleared tau protein fragments but didn't slow pathology — what does that tell us? 🤔
 
-Straight answer: lowering the level of a protein fragment doesn't equal stopping its actual buildup in the brain or halting disease progression. MTBR-tau is a fragment detectable in spinal fluid, while brain scans capture overall tau pathology — the two aren't the same endpoint. 🧠 The result suggests that treating a drop in spinal fluid markers as proof of slowed disease still lacks solid grounding. You can follow [Longevity.Technology's report](https://longevity.technology/news/the-alzheimers-drug-that-hit-its-mark-and-failed/) for trial design details, and the original trial data should be verified against the primary paper or clinical registry information.
+The short answer: lowering the level of a protein fragment in spinal fluid is not the same thing as stopping its actual buildup or pathological spread in the brain. MTBR-tau is a detectable fragment in cerebrospinal fluid, but brain scans measure overall tau pathology — these are different endpoints. The result challenges the assumption that a drop in a spinal fluid biomarker is a valid proxy for slower disease progression. You can follow up on the trial design through [Longevity.Technology's report](https://longevity.technology/news/the-alzheimers-drug-that-hit-its-mark-and-failed/); raw trial data needs verification from the primary paper or clinical registry.

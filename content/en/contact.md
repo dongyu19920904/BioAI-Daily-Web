@@ -4,41 +4,41 @@ type: page
 sidebar:
   exclude: true
 ---
-# Contact Aiwoola
+# Contact Aivora
 
-Thanks for stopping by the Aiwoola AI Daily! We'd genuinely love to hear your thoughts and suggestions.
+Thanks for stopping by the Aivora AI Daily! We'd genuinely love to hear your thoughts, feedback, and suggestions.
 
-Aiwoola can be reached through any of the channels below, whether you have questions, partnership ideas, or need support with your AI tool accounts.
+Got questions, partnership ideas, or need help with an AI tool account? Here's how to reach us.
 
 ---
 
 ## 📬 How to Reach Us
 
-### Customer Service WeChat
+### Customer Service on WeChat
 
 **WeChat ID: aiwoola**
 
-Scan the QR code or search for the ID to add our support team, and get help with any of the following:
-- 🛒 Advice on purchasing AI tool accounts
-- 💡 Tech support for usage issues
+Scan the QR code or search for the ID to add our support team and get help with:
+- 🛒 Purchasing AI tool accounts
+- 💡 Technical support for usage issues
 - 🤝 Business partnership discussions
-- 📰 Content submissions and feedback
+- 📰 Content submissions and suggestions
 
 ### Email
 
 **Email: [support@aivora.cn](mailto:support@aivora.cn)**
 
-Email works best for:
+Best for:
 - Detailed technical questions
-- Business cooperation proposals
+- Business partnership proposals
 - Bulk purchase inquiries
 
 ### Official Website
 
 **[https://aivora.cn](https://aivora.cn)**
 
-Our website has everything you need to know about:
-- The latest account plans and pricing
+Visit the official site to check out:
+- The latest account plan pricing
 - Terms of service and guarantees
 - User guides
 
@@ -46,7 +46,7 @@ Our website has everything you need to know about:
 
 ## ⏰ Service Hours
 
-- **Live support hours**: Daily, 9:00 AM - 11:00 PM (GMT+8)
+- **Live support hours**: Daily, 9:00 - 23:00 (GMT+8)
 - **Email response time**: Within 24 hours
 
-Fast replies are our promise, and every user gets our full attention! 💪
+We promise fast responses and real care for every single user! 💪
