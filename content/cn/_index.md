@@ -1,9 +1,9 @@
 ---
 linkTitle: AI生命延续学日报
-title: 'AI生命延续学日报 2026/12/25'
+title: 'AI生命延续学日报 2026/12/26'
 breadcrumbs: false
-next: /2026-12/2026-12-25
-description: '2026-12-25 AI生命延续学日报：阿尔茨海默病药物清除了靶点蛋白，脑部病变却未减慢；血液炎症指标与老年人记忆力下降速度相关；大脑废物清除与小胶质细胞炎症可能互相加剧。聚焦来源、证据阶段和实际应用距离。'
+next: /2026-12/2026-12-26
+description: '2026-12-26 AI生命延续学日报：肾脏里衰老细胞与炎症免疫细胞互相助推，研究找到拆解办法；小鼠保留了蝾螈再生肢体所需的部分位置记忆基因；AI 参与起草肝病新药的监管申报文件。聚焦来源、证据阶段和实际应用距离。'
 cascade:
   type: docs
 ---
@@ -11,111 +11,68 @@ cascade:
 ## **今日摘要**
 
 ```
-实验抗体清除了阿尔茨海默病相关的蛋白片段，安全性良好。
-观察性研究发现血液炎症水平较高的老年人记忆衰退更快。
-但脑部扫描显示蛋白堆积并未减慢，指标改善不等于病情减缓。
+肾脏衰老细胞与炎症免疫细胞互相助推，小鼠研究找到拆解办法。
+一款进入人体试验的肝病新药，其监管申报文件部分由AI参与起草。
+上述肾脏结果仅见于人体组织和动物实验，能否用于患者还需临床验证。
 ```
 
-## **🔥 今日焦点 TOP 10**
+## **🔥 今日焦点 TOP 6**
 
-### 1. 阿尔茨海默病药物清除了靶点蛋白，脑部病变却未减慢
+### 1. 肾脏里衰老细胞与炎症免疫细胞互相助推，研究找到拆解办法
 
-Voyager Therapeutics 的实验性抗体药物 VY7523 在早期临床试验中展示了一个令研究者困惑的结果：药物安全性良好，脊髓液检测显示与神经纤维缠结形成最密切的蛋白片段 MTBR-tau 下降超过 70%，患者也未出现脑水肿或微出血等已知副作用，免疫系统也没有排斥药物。但据 [Longevity.Technology 的报道](https://longevity.technology/news/the-alzheimers-drug-that-hit-its-mark-and-failed/)，脑部扫描显示 tau 蛋白的实际堆积并未因此减慢。这说明清除某个蛋白片段是否就等于阻止疾病进展，目前还不能画等号，也提示阿尔茨海默病的致病机制可能比单一靶点更复杂。
+据 [Lifespan.io 的报道](https://lifespan.io/reversing-a-feedback-loop-of-kidney-senescence/)，发表在 Cell Reports 的研究发现，肾脏中停止分裂、还向外释放炎症信号的衰老细胞，会把巨噬细胞推向促炎状态，而这类炎症巨噬细胞又反过来加重细胞衰老，形成此前未被认识的循环。巨噬细胞是负责清理残骸、参与组织修复的免疫细胞。研究在因肿瘤切除的人类肾脏和细胞实验中确认了这一循环，随后在小鼠中用清除衰老细胞的药物 navitoclax 以及促进修复型巨噬细胞的 CSF-1fc 显著减轻了肾脏纤维化。结果目前只在人体组织和动物实验中成立，能否用于患者仍需临床试验检验。
 
-![阿尔茨海默病药物报道配图](https://longevity.technology/wp-content/uploads/2026/12/the-alzheimers-drug-that-hit-its-mark-and-failed-hero-1200x800-1-1024x683.png)
+![肾脏衰老与巨噬细胞研究配图](https://lifespan.io/wp-content/uploads/2026/12/Senescence-and-macrophages.jpg)
 
----
+### 2. 小鼠保留了蝾螈再生肢体所需的部分位置记忆基因
 
-### 2. 血液炎症指标与老年人记忆力下降速度相关
+据 [GEN 的报道](https://www.genengnews.com/topics/translational-medicine/mice-share-some-genes-that-axolotls-use-to-regenerate-limbs/)，Whitehead 研究所团队在 Nature Communications 发表研究，绘制了蝾螈和小鼠成年肢体的基因活动图谱，覆盖两个物种近 30 万个细胞。位置记忆指细胞记住自己在肢体哪一段的分子信息，是重建组织时的“图纸”。蝾螈能整肢重生而小鼠不能，但小鼠的结缔组织中同样保留这类分区基因活动，只是强度较弱；研究还发现一个在蝾螈结缔组织中强烈分区表达、在哺乳动物中丢失的基因 Proxima，功能未知。这只说明哺乳动物保留了部分再生“图纸”，不代表人能重新长出组织。
 
-发表于 Neurology Open Access 的一项研究发现，血液中炎症标志物水平较高的老年人，思维和记忆能力随时间衰退的速度也更快。炎症标志物是通过血液检测反映体内炎症程度的指标，常用于心血管和神经系统研究。据 [News-Medical 的报道](https://www.news-medical.net/news/20261224/Blood-inflammation-marker-linked-to-faster-memory-decline-in-seniors.aspx)，该研究于 2026 年 12 月 23 日发表，具体标志物种类、样本量和观察时长等细节待核查原文。这是相关性研究，不能说明炎症直接导致记忆衰退，也不代表降低炎症指标就能延缓认知下降。
+![蝾螈肢体中的两种基因表达模式](https://www.genengnews.com/wp-content/uploads/2026/12/WhiteHeadInst_AxolotlLimb-300x183.jpg)
+（图示：蝾螈肢体上两种基因表达模式，蓝色在拇指侧更强，橙色在小指侧更强。）
 
----
+### 3. AI 参与起草肝病新药的监管申报文件
 
-### 3. 大脑废物清除与小胶质细胞炎症可能互相加剧
+据 [Longevity.Technology 的报道](https://longevity.technology/news/ai-helped-write-this-liver-drugs-fda-filing/)，生物技术公司 Enveda 治疗酒精相关肝病的口服药已进入人体试验，其提交给美国 FDA 的申报文件部分由 AI 模型 Claude 参与起草。新药在美国获准用于人体前，公司必须向监管机构提交大量说明药物成分、试验过程和安全性依据的文件，此次报道显示大语言模型开始进入这一文书环节。AI 协助的是文件撰写，不改变药物本身的安全性和疗效，药效仍取决于后续人体试验结果。
 
-[Fight Aging! 整理的一篇综述](https://www.fightaging.org/archives/2026/12/a-feedback-loop-between-microglial-inflammation-and-glymphatic-dysfunction-in-the-aging-brain/)提出，大脑的两个衰老机制可能形成恶性循环：脑脊液（大脑用来冲走代谢废物的液体）的排出通道随年龄逐渐堵塞，废物积累又激活小胶质细胞（大脑中负责免疫清扫的细胞）持续炎症，而炎症反过来进一步破坏废物清除的运输机制。综述区分了小鼠实验结果和人脑单细胞测序数据，指出两者之间存在基因表达上的重叠，但从小鼠到人体的因果关系尚未建立，目前仍属机制假说阶段。
+[![来源配图：AI helped write this liver drug’s FDA filing](https://longevity.technology/wp-content/uploads/2026/12/ai-helped-write-this-liver-drugs-fda-filing-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/ai-helped-write-this-liver-drugs-fda-filing/)
 
----
+### 4. 荧光染料在人视网膜中照出渐冻症相关蛋白
 
-### 4. AI 基准测评显示生物学排行榜的榜首结论不可靠
+据 [Longevity.Technology 的报道](https://longevity.technology/news/amydis-finds-als-linked-protein-in-human-retina/)，圣地亚哥公司 Amydis 的研究在捐献的人类视网膜中，用注射式荧光染料标记出与渐冻症相关的蛋白。渐冻症即肌萎缩侧索硬化，损害运动神经。眼睛是少数能直接观察神经组织的窗口，这一结果提示未来的眼科检查也许能顺带观察身体其他部位的神经退行变化。目前证据来自捐献视网膜组织的实验，尚未在患者中验证能否提前发现疾病。
 
-一项预印本研究分析了蛋白质结构、基因组学、病理学、药物发现等六个生物学 AI 基准的 16 种评测配置，发现在其中 12 种配置里，根本无法确定唯一最优模型。基准测评（Benchmark）是用标准化题目衡量模型能力的常见方法，但该研究发现，仅改变评测题目的抽样方式或评分规则，就能让排名前列的模型对调约 16% 的相对顺序。论文建议发布"候选最优模型集合"而非单一榜首，可在 [论文索引页](https://papers.cool/arxiv/2612.40659) 查看详细分析。这项分析本身也是预印本，尚未经过同行评审。
+[![来源配图：Amydis finds ALS-linked protein in human retina](https://longevity.technology/wp-content/uploads/2026/12/amydis-finds-als-linked-protein-in-human-retina-angled-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/amydis-finds-als-linked-protein-in-human-retina/)
 
----
+### 5. 针对心脏变硬疤痕的药物完成健康人阶段并首次给药患者
 
-### 5. 肠道菌群或能弱化肥胖相关基因的影响
+据 [Longevity.Technology 的报道](https://longevity.technology/news/haya-takes-aim-at-scarring-that-stiffens-the-heart/)，HAYA Therapeutics 用于心肌增厚、舒张受限疾病的药物已通过健康志愿者安全性阶段，并首次给患者用药。这类心脏问题里泵血尚可，麻烦在于心脏放松和重新充盈变差，与心肌中的疤痕样纤维化有关。首次患者给药只代表进入早期临床阶段，是否改善病情要看后续疗效数据，不能当作已证明有效。
 
-据 [Longevity.Technology 的报道](https://longevity.technology/news/where-obesity-genes-count-for-less/)，Digbi Health 的一项研究发现，携带较多肠道微生物 Eisenbergiella 的人群中，遗传因素对体重指数（BMI）的预测力明显减弱，即基因背景相同的人，肠道菌群组成不同，体重可能有显著差异。这是观察性研究，来源于一家商业健康公司，具体样本量、研究设计和独立审查状态待核查，目前不能说明调节这种菌群就会改变个人体重结果。
+### 6. 社区夜间灯光更亮与大脑老化更快存在关联
 
-[![来源配图：Where obesity genes count for less](https://longevity.technology/wp-content/uploads/2026/12/where-obesity-genes-count-for-less-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/where-obesity-genes-count-for-less/)
-
----
-
-### 6. 人类单细胞图谱分析存在大规模批次偏差，新方法切割误报率
-
-一篇预印本提出，在分析人类组织单细胞基因图谱（即逐一测量每个细胞基因活动的技术）时，因缺乏配对健康对照，直接使用外部参考数据集会引入严重偏差：跨六个器官、逾 2000 名捐献者的测试中，外部参考导致高达 64.6% 的"发现"在生物学上是假阳性，甚至可能逆转小胶质细胞疾病方向的结论。研究团队提出 ENRL 方法，利用活检样本中同时采集的非目标细胞作为内部阴性对照，在五个器官的测试中将假阳性削减 3.8 至 4.4 倍。详见 [论文索引页](https://papers.cool/arxiv/2612.40173)，该成果为预印本，尚未经同行评审。
-
----
-
-### 7. AI 智能体在分子生物学综合任务上最高解决率达 67%
-
-DogmaBench 是一个包含 46 个长流程生物分子研究任务的开源基准，任务覆盖 DNA、RNA、蛋白质及跨模态复合物，题目来自已发表湿实验室数据，在隔离容器中离线验证。测试 15 种前沿智能体配置后，表现最好的系统解决了 67.4% 的任务，但研究发现编程能力强并不保证科学有效性——智能体常常构建出能运行的流程，却忽略关键的生物物理约束。[论文索引页](https://papers.cool/arxiv/2612.40388)提供完整任务列表，这是预印本评测，不代表实际科研部署效果。
-
----
-
-### 8. Amgen 以 71 亿美元押注 RNA 药物递送技术
-
-Amgen 宣布与 Soufflé Therapeutics 达成价值 71 亿美元的交易，目标是解决 RNA 药物领域长期存在的核心难题：如何将遗传物质精准送达目标细胞。RNA 药物的原理类似一封写好的指令信，问题在于如何把它可靠地投递到正确地址。据 [Longevity.Technology 的报道](https://longevity.technology/news/amgens-7-1b-deal-targets-the-missing-link-in-rna-drugs/)，具体技术方案和适应症细节有待核查，交易金额包含里程碑付款，不代表已确认临床疗效。
-
-![Amgen RNA药物递送交易配图](https://longevity.technology/wp-content/uploads/2026/12/amgens-7-1b-deal-targets-the-missing-link-in-rna-drugs-revised-hero-1200x800-1-1024x683.png)
-
----
-
-### 9. 脑电图加频段限制后，AI 识别痴呆准确率提升近 10%
-
-一篇预印本报告，在用脑电图（EEG，记录大脑电活动的无创检测）训练 Transformer 模型识别痴呆时，只保留 1–13 Hz 的低频段信号（对应 delta、theta、alpha 三个与痴呆相关的频段），比输入全频段信号的受试者级别宏观 F1 分数提升 9.6%。F1 分数是综合衡量识别准确率和覆盖率的指标，满分为 1。这一预处理步骤本身很简单，但研究属于预印本阶段，样本量和具体数据集待核查，能否用于临床诊断还需独立验证，详见[论文索引页](https://papers.cool/arxiv/2612.40004)。
-
----
-
-### 10. 单细胞分析自主智能体在数据溯源和可重现性上优于对照系统
-
-CellScientist 是一个面向单细胞和空间组学（逐细胞测量基因活动并保留空间位置信息的技术）的自主科研智能体，核心机制是在生成分析方案前先检查数据设计与研究问题是否匹配，再调用生物学知识库约束假设生成。在 20 个主题、300 篇自动生成报告的盲评中，CellScientist 在数据结论可追溯性（7.75 vs 5.73）和可重现性（6.05 vs 4.42）两项上明显优于对照系统 OpenScientist，均分差 0.81（满分 10）。[论文索引页](https://papers.cool/arxiv/2612.39806)提供评估框架细节；评审由同一自动化系统完成，尚未经独立同行审查。
-
----
-
-## **⚡ 产品与功能更新**
-
-### 信迈 PCSK9 抗体在中国申请新适应症
-
-信达生物旗下的 PCSK9 抗体药物 SINTBILO（tafolecimab）已获中国国家药监局（NMPA）受理新适应症申请，拟作为单药疗法用于非家族性高胆固醇血症和混合型血脂异常。PCSK9 抗体是一类通过阻断特定蛋白来帮助肝脏清除血液中低密度脂蛋白胆固醇的注射药物，此前已在家族性高胆固醇血症中获批。据 [Longevity.Technology 的报道](https://longevity.technology/news/innovent-seeks-expanded-use-of-pcsk9-antibody-in-china/)，目前属于受理阶段，不代表已获批准或确认疗效。
-
----
+据 [Medical Xpress 的报道](https://medicalxpress.com/news/2026-12-brighter-night-neighborhood-linked-faster.html)，一项研究提出，城区夜间人造光更亮的社区，与居民大脑老化速度更快之间存在关联。人造夜光会干扰生物节律，即身体跟随约 24 小时明暗周期运转的睡眠与激素节律。这篇报道目前只给出研究方向，样本规模、测量方法和具体数据待核查，关联本身也不能说明灯光导致大脑老化。
 
 ## **🧪 前沿研究**
 
-### 痴呆护理者 AI 支持系统的评测框架 DemenCare
+### 乳腺癌早期检测的新思路：读取宿主免疫特征
 
-一篇预印本提出专门针对非正式痴呆护理者（即家庭成员等非专业照护者）的大语言模型评测框架 DemenCare，定义了安全性、可操作性、同理心、易读性和信息依据五类共十项指标。在 25 个护理者真实问题、45 条回答的小规模试评中，AI 生成的回答在多数维度上评分高于从同伴论坛采样的人工回答，但检索增强生成（RAG，即让模型先查相关资料再回答）在同理心和危机应对上并未带来额外提升。这是假设验证阶段的初步评测，样本量很小，不能推广为对实际护理支持效果的评价，详见[论文索引页](https://papers.cool/arxiv/2612.41344)。
+据 [News-Medical 的报道](https://www.news-medical.net/news/20261225/Host-immune-signatures-offer-new-avenues-for-early-breast-cancer-detection.aspx)，一项研究提出用宿主免疫特征作为乳腺癌早期检测的新途径。宿主免疫特征指患者自身免疫系统对肿瘤留下的可测量信号；现有影像筛查受乳腺致密度、假阳性召回、过度诊断和间隔癌等限制。该报道目前只介绍研究方向，免疫特征如何测量、准确率多少需待核查原文数据。
 
----
+### 血液化学时钟的年龄加速与低肌肉量相关
+
+据 [Fight Aging 的报道](https://www.fightaging.org/archives/2026/12/age-acceleration-in-clinical-chemistry-clocks-correlates-with-low-muscle-mass)，一项人类研究的分析显示，临床化学时钟估算出的年龄加速与较低的肌肉量相关。临床化学时钟指用常规血液化验指标训练的模型，用来估算生理年龄比实际年龄快多少。这是二手汇总报道而非原始论文，人群层面的相关不等于肌肉流失导致衰老加快，个人单次估算值也不能当作健康诊断。
 
 ## **⌘ 开源 TOP 项目**
 
-### MHKhan50/longevity-clock-audit：审计生物年龄时钟对死亡率预测的实际增量
+### lucascamillomd/pyaging：GPU 加速的衰老时钟工具合集
 
-这个项目基于 NHANES（美国全国健康与营养调查数据库）评估多种生物年龄时钟——即通过血液或其他指标估算一个人生理衰老程度的算法——在控制实际年龄后，这些时钟能多大程度上独立预测死亡率。对于想核查"生物年龄比实际年龄更能预测健康"这一常见说法是否成立的研究者或数据分析师，这个仓库提供了一个可复现的审计流程。仓库地址见 [GitHub](https://github.com/MHKhan50/longevity-clock-audit)，许可证和运行环境信息待核查。
+这个 Python 库把多种衰老时钟集中在一个包里。衰老时钟是用血液化验或基因数据等指标估算生理年龄的模型，与实际年龄相比可反映衰老速度，是生物年龄研究的常用工具。适合做衰老相关数据分析的研究者和开发者，仓库见 [GitHub](https://github.com/lucascamillomd/pyaging)，可了解支持哪些时钟和输入格式。输入未给出许可证信息，使用前需自行核查；135 颗星与近期活跃为观察到的数据，不构成对该工具准确性的独立验证。
 
----
+### ai-2070/biomarker-tracker：本地记录血液指标并估算生理年龄
 
-### Odey340/Scallion：从血液指标估算生物年龄的黑客松项目
-
-Scallion 是 HackRice 16 黑客松的参赛作品，获得两个奖项，功能是从血液检测面板的数值估算生物年龄。项目适合对生物年龄算法感兴趣、希望了解基于常规血液指标建模方式的开发者和学生。需要注意，黑客松项目通常处于原型阶段，估算结果不等于经临床验证的诊断工具。仓库地址见 [GitHub](https://github.com/Odey340/Scallion)，依赖环境和许可证待核查。
-
----
+按项目自述，这个工具支持在本地记录多年的化验结果和身体数据，用 PhenoAge 算法估算生理年龄，对每项指标给出白话解释和带来源的生活方式研究，并可选配带引用核查的 AI 助手。PhenoAge 是基于常规血液指标的生理年龄算法。适合长期跟踪自身数据的用户，无需账号、云端和遥测。仓库见 [GitHub](https://github.com/ai-2070/biomarker-tracker)；以上功能为项目描述，未经独立验证，输入未提供许可证信息，使用前需自行确认。
 
 ## **❓ 相关问题**
 
-### VY7523 清除了 tau 蛋白片段却没有减慢病变，这说明什么？
+### 生物年龄时钟说我“年龄加速”，能当作健康变差的证据吗？
 
-直接答案：这说明降低某个蛋白片段的水平，并不等于阻止了它在大脑中的实际堆积或病变进展。MTBR-tau 是脊髓液中可检测的片段，但脑部扫描显示的是整体 tau 病理变化，两者不是同一终点。这个结果提示，把脊髓液指标下降当作疾病减慢的替代证明，目前还缺乏足够依据。可沿 [Longevity.Technology 的报道](https://longevity.technology/news/the-alzheimers-drug-that-hit-its-mark-and-failed/) 查看试验设计细节，原始试验数据待核查原始论文或临床注册信息。
+不能只凭一次结果下结论。临床化学时钟是从常规血液指标估算生理年龄与实际年龄差值的统计模型，[当日报道](https://www.fightaging.org/archives/2026/12/age-acceleration-in-clinical-chemistry-clocks-correlates-with-low-muscle-mass)提到它与低肌肉量相关，但这是人群层面的相关分析，且为二手汇总而非原始论文。想了解时钟的原理和实现方式，可以查看 [pyaging 仓库](https://github.com/lucascamillomd/pyaging)。
