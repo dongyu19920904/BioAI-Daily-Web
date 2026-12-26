@@ -8,17 +8,17 @@ sidebar:
 
 > **Your daily feed for AI + Longevity / Life Extension / Aging Research**
 
-AI Longevity Daily is a newsletter platform focused on the intersection of AI and longevity / life extension / aging / biological age / rejuvenation. It's built to help investors, product managers, founders, and students stay on top of what's happening in this niche — faster and with less noise.
+AI Longevity Daily is a newsletter platform focused on the intersection of AI with longevity, life extension, aging, biological age, and rejuvenation. It's built to help investors, product managers, founders, and students stay on top of what's happening in this niche — without spending hours digging through the noise.
 
 ### 🎯 What We're About
 
 - **Topic**: AI Longevity Science, covering longevity, life extension, aging, biological age, and rejuvenation
 - **Audience**: Investors, product managers, founders, and students interested in AI + longevity / aging research
-- **Vibe**: Professional but approachable — like getting the scoop from a knowledgeable friend
+- **Vibe**: Professional but approachable — like a knowledgeable friend keeping you in the loop
 
 ### ⭐ What We Cover
 
-Every day, AI Longevity Daily automatically aggregates the latest from across the field: 🔍
+AI Longevity Daily auto-aggregates the latest developments in the field every single day:
 
 #### 🧬 Core Coverage Areas
 
@@ -29,15 +29,15 @@ Every day, AI Longevity Daily automatically aggregates the latest from across th
 - **📊 Biological Age & Biomarkers**: Biological age clocks, age-related biomarkers, aging assessment
 - **🔬 Tools & Platforms**: Data platforms, models, and open-source tools serving longevity / aging research
 
-#### 📡 Source Types
+#### 📡 Sources We Pull From
 
 - 🔥 Industry news and hot takes
-- 📦 Open-source project finds
+- 📦 Open-source project discoveries
 - 📄 Cutting-edge academic papers
-- 💬 Expert opinions and commentary
+- 💬 Expert opinions from the field
 - 🚀 Product and feature updates
 
-All content is automatically fetched, generated, and published via **CloudFlare Workers + AI**, so you always get timely, comprehensive coverage.
+All content is automatically fetched, generated, and published via **CloudFlare Workers + AI**, keeping things timely and comprehensive.
 
 ### 🔗 Get in Touch
 
@@ -47,4 +47,4 @@ All content is automatically fetched, generated, and published via **CloudFlare 
 
 ---
 
-**AI Longevity Daily — your shortcut to understanding the latest in AI + longevity / life extension / aging research. 🧬✨**
+**AI Longevity Daily — your fastest way to stay sharp on what's new in AI + longevity / life extension / aging research. 🧬✨**
