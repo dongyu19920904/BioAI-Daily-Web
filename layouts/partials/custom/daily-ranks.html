@@ -1,0 +1,26 @@
+{{- /* Only a complete, consecutively numbered Chinese TOP list can carry
+      older ranks inside all bold titles. Preserve anchor IDs and raw notes. */ -}}
+{{- $html := .html -}}
+{{- if and (eq .kind "daily") (eq .page.Language.Lang "zh") -}}
+  {{- range findRESubmatch `(?ms)^## [^\r\n]*今日焦点[ \t]+TOP[ \t]+([1-9]\d?)\b[^\r\n]*\r?\n(.*?)(?:^## |\z)` .page.RawContent 1 -}}
+    {{- $body := index . 2 -}}
+    {{- $pairs := findRESubmatch `(?m)^### ([1-9]\d?)\. \*\*([1-9]\d?)\. \S` $body -}}
+    {{- $valid := and (ge (len $pairs) 2) (eq (len $pairs) (int (index . 1))) (eq (len $pairs) (len (findRE `(?m)^### ` $body))) -}}
+    {{- $previous := 0 -}}
+    {{- range $i, $p := $pairs -}}
+      {{- $valid = and $valid (eq (int (index $p 1)) (add $i 1)) (gt (int (index $p 2)) $previous) -}}
+      {{- $previous = int (index $p 2) -}}
+    {{- end -}}
+    {{- if $valid -}}
+      {{- range $pairs -}}
+        {{- $n := index . 1 -}}
+        {{- $old := index . 2 -}}
+        {{- $label := printf "<h3>%s. <strong>" $n -}}
+        {{- $html = replace $html (printf "%s%s. " $label $old) $label 1 -}}
+        {{- $link := printf `(href="#%s-%s-[^"]+">)%s[.] %s[.] ` $n $old $n $old -}}
+        {{- $html = replaceRE $link (printf "${1}%s. " $n) $html 1 -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return ($html | safeHTML) -}}
