@@ -1,121 +1,78 @@
 ---
 linkTitle: AI生命延续学日报
-title: AI生命延续学日报 2026/12/25
+title: AI生命延续学日报 2026/12/26
 breadcrumbs: false
-next: /en/2026-12/2026-12-25
+next: /en/2026-12/2026-12-26
 description: Daily AI + longevity news and insights, tracking aging biology, rejuvenation,
   biological age, lifespan interventions, and related tools and models.
 cascade:
   type: docs
 ---
-## **Today's Summary**
+## **Today's Digest**
 
 ```
-An experimental antibody cleared Alzheimer's-related protein fragments with a good safety profile.
-An observational study found that older adults with higher blood inflammation markers decline faster cognitively.
-But brain scans showed protein buildup didn't slow down — improved markers don't equal slower disease.
+Kidney senescent cells and inflammatory immune cells feed each other — a mouse study found a way to break the loop.
+A liver disease drug now in human trials had part of its regulatory filing drafted with AI help.
+Those kidney results come only from human tissue and animal experiments, so clinical validation is still needed before they reach patients.
 ```
 
-## **🔥 Top 10 Today**
+## 🔥 **Today's Top 6 Focus**
 
-### 1. Alzheimer's Drug Hit Its Target Protein but Didn't Slow Brain Pathology
+### 1. Kidney senescent cells and inflammatory immune cells feed each other — researchers found a way to break the loop
 
-Voyager Therapeutics' experimental antibody VY7523 delivered a puzzling result in early clinical trials: the drug was safe, spinal fluid tests showed MTBR-tau (the protein fragment most closely tied to neurofibrillary tangle formation) dropped by over 70%, patients didn't develop brain swelling or microbleeds, and the immune system didn't reject it. But according to [a report from Longevity.Technology](https://longevity.technology/news/the-alzheimers-drug-that-hit-its-mark-and-failed/), brain scans showed actual tau protein buildup didn't slow down. That gap raises a real question: does clearing a protein fragment actually stop disease progression? Not necessarily — and it hints that Alzheimer's pathology may be more complex than any single target can explain.
+A study published in Cell Reports found that senescent cells in the kidneys — cells that have stopped dividing but still pump out inflammatory signals — push macrophages into a pro-inflammatory state, and those inflammatory macrophages in turn make the senescence worse, creating a previously unrecognized loop. Macrophages are immune cells that clean up debris and help with tissue repair. As [reported by Lifespan.io](https://lifespan.io/reversing-a-feedback-loop-of-kidney-senescence/), the researchers confirmed this loop in human kidneys removed because of tumors and in cell experiments, then significantly reduced kidney fibrosis in mice using navitoclax, a drug that clears senescent cells, plus CSF-1fc, which promotes repair-type macrophages. 🧪 So far the results hold only in human tissue and animal experiments — whether they translate to patients will take clinical trials.
 
-![Alzheimer's drug report cover image](https://longevity.technology/wp-content/uploads/2026/12/the-alzheimers-drug-that-hit-its-mark-and-failed-hero-1200x800-1-1024x683.png)
+![Illustration of kidney senescence and macrophage research](https://lifespan.io/wp-content/uploads/2026/12/Senescence-and-macrophages.jpg)
 
----
+### 2. Mice retain some of the position-memory genes axolotls need to regenerate limbs
 
-### 2. Blood Inflammation Markers Are Linked to Faster Memory Decline in Older Adults
+A Whitehead Institute team mapped gene activity in adult limbs of both axolotls and mice, covering nearly 300,000 cells across the two species, in a study published in Nature Communications. Position memory is the molecular information that tells a cell which segment of the limb it sits in — essentially the "blueprint" for rebuilding tissue. Axolotls can regrow entire limbs and mice can't, yet mice still show this kind of zoned gene activity in their connective tissue, just weaker. The study also found a gene called Proxima that's strongly zone-specific in axolotl connective tissue but lost in mammals, with unknown function. As [reported by GEN](https://www.genengnews.com/topics/translational-medicine/mice-share-some-genes-that-axolotls-use-to-regenerate-limbs/), this only means mammals kept part of the regeneration "blueprint" — it doesn't mean humans can regrow tissue. 🦎
 
-A study published in Neurology Open Access found that older adults with higher blood inflammation marker levels show faster decline in thinking and memory over time. Inflammation markers are blood-test indicators of systemic inflammation, commonly used in cardiovascular and neuroscience research. Per [News-Medical's report](https://www.news-medical.net/news/20261224/Blood-inflammation-marker-linked-to-faster-memory-decline-in-seniors.aspx), the paper was published December 23, 2026 — specific marker types, sample size, and follow-up duration need verification from the primary source. This is correlational research: it doesn't show inflammation directly causes memory decline, and it doesn't mean lowering inflammation markers will slow cognitive deterioration.
+![Two gene expression patterns in an axolotl limb](https://www.genengnews.com/wp-content/uploads/2026/12/WhiteHeadInst_AxolotlLimb-300x183.jpg)
+(Illustration: two gene expression patterns in the axolotl limb — blue is stronger on the thumb side, orange on the pinky side.)
 
----
+### 3. AI helped draft the regulatory filing for a liver disease drug
 
-### 3. Brain Waste Clearance and Microglial Inflammation May Fuel Each Other in a Vicious Cycle
+Enveda, a biotech company, has taken an oral drug for alcohol-related liver disease into human trials — and part of its filing to the U.S. FDA was drafted with help from the AI model Claude. As [reported by Longevity.Technology](https://longevity.technology/news/ai-helped-write-this-liver-drugs-fda-filing/), before a new drug can be used in humans in the U.S., the company must submit reams of documents to regulators covering the drug's ingredients, trial process, and safety rationale — and this report shows large language models are starting to enter that paperwork stage. ✍️ AI helped write the documents; it doesn't change the drug's safety or efficacy, which still depends on upcoming human trial results.
 
-[A review compiled by Fight Aging!](https://www.fightaging.org/archives/2026/12/a-feedback-loop-between-microglial-inflammation-and-glymphatic-dysfunction-in-the-aging-brain/) makes the case that two aging mechanisms in the brain may lock into a feedback loop: the glymphatic system (the brain's cerebrospinal fluid drainage network for flushing metabolic waste) gradually clogs with age, waste accumulates and triggers sustained inflammation in microglia (the brain's immune cleanup cells), and that inflammation then further damages the waste-clearance machinery. The review distinguishes between mouse experiment findings and human single-cell sequencing data, noting overlapping gene expression patterns between the two — but the causal chain from mouse to human brain hasn't been established yet. This remains a mechanistic hypothesis.
+[![Source image: AI helped write this liver drug's FDA filing](https://longevity.technology/wp-content/uploads/2026/12/ai-helped-write-this-liver-drugs-fda-filing-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/ai-helped-write-this-liver-drugs-fda-filing/)
 
----
+### 4. A fluorescent dye lights up ALS-linked protein in the human retina
 
-### 4. AI Biology Benchmarks Can't Reliably Identify a Single Best Model, Study Finds
+Amydis, a San Diego company, used an injectable fluorescent dye to tag a protein linked to ALS in donated human retinas. ALS — amyotrophic lateral sclerosis, also known as Lou Gehrig's disease — damages motor nerves. As [reported by Longevity.Technology](https://longevity.technology/news/amydis-finds-als-linked-protein-in-human-retina/), the eye is one of the few windows where you can directly observe nerve tissue, so this result hints that future eye exams might double as a way to watch neurodegeneration elsewhere in the body. 👁️ The evidence so far comes from experiments on donated retinal tissue — whether it can catch the disease earlier in living patients hasn't been verified yet.
 
-A preprint analyzed 16 evaluation configurations across six biology AI benchmarks covering protein structure, genomics, pathology, and drug discovery — and found that in 12 of those configurations, no single best model could be identified with confidence. Benchmarks use standardized test sets to measure model capability, but the study found that simply changing how test questions are sampled or how scoring rules are set could swap the relative ranking of top models about 16% of the time. The authors recommend reporting a "set of candidate top models" rather than a single leaderboard winner. Full analysis is available at the [paper index page](https://papers.cool/arxiv/2612.40659). Note: this analysis is itself a preprint and hasn't been peer-reviewed.
+[![Source image: Amydis finds ALS-linked protein in human retina](https://longevity.technology/wp-content/uploads/2026/12/amydis-finds-als-linked-protein-in-human-retina-angled-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/amydis-finds-als-linked-protein-in-human-retina/)
 
----
+### 5. A drug targeting heart-stiffening scar tissue clears the healthy-volunteer stage and dosed its first patient
 
-### 5. Gut Bacteria May Weaken the Influence of Obesity Genes
+HAYA Therapeutics' drug for conditions where the heart muscle thickens and can't relax properly has passed its safety phase in healthy volunteers and just dosed its first patient. In this type of heart problem, pumping is still okay — the trouble is the heart gets worse at relaxing and refilling, which is tied to scar-like fibrosis in the heart muscle. As [reported by Longevity.Technology](https://longevity.technology/news/haya-takes-aim-at-scarring-that-stiffens-the-heart/), dosing the first patient only marks entry into early clinical testing. Whether it actually improves the disease depends on efficacy data down the road — don't read it as proven effective. ❤️
 
-A study by Digbi Health, [reported by Longevity.Technology](https://longevity.technology/news/where-obesity-genes-count-for-less/), found that among people carrying higher levels of the gut microbe *Eisenbergiella*, genetic factors had noticeably less predictive power over BMI — meaning people with identical genetic backgrounds but different gut microbiome compositions could have meaningfully different body weights. This is observational research from a commercial health company; sample size, study design, and independent review status all need verification. It doesn't show that modulating this microbe will change anyone's weight outcome.
+### 6. Brighter neighborhood night lighting is linked to faster brain aging
 
-[![Source image: Where obesity genes count for less](https://longevity.technology/wp-content/uploads/2026/12/where-obesity-genes-count-for-less-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/where-obesity-genes-count-for-less/)
+A study suggests a link between neighborhoods with brighter artificial light at night and faster brain aging in residents. Artificial night light disrupts circadian rhythms — the sleep and hormone cycles that run on the body's roughly 24-hour light-dark schedule. As [reported by Medical Xpress](https://medicalxpress.com/news/2026-12-brighter-night-neighborhood-linked-faster.html), the report so far only points at a research direction: sample size, measurement methods, and actual data still need checking, and the link itself doesn't prove lighting causes brain aging. 🌃
 
----
+## 🧪 **Cutting-Edge Research**
 
-### 6. Human Single-Cell Atlas Analyses Have a Massive Batch Bias Problem — New Method Cuts False Positives
+### A new angle on early breast cancer detection: reading host immune signatures
 
-A preprint argues that human tissue single-cell gene expression studies (which measure gene activity cell by cell) carry serious bias when researchers lack paired healthy controls and use external reference datasets instead. Across six organs and over 2,000 donors, external references produced findings where up to 64.6% were biologically false positives — and could even reverse conclusions about the direction of microglial disease states. The team's proposed fix, ENRL, uses non-target cells collected simultaneously from the same biopsy as internal negative controls, reducing false positives by 3.8 to 4.4 times across five organs. See the [paper index page](https://papers.cool/arxiv/2612.40173) for details. This is a preprint and has not yet been peer-reviewed.
+Host immune signatures — measurable signals a patient's own immune system leaves in response to a tumor — could offer a new route for early breast cancer detection, according to a study. Current imaging screening is limited by breast density, false-positive recalls, overdiagnosis, and interval cancers. As [reported by News-Medical](https://www.news-medical.net/news/20261225/Host-immune-signatures-offer-new-avenues-for-early-breast-cancer-detection.aspx), the report for now only introduces the research direction — how the immune signatures are measured and how accurate they are will need a look at the original data.
 
----
+### Age acceleration in blood chemistry clocks correlates with low muscle mass
 
-### 7. AI Agents Solve 67% of Molecular Biology Tasks on a New Comprehensive Benchmark
+An analysis of a human study shows that age acceleration estimated by clinical chemistry clocks correlates with lower muscle mass. A clinical chemistry clock is a model trained on routine blood test results to estimate how much faster your physiological age is running than your actual age. As [reported by Fight Aging](https://www.fightaging.org/archives/2026/12/age-acceleration-in-clinical-chemistry-clocks-correlates-with-low-muscle-mass), this is secondhand summary reporting, not the original paper — a population-level correlation doesn't mean muscle loss drives aging, and a single personal estimate shouldn't be treated as a health diagnosis either. 💪
 
-DogmaBench is an open-source benchmark of 46 long-horizon biomolecular research tasks covering DNA, RNA, proteins, and cross-modal complexes, drawn from published wet-lab data and verified offline in isolated containers. Testing 15 frontier agent configurations, the best system solved 67.4% of tasks — but strong coding ability didn't guarantee scientific validity. Agents frequently built pipelines that ran correctly while ignoring critical biophysical constraints. The [paper index page](https://papers.cool/arxiv/2612.40388) has the full task list. This is a preprint benchmark, not a measure of real-world research deployment.
+## ⌘ **Open Source Top Projects**
 
----
+### lucascamillomd/pyaging: a GPU-accelerated collection of aging clock tools
 
-### 8. Amgen Is Betting $7.1 Billion on RNA Drug Delivery
+This Python library gathers multiple aging clocks into a single package. Aging clocks are models that estimate physiological age from inputs like blood panels or genetic data — compared against your actual age, they reflect aging speed, making them a common tool in biological age research. It's a good fit for researchers and developers doing aging-related data analysis. Check the [GitHub repo](https://github.com/lucascamillomd/pyaging) to see which clocks and input formats are supported. ⚠️ The input listed no license information, so verify that yourself before use — the 135 stars and recent activity are observed data, not an independent validation of the tool's accuracy.
 
-Amgen has announced a $7.1 billion deal with Soufflé Therapeutics targeting one of RNA medicine's core unsolved problems: getting genetic material reliably to the right cells. RNA drugs work like a written set of instructions — the challenge is delivering the envelope to the correct address. Per [Longevity.Technology's report](https://longevity.technology/news/amgens-7-1b-deal-targets-the-missing-link-in-rna-drugs/), specific technology details and target indications are still pending verification. The deal total includes milestone payments and doesn't reflect confirmed clinical efficacy.
+### ai-2070/biomarker-tracker: log blood markers locally and estimate your physiological age
 
-![Amgen RNA drug delivery deal image](https://longevity.technology/wp-content/uploads/2026/12/amgens-7-1b-deal-targets-the-missing-link-in-rna-drugs-revised-hero-1200x800-1-1024x683.png)
+This tool — going by the project's own description — lets you log years of lab results and body data locally, estimates physiological age with the PhenoAge algorithm, gives plain-language explanations for each marker plus sourced lifestyle studies, and offers an optional AI assistant with citation checking. PhenoAge is a physiological age algorithm based on routine blood markers. It suits users tracking their own data long-term, with no accounts, cloud, or telemetry involved. The repo is on [GitHub](https://github.com/ai-2070/biomarker-tracker). 🔒 The features above are project claims, not independently verified, and no license info was provided in the input — confirm before you rely on it.
 
----
+## ❓ **Related Questions**
 
-### 9. Restricting EEG to Low Frequency Bands Boosts AI Dementia Detection by Nearly 10%
+### My biological age clock says I have "age acceleration" — is that proof my health is declining?
 
-A preprint reports that when training a Transformer model on EEG data (a non-invasive test recording the brain's electrical activity) to identify dementia, limiting input to the 1–13 Hz low-frequency range — covering the delta, theta, and alpha bands associated with dementia — improved subject-level macro F1 score by 9.6% over using the full frequency spectrum. F1 score measures the balance between precision and recall, with 1.0 as the maximum. The preprocessing step itself is simple, but this is a preprint — sample size and specific datasets need verification, and clinical diagnostic use requires independent validation. See the [paper index page](https://papers.cool/arxiv/2612.40004).
-
----
-
-### 10. CellScientist Autonomous Agent Outperforms Baseline on Data Traceability and Reproducibility in Single-Cell Analysis
-
-CellScientist is an autonomous research agent built for single-cell and spatial omics (measuring gene activity per cell while preserving spatial location). Its core mechanism: before generating an analysis plan, it checks whether the data design actually matches the research question, then uses a biological knowledge base to constrain hypothesis generation. In a blind evaluation of 300 auto-generated reports across 20 topics, CellScientist clearly outperformed the baseline system OpenScientist on data traceability (7.75 vs 5.73) and reproducibility (6.05 vs 4.42), with an overall mean difference of 0.81 out of 10. The [paper index page](https://papers.cool/arxiv/2612.39806) has evaluation framework details. Reviews were conducted by the same automated system and have not been independently peer-reviewed.
-
----
-
-## **⚡ Product & Feature Updates**
-
-### SINTBILO (Tafolecimab) Files for New Indication in China
-
-Innovent Biologics' PCSK9 antibody SINTBILO (tafolecimab) has been accepted for review by China's National Medical Products Administration (NMPA) for a new indication: monotherapy for non-familial hypercholesterolemia and mixed dyslipidemia. PCSK9 antibodies work by blocking a specific protein to help the liver clear LDL cholesterol from the bloodstream and were previously approved for familial hypercholesterolemia. Per [Longevity.Technology's report](https://longevity.technology/news/innovent-seeks-expanded-use-of-pcsk9-antibody-in-china/), this is an acceptance for review — not an approval, and not a confirmation of efficacy.
-
----
-
-## **🧪 Frontier Research**
-
-### DemenCare: An Evaluation Framework for AI Systems Supporting Dementia Caregivers
-
-A preprint introduces DemenCare, an LLM evaluation framework specifically designed for informal dementia caregivers (family members and other non-professional caregivers), defining ten metrics across five categories: safety, actionability, empathy, readability, and information grounding. In a small pilot covering 25 real caregiver questions and 45 responses, AI-generated answers scored higher than human responses sampled from peer forums on most dimensions — but retrieval-augmented generation (RAG, where the model consults relevant sources before answering) didn't deliver additional gains on empathy or crisis response. This is a small-scale pilot at the hypothesis-testing stage and can't be generalized to actual caregiving support effectiveness. See the [paper index page](https://papers.cool/arxiv/2612.41344).
-
----
-
-## **⌘ Top Open Source Projects**
-
-### MHKhan50/longevity-clock-audit: Auditing Whether Biological Age Clocks Actually Add Mortality Prediction Value
-
-This project uses NHANES (the U.S. National Health and Nutrition Examination Survey) to evaluate how well various biological age clocks — algorithms that estimate physiological aging from blood or other biomarkers — independently predict mortality after controlling for chronological age. For researchers or data analysts who want to test whether "biological age predicts health better than chronological age" actually holds up, this repo provides a reproducible audit pipeline. The repo is on [GitHub](https://github.com/MHKhan50/longevity-clock-audit); license and runtime environment details need verification.
-
----
-
-### Odey340/Scallion: A Hackathon Project for Estimating Biological Age from Blood Markers
-
-Scallion is a HackRice 16 hackathon entry that won two awards, built to estimate biological age from blood panel values. It's a good fit for developers and students interested in biological age algorithms who want to understand how modeling from standard blood markers works. Worth noting: hackathon projects are typically prototypes — the estimates it produces are not a clinically validated diagnostic tool. The repo is on [GitHub](https://github.com/Odey340/Scallion); dependencies and license need verification.
-
----
-
-## **❓ Related Questions**
-
-### VY7523 cleared tau protein fragments but didn't slow pathology — what does that tell us? 🤔
-
-The short answer: lowering the level of a protein fragment in spinal fluid is not the same thing as stopping its actual buildup or pathological spread in the brain. MTBR-tau is a detectable fragment in cerebrospinal fluid, but brain scans measure overall tau pathology — these are different endpoints. The result challenges the assumption that a drop in a spinal fluid biomarker is a valid proxy for slower disease progression. You can follow up on the trial design through [Longevity.Technology's report](https://longevity.technology/news/the-alzheimers-drug-that-hit-its-mark-and-failed/); raw trial data needs verification from the primary paper or clinical registry.
+One result isn't enough to conclude anything. A clinical chemistry clock is a statistical model that estimates the gap between physiological age and actual age from routine blood markers. The [day's report](https://www.fightaging.org/archives/2026/12/age-acceleration-in-clinical-chemistry-clocks-correlates-with-low-muscle-mass) notes a link with low muscle mass, but that's a population-level correlation from secondhand summary reporting, not the original paper. Curious how these clocks work under the hood? The [pyaging repo](https://github.com/lucascamillomd/pyaging) is a solid place to look. 🧭
