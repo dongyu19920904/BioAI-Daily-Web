@@ -8,71 +8,71 @@ description: Daily AI + longevity news and insights, tracking aging biology, rej
 cascade:
   type: docs
 ---
-## **Today's Digest**
+## **Today's Summary**
 
 ```
-Kidney senescent cells and inflammatory immune cells feed each other — a mouse study found a way to break the loop.
-A liver disease drug now in human trials had part of its regulatory filing drafted with AI help.
-Those kidney results come only from human tissue and animal experiments, so clinical validation is still needed before they reach patients.
+Senescent kidney cells and inflammatory immune cells drive each other in a feedback loop — a mouse study found a way to break it.
+A new liver drug that has entered human trials had part of its regulatory filing drafted with AI assistance.
+The kidney findings come only from human tissue and animal experiments; clinical trials are still needed before they can help patients.
 ```
 
-## 🔥 **Today's Top 6 Focus**
+## **🔥 Top 6 Today**
 
-### 1. Kidney senescent cells and inflammatory immune cells feed each other — researchers found a way to break the loop
+### 1. Senescent Kidney Cells and Inflammatory Immune Cells Drive Each Other — Researchers Found a Way to Break the Cycle
 
-A study published in Cell Reports found that senescent cells in the kidneys — cells that have stopped dividing but still pump out inflammatory signals — push macrophages into a pro-inflammatory state, and those inflammatory macrophages in turn make the senescence worse, creating a previously unrecognized loop. Macrophages are immune cells that clean up debris and help with tissue repair. As [reported by Lifespan.io](https://lifespan.io/reversing-a-feedback-loop-of-kidney-senescence/), the researchers confirmed this loop in human kidneys removed because of tumors and in cell experiments, then significantly reduced kidney fibrosis in mice using navitoclax, a drug that clears senescent cells, plus CSF-1fc, which promotes repair-type macrophages. 🧪 So far the results hold only in human tissue and animal experiments — whether they translate to patients will take clinical trials.
+According to [a report by Lifespan.io](https://lifespan.io/reversing-a-feedback-loop-of-kidney-senescence/), a study published in Cell Reports found that senescent cells in the kidney — cells that have stopped dividing but keep pumping out inflammatory signals — push macrophages into a pro-inflammatory state, and those inflammatory macrophages in turn worsen cellular senescence, forming a feedback loop that hadn't been recognized before. Macrophages are immune cells responsible for clearing debris and helping repair tissue. The researchers confirmed this loop in human kidneys removed during tumor surgery and in cell experiments, then significantly reduced kidney fibrosis in mice using navitoclax (a drug that clears senescent cells) and CSF-1fc (which promotes repair-type macrophages). These results hold only in human tissue and animal experiments — whether this translates to patients still needs clinical trials. 🔬
 
-![Illustration of kidney senescence and macrophage research](https://lifespan.io/wp-content/uploads/2026/12/Senescence-and-macrophages.jpg)
+![Kidney senescence and macrophage research illustration](https://lifespan.io/wp-content/uploads/2026/12/Senescence-and-macrophages.jpg)
 
-### 2. Mice retain some of the position-memory genes axolotls need to regenerate limbs
+### 2. Mice Retained Some of the Positional Memory Genes Axolotls Use to Regenerate Limbs
 
-A Whitehead Institute team mapped gene activity in adult limbs of both axolotls and mice, covering nearly 300,000 cells across the two species, in a study published in Nature Communications. Position memory is the molecular information that tells a cell which segment of the limb it sits in — essentially the "blueprint" for rebuilding tissue. Axolotls can regrow entire limbs and mice can't, yet mice still show this kind of zoned gene activity in their connective tissue, just weaker. The study also found a gene called Proxima that's strongly zone-specific in axolotl connective tissue but lost in mammals, with unknown function. As [reported by GEN](https://www.genengnews.com/topics/translational-medicine/mice-share-some-genes-that-axolotls-use-to-regenerate-limbs/), this only means mammals kept part of the regeneration "blueprint" — it doesn't mean humans can regrow tissue. 🦎
+According to [a report by GEN](https://www.genengnews.com/topics/translational-medicine/mice-share-some-genes-that-axolotls-use-to-regenerate-limbs/), a Whitehead Institute team published research in Nature Communications mapping gene activity in adult limbs of both axolotls and mice, covering nearly 300,000 cells across the two species. Positional memory refers to the molecular information cells use to remember which segment of a limb they belong to — essentially the "blueprint" for rebuilding tissue. Axolotls can regrow entire limbs while mice can't, but mice still retain this kind of zone-specific gene activity in their connective tissue, just at lower intensity. The study also identified a gene called *Proxima* that's strongly zone-expressed in axolotl connective tissue but lost in mammals — its function is unknown. This tells us mammals kept part of the regeneration "blueprint," but it doesn't mean humans can grow tissue back. 🦎
 
-![Two gene expression patterns in an axolotl limb](https://www.genengnews.com/wp-content/uploads/2026/12/WhiteHeadInst_AxolotlLimb-300x183.jpg)
-(Illustration: two gene expression patterns in the axolotl limb — blue is stronger on the thumb side, orange on the pinky side.)
+![Two gene expression patterns in axolotl limbs](https://www.genengnews.com/wp-content/uploads/2026/12/WhiteHeadInst_AxolotlLimb-300x183.jpg)
+(Shown: two gene expression patterns in an axolotl limb — blue is stronger on the thumb side, orange on the pinky side.)
 
-### 3. AI helped draft the regulatory filing for a liver disease drug
+### 3. AI Helped Draft the Regulatory Filing for a New Liver Drug
 
-Enveda, a biotech company, has taken an oral drug for alcohol-related liver disease into human trials — and part of its filing to the U.S. FDA was drafted with help from the AI model Claude. As [reported by Longevity.Technology](https://longevity.technology/news/ai-helped-write-this-liver-drugs-fda-filing/), before a new drug can be used in humans in the U.S., the company must submit reams of documents to regulators covering the drug's ingredients, trial process, and safety rationale — and this report shows large language models are starting to enter that paperwork stage. ✍️ AI helped write the documents; it doesn't change the drug's safety or efficacy, which still depends on upcoming human trial results.
+According to [a report by Longevity.Technology](https://longevity.technology/news/ai-helped-write-this-liver-drugs-fda-filing/), Enveda's oral drug for alcohol-related liver disease has entered human trials, and part of the FDA submission filing was drafted with the help of AI model Claude. Before a new drug gets cleared for human use in the U.S., the company has to submit extensive documentation covering the drug's composition, trial procedures, and safety evidence. This report signals that large language models are starting to enter that paperwork pipeline. The AI assisted with writing the documents — it doesn't change the drug's safety profile or efficacy, which still depends on the results of ongoing human trials. 🤖
 
 [![Source image: AI helped write this liver drug's FDA filing](https://longevity.technology/wp-content/uploads/2026/12/ai-helped-write-this-liver-drugs-fda-filing-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/ai-helped-write-this-liver-drugs-fda-filing/)
 
-### 4. A fluorescent dye lights up ALS-linked protein in the human retina
+### 4. A Fluorescent Dye Lit Up ALS-Linked Proteins in Human Retinas
 
-Amydis, a San Diego company, used an injectable fluorescent dye to tag a protein linked to ALS in donated human retinas. ALS — amyotrophic lateral sclerosis, also known as Lou Gehrig's disease — damages motor nerves. As [reported by Longevity.Technology](https://longevity.technology/news/amydis-finds-als-linked-protein-in-human-retina/), the eye is one of the few windows where you can directly observe nerve tissue, so this result hints that future eye exams might double as a way to watch neurodegeneration elsewhere in the body. 👁️ The evidence so far comes from experiments on donated retinal tissue — whether it can catch the disease earlier in living patients hasn't been verified yet.
+According to [a report by Longevity.Technology](https://longevity.technology/news/amydis-finds-als-linked-protein-in-human-retina/), Amydis, a San Diego company, used an injectable fluorescent dye to label ALS-associated proteins in donated human retinas. ALS (amyotrophic lateral sclerosis) damages motor neurons. The eye is one of the few places where you can directly observe nerve tissue, and this result hints that future eye exams might be able to pick up signs of neurodegeneration happening elsewhere in the body. Current evidence comes from experiments on donated retinal tissue — it hasn't been validated in patients to see whether it can detect disease early. 👁️
 
 [![Source image: Amydis finds ALS-linked protein in human retina](https://longevity.technology/wp-content/uploads/2026/12/amydis-finds-als-linked-protein-in-human-retina-angled-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/amydis-finds-als-linked-protein-in-human-retina/)
 
-### 5. A drug targeting heart-stiffening scar tissue clears the healthy-volunteer stage and dosed its first patient
+### 5. A Drug Targeting Scar Tissue That Stiffens the Heart Completed the Healthy-Volunteer Phase and Dosed Its First Patient
 
-HAYA Therapeutics' drug for conditions where the heart muscle thickens and can't relax properly has passed its safety phase in healthy volunteers and just dosed its first patient. In this type of heart problem, pumping is still okay — the trouble is the heart gets worse at relaxing and refilling, which is tied to scar-like fibrosis in the heart muscle. As [reported by Longevity.Technology](https://longevity.technology/news/haya-takes-aim-at-scarring-that-stiffens-the-heart/), dosing the first patient only marks entry into early clinical testing. Whether it actually improves the disease depends on efficacy data down the road — don't read it as proven effective. ❤️
+According to [a report by Longevity.Technology](https://longevity.technology/news/haya-takes-aim-at-scarring-that-stiffens-the-heart/), HAYA Therapeutics' drug for a condition involving thickened heart muscle and restricted relaxation has cleared the healthy-volunteer safety phase and dosed its first patient. In this type of heart problem, pumping is still OK — the trouble is that the heart struggles to relax and refill properly, which is linked to scar-like fibrosis in the heart muscle. Dosing the first patient only means the drug has entered early clinical-stage trials; whether it actually improves the condition depends on efficacy data down the road. ❤️
 
-### 6. Brighter neighborhood night lighting is linked to faster brain aging
+### 6. Brighter Nighttime Lighting in a Neighborhood Is Linked to Faster Brain Aging
 
-A study suggests a link between neighborhoods with brighter artificial light at night and faster brain aging in residents. Artificial night light disrupts circadian rhythms — the sleep and hormone cycles that run on the body's roughly 24-hour light-dark schedule. As [reported by Medical Xpress](https://medicalxpress.com/news/2026-12-brighter-night-neighborhood-linked-faster.html), the report so far only points at a research direction: sample size, measurement methods, and actual data still need checking, and the link itself doesn't prove lighting causes brain aging. 🌃
+According to [a report by Medical Xpress](https://medicalxpress.com/news/2026-12-brighter-night-neighborhood-linked-faster.html), a study found an association between brighter artificial nighttime light in urban neighborhoods and faster brain aging among residents. Artificial night light can disrupt circadian rhythms — the sleep and hormone cycles that track the roughly 24-hour light-dark cycle. This report only describes the research direction; sample size, measurement methods, and specific data still need to be verified. And an association alone doesn't mean the light is causing faster brain aging. 🌃
 
-## 🧪 **Cutting-Edge Research**
+## **🧪 Cutting-Edge Research**
 
-### A new angle on early breast cancer detection: reading host immune signatures
+### A New Angle on Early Breast Cancer Detection: Reading Host Immune Signatures
 
-Host immune signatures — measurable signals a patient's own immune system leaves in response to a tumor — could offer a new route for early breast cancer detection, according to a study. Current imaging screening is limited by breast density, false-positive recalls, overdiagnosis, and interval cancers. As [reported by News-Medical](https://www.news-medical.net/news/20261225/Host-immune-signatures-offer-new-avenues-for-early-breast-cancer-detection.aspx), the report for now only introduces the research direction — how the immune signatures are measured and how accurate they are will need a look at the original data.
+According to [a report by News-Medical](https://www.news-medical.net/news/20261225/Host-immune-signatures-offer-new-avenues-for-early-breast-cancer-detection.aspx), a study proposed using host immune signatures as a new pathway for early breast cancer detection. Host immune signatures are measurable signals left by a patient's own immune system in response to a tumor. Current imaging-based screening has known limitations — breast density, false-positive recalls, overdiagnosis, and interval cancers among them. This report only introduces the research direction; how immune signatures are measured and what accuracy they achieve needs to be checked against the original data.
 
-### Age acceleration in blood chemistry clocks correlates with low muscle mass
+### Age Acceleration in Clinical Chemistry Clocks Correlates with Low Muscle Mass
 
-An analysis of a human study shows that age acceleration estimated by clinical chemistry clocks correlates with lower muscle mass. A clinical chemistry clock is a model trained on routine blood test results to estimate how much faster your physiological age is running than your actual age. As [reported by Fight Aging](https://www.fightaging.org/archives/2026/12/age-acceleration-in-clinical-chemistry-clocks-correlates-with-low-muscle-mass), this is secondhand summary reporting, not the original paper — a population-level correlation doesn't mean muscle loss drives aging, and a single personal estimate shouldn't be treated as a health diagnosis either. 💪
+According to [a report by Fight Aging](https://www.fightaging.org/archives/2026/12/age-acceleration-in-clinical-chemistry-clocks-correlates-with-low-muscle-mass), an analysis of a human study found that age acceleration estimated by clinical chemistry clocks correlates with lower muscle mass. Clinical chemistry clocks are models trained on standard blood test markers to estimate how much faster a person's biological age is running compared to their chronological age. This is a secondary summary report rather than the original paper; a population-level correlation doesn't mean muscle loss causes accelerated aging, and a single personal estimate from one of these clocks shouldn't be treated as a health diagnosis.
 
-## ⌘ **Open Source Top Projects**
+## **⌘ Top Open-Source Projects**
 
-### lucascamillomd/pyaging: a GPU-accelerated collection of aging clock tools
+### lucascamillomd/pyaging: A GPU-Accelerated Toolkit for Aging Clocks
 
-This Python library gathers multiple aging clocks into a single package. Aging clocks are models that estimate physiological age from inputs like blood panels or genetic data — compared against your actual age, they reflect aging speed, making them a common tool in biological age research. It's a good fit for researchers and developers doing aging-related data analysis. Check the [GitHub repo](https://github.com/lucascamillomd/pyaging) to see which clocks and input formats are supported. ⚠️ The input listed no license information, so verify that yourself before use — the 135 stars and recent activity are observed data, not an independent validation of the tool's accuracy.
+This Python library brings multiple aging clocks together in one package. Aging clocks are models that use markers like blood test results or genetic data to estimate biological age; comparing that to chronological age can reflect how fast someone is aging, making them a standard tool in biological age research. It's suited for researchers and developers doing aging-related data analysis. The repo is on [GitHub](https://github.com/lucascamillomd/pyaging) — worth checking which clocks and input formats it supports. No license information was provided in the input, so verify that before use. The 135 stars and recent activity are observed data points, not an independent validation of accuracy.
 
-### ai-2070/biomarker-tracker: log blood markers locally and estimate your physiological age
+### ai-2070/biomarker-tracker: Track Blood Markers Locally and Estimate Biological Age
 
-This tool — going by the project's own description — lets you log years of lab results and body data locally, estimates physiological age with the PhenoAge algorithm, gives plain-language explanations for each marker plus sourced lifestyle studies, and offers an optional AI assistant with citation checking. PhenoAge is a physiological age algorithm based on routine blood markers. It suits users tracking their own data long-term, with no accounts, cloud, or telemetry involved. The repo is on [GitHub](https://github.com/ai-2070/biomarker-tracker). 🔒 The features above are project claims, not independently verified, and no license info was provided in the input — confirm before you rely on it.
+Per the project's own description, this tool lets you record years of lab results and body data locally, estimate biological age using the PhenoAge algorithm, get plain-language explanations for each marker along with sourced lifestyle research, and optionally add an AI assistant with citation checks. PhenoAge is a biological age algorithm built on standard blood markers. It's aimed at users who want to track their own data long-term — no account, cloud, or telemetry required. The repo is on [GitHub](https://github.com/ai-2070/biomarker-tracker). The features listed above come from the project description and haven't been independently verified; no license was provided in the input, so confirm that before using it.
 
-## ❓ **Related Questions**
+## **❓ Related Questions**
 
-### My biological age clock says I have "age acceleration" — is that proof my health is declining?
+### My Biological Age Clock Says I'm "Age-Accelerated" — Can I Take That as Evidence My Health Is Declining?
 
-One result isn't enough to conclude anything. A clinical chemistry clock is a statistical model that estimates the gap between physiological age and actual age from routine blood markers. The [day's report](https://www.fightaging.org/archives/2026/12/age-acceleration-in-clinical-chemistry-clocks-correlates-with-low-muscle-mass) notes a link with low muscle mass, but that's a population-level correlation from secondhand summary reporting, not the original paper. Curious how these clocks work under the hood? The [pyaging repo](https://github.com/lucascamillomd/pyaging) is a solid place to look. 🧭
+Don't draw conclusions from a single result. Clinical chemistry clocks are statistical models that estimate the gap between biological and chronological age using standard blood markers. [Today's report](https://www.fightaging.org/archives/2026/12/age-acceleration-in-clinical-chemistry-clocks-correlates-with-low-muscle-mass) mentions a correlation with low muscle mass, but that's a population-level correlation from a secondary summary rather than the original paper. If you want to understand how these clocks work and how they're implemented, the [pyaging repo](https://github.com/lucascamillomd/pyaging) is a good place to start.
