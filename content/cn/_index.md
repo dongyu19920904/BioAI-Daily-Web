@@ -1,9 +1,9 @@
 ---
 linkTitle: AI生命延续学日报
-title: 'AI生命延续学日报 2026/12/26'
+title: 'AI生命延续学日报 2026/12/27'
 breadcrumbs: false
-next: /2026-12/2026-12-26
-description: '2026-12-26 AI生命延续学日报：肾脏里衰老细胞与炎症免疫细胞互相助推，研究找到拆解办法；小鼠保留了蝾螈再生肢体所需的部分位置记忆基因；AI 参与起草肝病新药的监管申报文件。聚焦来源、证据阶段和实际应用距离。'
+next: /2026-12/2026-12-27
+description: '2026-12-27 AI生命延续学日报：资深衰老研究者公开批评生物年龄时钟和衰老标志物框架；抑制大脑炎症通路后，小鼠记忆改善、斑块减少；生物年龄估算值在一天之内可能波动数年。聚焦来源、证据阶段和实际应用距离。'
 cascade:
   type: docs
 ---
@@ -11,68 +11,55 @@ cascade:
 ## **今日摘要**
 
 ```
-肾脏衰老细胞与炎症免疫细胞互相助推，小鼠研究找到拆解办法。
-一款进入人体试验的肝病新药，其监管申报文件部分由AI参与起草。
-上述肾脏结果仅见于人体组织和动物实验，能否用于患者还需临床验证。
+资深衰老研究者发文指出，生物年龄时钟读数会因怀孕或手术等短期状态出现明显波动。
+抑制大脑免疫炎症通路后，阿尔茨海默模型小鼠的记忆表现和斑块清除均有改善。
+小鼠实验结果能否在人体复现，尚待临床验证。
 ```
 
-## **🔥 今日焦点 TOP 6**
+## **🔥 今日焦点 TOP 5**
 
-### 1. 肾脏里衰老细胞与炎症免疫细胞互相助推，研究找到拆解办法
+### 1. 资深衰老研究者公开批评生物年龄时钟和衰老标志物框架
 
-据 [Lifespan.io 的报道](https://lifespan.io/reversing-a-feedback-loop-of-kidney-senescence/)，发表在 Cell Reports 的研究发现，肾脏中停止分裂、还向外释放炎症信号的衰老细胞，会把巨噬细胞推向促炎状态，而这类炎症巨噬细胞又反过来加重细胞衰老，形成此前未被认识的循环。巨噬细胞是负责清理残骸、参与组织修复的免疫细胞。研究在因肿瘤切除的人类肾脏和细胞实验中确认了这一循环，随后在小鼠中用清除衰老细胞的药物 navitoclax 以及促进修复型巨噬细胞的 CSF-1fc 显著减轻了肾脏纤维化。结果目前只在人体组织和动物实验中成立，能否用于患者仍需临床试验检验。
+曾主导小鼠寿命研究金标准项目 ITP（干预测试项目，在三个研究中心同步用遗传多样性小鼠验证延寿药物）的 Richard Miller，在《EMBO 期刊》发表单作者论文，系统质疑了当前衰老研究的七个核心前提。其中最具体的一点针对生物年龄时钟：他引用一项研究发现，表观遗传时钟的读数在怀孕期间会升高、分娩后回落，在髋部骨折手术和重症新冠患者身上也出现类似波动，他认为这些波动本身就说明这些时钟能否可靠衡量衰老速度值得怀疑，就像一块遇到特殊场景就走快走慢的手表无法可信地报时。Miller 还建议用"衰老速率指标"（ARI，衡量衰老快慢的速度计）取代"生物年龄时钟"（衡量当前状态的里程表），以更早判断潜在延寿药物的效果。审稿人之一 João Pedro de Magalhães 认同大多数批评，但对"衰老没有单一原因"这一条持保留意见，认为该领域多数科学家早已接受这一观点。据 [Lifespan.io 的报道](https://lifespan.io/richard-miller-has-seven-problems-with-geroscience/)，论文全文可在《EMBO 期刊》查阅。
 
-![肾脏衰老与巨噬细胞研究配图](https://lifespan.io/wp-content/uploads/2026/12/Senescence-and-macrophages.jpg)
+[![来源配图：Richard Miller Has Seven Problems With Geroscience](https://lifespan.io/wp-content/uploads/2026/12/Richard-Miller-Has-Seven-Problems-With-Geroscience-262x187.webp)](https://lifespan.io/richard-miller-has-seven-problems-with-geroscience/)
 
-### 2. 小鼠保留了蝾螈再生肢体所需的部分位置记忆基因
+### 2. 抑制大脑炎症通路后，小鼠记忆改善、斑块减少
 
-据 [GEN 的报道](https://www.genengnews.com/topics/translational-medicine/mice-share-some-genes-that-axolotls-use-to-regenerate-limbs/)，Whitehead 研究所团队在 Nature Communications 发表研究，绘制了蝾螈和小鼠成年肢体的基因活动图谱，覆盖两个物种近 30 万个细胞。位置记忆指细胞记住自己在肢体哪一段的分子信息，是重建组织时的“图纸”。蝾螈能整肢重生而小鼠不能，但小鼠的结缔组织中同样保留这类分区基因活动，只是强度较弱；研究还发现一个在蝾螈结缔组织中强烈分区表达、在哺乳动物中丢失的基因 Proxima，功能未知。这只说明哺乳动物保留了部分再生“图纸”，不代表人能重新长出组织。
+大脑中负责清除废物的免疫细胞（小胶质细胞）在阿尔茨海默病进展中会陷入持续炎症状态，导致它们吞噬淀粉样蛋白斑块的能力下降。发表在《自然》的这项研究发现，一条名为 cGAS-STING 的通路是关键开关——它本来负责识别外来 DNA、启动免疫防御，但随年龄增长会被细胞自身泄漏的 DNA 错误激活，转而抑制小胶质细胞的清除功能。研究团队对 13—14 月龄（已出现斑块和记忆缺陷）的阿尔茨海默模型小鼠注射 STING 抑制剂，持续至 17—18 月龄，结果显示记忆测试表现改善、斑块覆盖面积缩小；在从人类干细胞培育的小胶质细胞中，抑制 STING 同样恢复了淀粉样蛋白的摄取能力，但需要转录因子 MEF2C 的存在才能生效。目前结果来自动物实验和体外细胞实验，能否在人体复现尚待临床验证，据 [Lifespan.io 的报道](https://lifespan.io/blocking-inflammation-improves-amyloid-clearance-in-mice/)可查阅原始试验设计。
 
-![蝾螈肢体中的两种基因表达模式](https://www.genengnews.com/wp-content/uploads/2026/12/WhiteHeadInst_AxolotlLimb-300x183.jpg)
-（图示：蝾螈肢体上两种基因表达模式，蓝色在拇指侧更强，橙色在小指侧更强。）
+![Blocking Inflammation Improves Amyloid Clearance in Mice](https://lifespan.io/wp-content/uploads/2026/12/Microglia-262x187.png)
 
-### 3. AI 参与起草肝病新药的监管申报文件
+### 3. 生物年龄估算值在一天之内可能波动数年
 
-据 [Longevity.Technology 的报道](https://longevity.technology/news/ai-helped-write-this-liver-drugs-fda-filing/)，生物技术公司 Enveda 治疗酒精相关肝病的口服药已进入人体试验，其提交给美国 FDA 的申报文件部分由 AI 模型 Claude 参与起草。新药在美国获准用于人体前，公司必须向监管机构提交大量说明药物成分、试验过程和安全性依据的文件，此次报道显示大语言模型开始进入这一文书环节。AI 协助的是文件撰写，不改变药物本身的安全性和疗效，药效仍取决于后续人体试验结果。
+莱斯大学研究者关注了一个被忽视的问题：基于血液的生物年龄检测（通过分析 DNA 上的化学标记或基因活跃状态来估算衰老程度）的读数，在同一天内因身体的日常生化变化是否会出现明显差异。据 [Medical Xpress 的报道](https://medicalxpress.com/news/2026-12-biological-age-years-breakfast-bedtime.html)，这项研究方向指向生物年龄检测结果的稳定性问题，具体样本量和数字结果待原文核查。这一发现与 Miller 对衰老时钟可靠性的批评形成呼应，提示单次检测结果不应直接解读为个人衰老程度的准确判断。
 
-[![来源配图：AI helped write this liver drug’s FDA filing](https://longevity.technology/wp-content/uploads/2026/12/ai-helped-write-this-liver-drugs-fda-filing-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/ai-helped-write-this-liver-drugs-fda-filing/)
+### 4. 每周做饭与痴呆风险降低相关
 
-### 4. 荧光染料在人视网膜中照出渐冻症相关蛋白
+据 [Science Daily 的报道](https://www.sciencedaily.com/releases/2026/12/261209060303.htm)，一项观察性研究发现，每周至少自己做一次饭与痴呆风险降低约 25% 存在关联，在烹饪技能较弱的老年人中这一关联达到 67%。观察性研究只能说明关联，不能确认做饭本身就是降低风险的原因；具体研究人群、随访时长和混杂因素控制情况待查阅原文核实。
 
-据 [Longevity.Technology 的报道](https://longevity.technology/news/amydis-finds-als-linked-protein-in-human-retina/)，圣地亚哥公司 Amydis 的研究在捐献的人类视网膜中，用注射式荧光染料标记出与渐冻症相关的蛋白。渐冻症即肌萎缩侧索硬化，损害运动神经。眼睛是少数能直接观察神经组织的窗口，这一结果提示未来的眼科检查也许能顺带观察身体其他部位的神经退行变化。目前证据来自捐献视网膜组织的实验，尚未在患者中验证能否提前发现疾病。
+[![来源配图：This simple weekly habit is linked to up to 67% lower dementia risk](https://www.sciencedaily.com/images/1920/happy-senior-couple-in-kitchen-cooking-healthy.webp)](https://www.sciencedaily.com/releases/2026/12/261209060303.htm)
 
-[![来源配图：Amydis finds ALS-linked protein in human retina](https://longevity.technology/wp-content/uploads/2026/12/amydis-finds-als-linked-protein-in-human-retina-angled-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/amydis-finds-als-linked-protein-in-human-retina/)
+### 5. 循环生物液中蛋白质复合物作为神经退行性疾病生物标志物的临床试验已注册
 
-### 5. 针对心脏变硬疤痕的药物完成健康人阶段并首次给药患者
+一项已在 ClinicalTrials.gov 注册的人体研究（编号 [NCT06803784](https://clinicaltrials.gov/study/NCT06803784)）旨在验证血液等循环生物液中的蛋白质结构复合物，能否用于阿尔茨海默病等神经退行性疾病的早期诊断和预后判断。该试验目前为注册阶段，具体入组人数、方案和结果尚未公开，可登录 ClinicalTrials.gov 追踪进展。
 
-据 [Longevity.Technology 的报道](https://longevity.technology/news/haya-takes-aim-at-scarring-that-stiffens-the-heart/)，HAYA Therapeutics 用于心肌增厚、舒张受限疾病的药物已通过健康志愿者安全性阶段，并首次给患者用药。这类心脏问题里泵血尚可，麻烦在于心脏放松和重新充盈变差，与心肌中的疤痕样纤维化有关。首次患者给药只代表进入早期临床阶段，是否改善病情要看后续疗效数据，不能当作已证明有效。
-
-### 6. 社区夜间灯光更亮与大脑老化更快存在关联
-
-据 [Medical Xpress 的报道](https://medicalxpress.com/news/2026-12-brighter-night-neighborhood-linked-faster.html)，一项研究提出，城区夜间人造光更亮的社区，与居民大脑老化速度更快之间存在关联。人造夜光会干扰生物节律，即身体跟随约 24 小时明暗周期运转的睡眠与激素节律。这篇报道目前只给出研究方向，样本规模、测量方法和具体数据待核查，关联本身也不能说明灯光导致大脑老化。
-
-## **🧪 前沿研究**
-
-### 乳腺癌早期检测的新思路：读取宿主免疫特征
-
-据 [News-Medical 的报道](https://www.news-medical.net/news/20261225/Host-immune-signatures-offer-new-avenues-for-early-breast-cancer-detection.aspx)，一项研究提出用宿主免疫特征作为乳腺癌早期检测的新途径。宿主免疫特征指患者自身免疫系统对肿瘤留下的可测量信号；现有影像筛查受乳腺致密度、假阳性召回、过度诊断和间隔癌等限制。该报道目前只介绍研究方向，免疫特征如何测量、准确率多少需待核查原文数据。
-
-### 血液化学时钟的年龄加速与低肌肉量相关
-
-据 [Fight Aging 的报道](https://www.fightaging.org/archives/2026/12/age-acceleration-in-clinical-chemistry-clocks-correlates-with-low-muscle-mass)，一项人类研究的分析显示，临床化学时钟估算出的年龄加速与较低的肌肉量相关。临床化学时钟指用常规血液化验指标训练的模型，用来估算生理年龄比实际年龄快多少。这是二手汇总报道而非原始论文，人群层面的相关不等于肌肉流失导致衰老加快，个人单次估算值也不能当作健康诊断。
+---
 
 ## **⌘ 开源 TOP 项目**
 
-### lucascamillomd/pyaging：GPU 加速的衰老时钟工具合集
+### PKUDigitalHealth/PPG-age：用指尖光电信号估算心血管生物年龄
 
-这个 Python 库把多种衰老时钟集中在一个包里。衰老时钟是用血液化验或基因数据等指标估算生理年龄的模型，与实际年龄相比可反映衰老速度，是生物年龄研究的常用工具。适合做衰老相关数据分析的研究者和开发者，仓库见 [GitHub](https://github.com/lucascamillomd/pyaging)，可了解支持哪些时钟和输入格式。输入未给出许可证信息，使用前需自行核查；135 颗星与近期活跃为观察到的数据，不构成对该工具准确性的独立验证。
+这个来自北京大学的工具（[GitHub 仓库](https://github.com/PKUDigitalHealth/PPG-age)）使用光电容积脉搏波信号——也就是智能手表或血氧仪测心率时采集的指尖光学信号——来估算心血管系统的生物年龄，作为心血管健康的数字生物标志物。相关论文发表于 2025 年的 *Communications Medicine*。适合对可穿戴数据与衰老评估交叉方向感兴趣的研究者，仓库内容可进一步了解模型输入输出和使用条件；能估算生物年龄不等于已被验证可预测个人疾病风险。目前收录 7 Stars，仓库最近活跃时间为 2026 年 12 月。
 
-### ai-2070/biomarker-tracker：本地记录血液指标并估算生理年龄
+### latypovt/pedsBrainAge：儿童脑年龄估算模型
 
-按项目自述，这个工具支持在本地记录多年的化验结果和身体数据，用 PhenoAge 算法估算生理年龄，对每项指标给出白话解释和带来源的生活方式研究，并可选配带引用核查的 AI 助手。PhenoAge 是基于常规血液指标的生理年龄算法。适合长期跟踪自身数据的用户，无需账号、云端和遥测。仓库见 [GitHub](https://github.com/ai-2070/biomarker-tracker)；以上功能为项目描述，未经独立验证，输入未提供许可证信息，使用前需自行确认。
+这个[仓库](https://github.com/latypovt/pedsBrainAge)提供一个面向儿科人群的脑年龄估算模型，脑年龄是用脑影像数据推算大脑发育或衰老状态的估算指标，与实际年龄的差值常被用于研究神经发育异常。该项目描述为"Pediatric Brain-age model"，适合神经发育研究方向的使用者；输入数据要求、许可证和运行状态等具体条件需查阅仓库说明，不能仅凭脑年龄差值判断个体大脑健康状况。最近活跃时间为 2026 年 12 月，目前 1 Star。
+
+---
 
 ## **❓ 相关问题**
 
-### 生物年龄时钟说我“年龄加速”，能当作健康变差的证据吗？
+### 生物年龄时钟的读数波动，是否意味着它完全没有参考价值？
 
-不能只凭一次结果下结论。临床化学时钟是从常规血液指标估算生理年龄与实际年龄差值的统计模型，[当日报道](https://www.fightaging.org/archives/2026/12/age-acceleration-in-clinical-chemistry-clocks-correlates-with-low-muscle-mass)提到它与低肌肉量相关，但这是人群层面的相关分析，且为二手汇总而非原始论文。想了解时钟的原理和实现方式，可以查看 [pyaging 仓库](https://github.com/lucascamillomd/pyaging)。
+不完全是。Miller 的批评指向的是把时钟读数当作衡量"当前生物年龄"唯一标准的做法——读数受妊娠、手术等短期应激影响，说明它更可能反映的是即时生理状态而非稳定的衰老速率。他在[《EMBO 期刊》论文](https://lifespan.io/richard-miller-has-seven-problems-with-geroscience/)中建议的替代方向是开发"衰老速率指标"，衡量衰老快慢而非某一时刻的年龄估值。莱斯大学关于日内波动的[新研究](https://medicalxpress.com/news/2026-12-biological-age-years-breakfast-bedtime.html)也支持这一方向：单次检测结果不宜直接解读为个人衰老程度的精确测量，具体数字待原文核查。
