@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-12-27",
+  "report_section": "opportunity",
+  "source_page": "/opportunity/2026-12/2026-12-27/",
+  "extraction_note": "机器提取不等于科学或商业核验；所有主推需继续查一手来源与真实需求。",
+  "extraction_status": "candidates_extracted",
+  "opportunities": [
+    {
+      "schema_version": 1,
+      "opportunity_id": "opp_4d024613e4d8d762",
+      "report_date": "2026-12-27",
+      "report_section": "opportunity",
+      "title": "生物年龄测量局限:给已有生物时钟话题读者做一份\"测量局限清单\"",
+      "source_urls": [
+        "https://medicalxpress.com/news/2026-12-biological-age-years-breakfast-bedtime.html",
+        "https://lifespan.io/richard-miller-has-seven-problems-with-geroscience/"
+      ],
+      "source_verified": false,
+      "state": "needs_claim_check",
+      "state_reason": "已自动找到可核查的论文 DOI；DOI 存在不等于报道关系或医学结论得到验证",
+      "target_user": "已经在关注生物年龄检测、甲基化时钟或健康体检结果解读的中文内容读者;以及为家人挑选过血液检测项目的健康消费者",
+      "demand_claim": "付费意愿为假设,尚无中文市场验证数据。假设逻辑:花过钱做生物年龄检测的人,拿到数字后往往不知道怎么解读,尤其是结果和预期不符时。\"同一天不同时段测出的结果可能相差几岁\"这个信息,对这类人有解释价值。是否会为解释型内容付费,需要通过发布免费文章后的实际互动验证。",
+      "demand_verified": false,
+      "deliverable_hint": "一篇公众号/小红书文章,或一份 Notion/飞书资料页,主题为\"生物年龄测量的常见局限\"。内容只能写成信息整理和研究观察,不能承诺任何测量结论或健康建议。",
+      "suggested_route": "structured_resource",
+      "risk_flags": [
+        "commercial_hypothesis"
+      ],
+      "hypotheses": {
+        "success_metric": "文章发布后 7 天内,阅读量超过账号同类内容均值的 1.2 倍,或收到至少 3 条\"我也不知道怎么看这个数字\"类的评论或私信,满足其一则值得继续做系列。",
+        "stop_condition": "发布后 7 天阅读量低于账号同类均值的 0.8 倍,且无实质性互动(转发、评论、私信)。这说明这批读者对测量局限话题兴趣不高,停止扩展为系列,不再投入做资料包。",
+        "upgrade_path": "免费文章验证兴趣 → 低价资料包(生物年龄检测项目对比清单,附来源和局限说明)→ 社群或订阅栏目(持续跟进生物时钟领域新研究)"
+      },
+      "primary_source_candidates": [
+        {
+          "doi": "10.1038/s44318-026-00946-2",
+          "url": "https://doi.org/10.1038/s44318-026-00946-2",
+          "title": "Seven ways not to think carefully about aging",
+          "work_type": "journal-article",
+          "discovered_from": "https://lifespan.io/richard-miller-has-seven-problems-with-geroscience/",
+          "relationship_verified": false
+        },
+        {
+          "doi": "10.3389/fsci.2026.1821393",
+          "url": "https://doi.org/10.3389/fsci.2026.1821393",
+          "title": "Aging rate indicators and the search for anti-aging drugs",
+          "work_type": "journal-article",
+          "discovered_from": "https://lifespan.io/richard-miller-has-seven-problems-with-geroscience/",
+          "relationship_verified": false
+        },
+        {
+          "doi": "10.70401/geromedicine.2025.0007",
+          "url": "https://doi.org/10.70401/geromedicine.2025.0007",
+          "title": "Hallmarks of aging: Integrating molecular and social determinants",
+          "work_type": "journal-article",
+          "discovered_from": "https://lifespan.io/richard-miller-has-seven-problems-with-geroscience/",
+          "relationship_verified": false
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "opp_4d024613e4d8d762:verify_claims",
+      "opportunity_id": "opp_4d024613e4d8d762",
+      "kind": "verify_claims",
+      "status": "pending_automation",
+      "description_zh": "自动对照一手来源核查研究类型、对象、结论和局限",
+      "depends_on": []
+    },
+    {
+      "task_id": "opp_4d024613e4d8d762:validate_demand",
+      "opportunity_id": "opp_4d024613e4d8d762",
+      "kind": "validate_demand",
+      "status": "pending_automation",
+      "description_zh": "自动整理真实用户问题与替代方案；缺少行为数据时保持需求未验证",
+      "depends_on": []
+    }
+  ]
+}
