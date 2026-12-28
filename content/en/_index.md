@@ -1,78 +1,65 @@
 ---
 linkTitle: AI生命延续学日报
-title: AI生命延续学日报 2026/12/26
+title: AI生命延续学日报 2026/12/27
 breadcrumbs: false
-next: /en/2026-12/2026-12-26
+next: /en/2026-12/2026-12-27
 description: Daily AI + longevity news and insights, tracking aging biology, rejuvenation,
   biological age, lifespan interventions, and related tools and models.
 cascade:
   type: docs
 ---
-## **Today's Summary**
+## **Today's Digest**
 
 ```
-Senescent kidney cells and inflammatory immune cells drive each other in a feedback loop — a mouse study found a way to break it.
-A new liver drug that has entered human trials had part of its regulatory filing drafted with AI assistance.
-The kidney findings come only from human tissue and animal experiments; clinical trials are still needed before they can help patients.
+A senior aging researcher argues that biological age clock readings fluctuate noticeably due to short-term states like pregnancy or surgery.
+Alzheimer's model mice showed improved memory performance and reduced plaque buildup after an inflammatory pathway in the brain was suppressed.
+Whether these mouse results can replicate in humans awaits clinical validation.
 ```
 
-## **🔥 Top 6 Today**
+## **🔥 Today's Top 5**
 
-### 1. Senescent Kidney Cells and Inflammatory Immune Cells Drive Each Other — Researchers Found a Way to Break the Cycle
+### 1. A veteran aging researcher publicly takes aim at biological age clocks and aging biomarkers
 
-According to [a report by Lifespan.io](https://lifespan.io/reversing-a-feedback-loop-of-kidney-senescence/), a study published in Cell Reports found that senescent cells in the kidney — cells that have stopped dividing but keep pumping out inflammatory signals — push macrophages into a pro-inflammatory state, and those inflammatory macrophages in turn worsen cellular senescence, forming a feedback loop that hadn't been recognized before. Macrophages are immune cells responsible for clearing debris and helping repair tissue. The researchers confirmed this loop in human kidneys removed during tumor surgery and in cell experiments, then significantly reduced kidney fibrosis in mice using navitoclax (a drug that clears senescent cells) and CSF-1fc (which promotes repair-type macrophages). These results hold only in human tissue and animal experiments — whether this translates to patients still needs clinical trials. 🔬
+Richard Miller, the researcher who once led the ITP (Intervention Testing Program, the gold-standard project that tests lifespan-extending drugs on genetically diverse mice across three research centers simultaneously), has published a single-author paper in *The EMBO Journal* that systematically challenges seven core assumptions in current aging research. His most concrete jab is aimed straight at biological age clocks: citing one study, he notes that epigenetic clock readings rise during pregnancy, fall back after delivery, and show similar swings in hip-fracture surgery patients and severe COVID-19 cases. In his view, these fluctuations alone cast doubt on whether such clocks can reliably measure the pace of aging, much like a watch that runs fast or slow in certain situations can't be trusted to tell time. Miller also suggests replacing "biological age clocks" (odometers that measure current state) with "Aging Rate Indicators" (ARIs, speedometers that measure how fast aging happens), so potential longevity drugs can be judged sooner. João Pedro de Magalhães, one of the reviewers, agrees with most of the criticisms but has reservations about the claim that "aging has no single cause," arguing most scientists in the field accepted that long ago. Per [the Lifespan.io report](https://lifespan.io/richard-miller-has-seven-problems-with-geroscience/), the full paper is available in *The EMBO Journal*.
 
-![Kidney senescence and macrophage research illustration](https://lifespan.io/wp-content/uploads/2026/12/Senescence-and-macrophages.jpg)
+[![Source image: Richard Miller Has Seven Problems With Geroscience](https://lifespan.io/wp-content/uploads/2026/12/Richard-Miller-Has-Seven-Problems-With-Geroscience-262x187.webp)](https://lifespan.io/richard-miller-has-seven-problems-with-geroscience/)
 
-### 2. Mice Retained Some of the Positional Memory Genes Axolotls Use to Regenerate Limbs
+### 2. Blocking a brain inflammation pathway improves memory and cuts plaques in mice
 
-According to [a report by GEN](https://www.genengnews.com/topics/translational-medicine/mice-share-some-genes-that-axolotls-use-to-regenerate-limbs/), a Whitehead Institute team published research in Nature Communications mapping gene activity in adult limbs of both axolotls and mice, covering nearly 300,000 cells across the two species. Positional memory refers to the molecular information cells use to remember which segment of a limb they belong to — essentially the "blueprint" for rebuilding tissue. Axolotls can regrow entire limbs while mice can't, but mice still retain this kind of zone-specific gene activity in their connective tissue, just at lower intensity. The study also identified a gene called *Proxima* that's strongly zone-expressed in axolotl connective tissue but lost in mammals — its function is unknown. This tells us mammals kept part of the regeneration "blueprint," but it doesn't mean humans can grow tissue back. 🦎
+Microglia, the brain's immune cells responsible for clearing out waste, get stuck in a chronic inflammatory state as Alzheimer's disease progresses, which weakens their ability to gobble up amyloid plaques. The cGAS-STING pathway turns out to be the key switch, according to this *Nature* study. This pathway normally detects foreign DNA and kicks off immune defenses, but with age it gets mistakenly activated by the cell's own leaking DNA, which then suppresses microglial cleanup. The research team dosed Alzheimer's model mice aged 13–14 months (already showing plaques and memory deficits) with a STING inhibitor until they reached 17–18 months, and the results showed improved memory test performance and reduced plaque coverage. In microglia grown from human stem cells, blocking STING likewise restored amyloid uptake, but only when the transcription factor MEF2C was present. These results come from animal experiments and in vitro cell studies, so whether they hold up in humans awaits clinical validation. Per [the Lifespan.io report](https://lifespan.io/blocking-inflammation-improves-amyloid-clearance-in-mice/), you can check out the original trial design there. 🧠
 
-![Two gene expression patterns in axolotl limbs](https://www.genengnews.com/wp-content/uploads/2026/12/WhiteHeadInst_AxolotlLimb-300x183.jpg)
-(Shown: two gene expression patterns in an axolotl limb — blue is stronger on the thumb side, orange on the pinky side.)
+![Blocking Inflammation Improves Amyloid Clearance in Mice](https://lifespan.io/wp-content/uploads/2026/12/Microglia-262x187.png)
 
-### 3. AI Helped Draft the Regulatory Filing for a New Liver Drug
+### 3. Biological age estimates can swing by years within a single day
 
-According to [a report by Longevity.Technology](https://longevity.technology/news/ai-helped-write-this-liver-drugs-fda-filing/), Enveda's oral drug for alcohol-related liver disease has entered human trials, and part of the FDA submission filing was drafted with the help of AI model Claude. Before a new drug gets cleared for human use in the U.S., the company has to submit extensive documentation covering the drug's composition, trial procedures, and safety evidence. This report signals that large language models are starting to enter that paperwork pipeline. The AI assisted with writing the documents — it doesn't change the drug's safety profile or efficacy, which still depends on the results of ongoing human trials. 🤖
+Researchers at Rice University zeroed in on an overlooked question: do blood-based biological age tests (which estimate aging by analyzing chemical marks on DNA or gene activity levels) produce noticeably different readings within the same day due to the body's routine biochemical shifts? Per [the Medical Xpress report](https://medicalxpress.com/news/2026-12-biological-age-years-breakfast-bedtime.html), this line of research points to the stability of biological age test results, with specific sample sizes and figures to be verified against the original paper. The finding echoes Miller's criticism of aging clock reliability, suggesting a single test result shouldn't be read as a precise verdict on someone's aging.
 
-[![Source image: AI helped write this liver drug's FDA filing](https://longevity.technology/wp-content/uploads/2026/12/ai-helped-write-this-liver-drugs-fda-filing-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/ai-helped-write-this-liver-drugs-fda-filing/)
+### 4. Weekly cooking is linked to lower dementia risk
 
-### 4. A Fluorescent Dye Lit Up ALS-Linked Proteins in Human Retinas
+Cooking for yourself at least once a week is associated with roughly a 25% lower dementia risk, and among seniors with weaker cooking skills that association climbs to 67%, according to an observational study covered by [Science Daily](https://www.sciencedaily.com/releases/2026/12/261209060303.htm). Keep in mind that observational studies can only show correlation, not confirm cooking itself is what's driving the risk down. The specific study population, follow-up duration, and how confounding factors were controlled remain to be verified against the original paper. 👨‍🍳
 
-According to [a report by Longevity.Technology](https://longevity.technology/news/amydis-finds-als-linked-protein-in-human-retina/), Amydis, a San Diego company, used an injectable fluorescent dye to label ALS-associated proteins in donated human retinas. ALS (amyotrophic lateral sclerosis) damages motor neurons. The eye is one of the few places where you can directly observe nerve tissue, and this result hints that future eye exams might be able to pick up signs of neurodegeneration happening elsewhere in the body. Current evidence comes from experiments on donated retinal tissue — it hasn't been validated in patients to see whether it can detect disease early. 👁️
+[![Source image: This simple weekly habit is linked to up to 67% lower dementia risk](https://www.sciencedaily.com/images/1920/happy-senior-couple-in-kitchen-cooking-healthy.webp)](https://www.sciencedaily.com/releases/2026/12/261209060303.htm)
 
-[![Source image: Amydis finds ALS-linked protein in human retina](https://longevity.technology/wp-content/uploads/2026/12/amydis-finds-als-linked-protein-in-human-retina-angled-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/amydis-finds-als-linked-protein-in-human-retina/)
+### 5. A clinical trial testing protein complexes in circulating biofluids as neurodegenerative disease biomarkers is now registered
 
-### 5. A Drug Targeting Scar Tissue That Stiffens the Heart Completed the Healthy-Volunteer Phase and Dosed Its First Patient
+A human study already registered on ClinicalTrials.gov (number [NCT06803784](https://clinicaltrials.gov/study/NCT06803784)) aims to validate whether protein structural complexes in circulating biofluids like blood can be used for early diagnosis and prognosis of neurodegenerative diseases such as Alzheimer's. The trial is currently at the registration stage, with enrollment numbers, protocol details, and results not yet public. You can follow its progress on ClinicalTrials.gov.
 
-According to [a report by Longevity.Technology](https://longevity.technology/news/haya-takes-aim-at-scarring-that-stiffens-the-heart/), HAYA Therapeutics' drug for a condition involving thickened heart muscle and restricted relaxation has cleared the healthy-volunteer safety phase and dosed its first patient. In this type of heart problem, pumping is still OK — the trouble is that the heart struggles to relax and refill properly, which is linked to scar-like fibrosis in the heart muscle. Dosing the first patient only means the drug has entered early clinical-stage trials; whether it actually improves the condition depends on efficacy data down the road. ❤️
+---
 
-### 6. Brighter Nighttime Lighting in a Neighborhood Is Linked to Faster Brain Aging
+## **⌘ Open Source Top Projects**
 
-According to [a report by Medical Xpress](https://medicalxpress.com/news/2026-12-brighter-night-neighborhood-linked-faster.html), a study found an association between brighter artificial nighttime light in urban neighborhoods and faster brain aging among residents. Artificial night light can disrupt circadian rhythms — the sleep and hormone cycles that track the roughly 24-hour light-dark cycle. This report only describes the research direction; sample size, measurement methods, and specific data still need to be verified. And an association alone doesn't mean the light is causing faster brain aging. 🌃
+### PKUDigitalHealth/PPG-age: Estimating cardiovascular bio-age from fingertip optical signals
 
-## **🧪 Cutting-Edge Research**
+This Peking University tool ([GitHub repo](https://github.com/PKUDigitalHealth/PPG-age)) uses photoplethysmography (PPG) signals, the fingertip optical readings smartwatches and pulse oximeters collect when measuring heart rate, to estimate the cardiovascular system's biological age as a digital biomarker of cardiovascular health. The related paper appeared in *Communications Medicine* in 2025. It's a good fit for researchers interested in the intersection of wearable data and aging assessment. Dig into the repo to learn more about model inputs, outputs, and usage conditions. And remember: being able to estimate bio-age doesn't mean it's been validated to predict disease risk in individuals. The repo currently sits at 7 stars, with its most recent activity in December 2026.
 
-### A New Angle on Early Breast Cancer Detection: Reading Host Immune Signatures
+### latypovt/pedsBrainAge: A brain-age estimation model for kids
 
-According to [a report by News-Medical](https://www.news-medical.net/news/20261225/Host-immune-signatures-offer-new-avenues-for-early-breast-cancer-detection.aspx), a study proposed using host immune signatures as a new pathway for early breast cancer detection. Host immune signatures are measurable signals left by a patient's own immune system in response to a tumor. Current imaging-based screening has known limitations — breast density, false-positive recalls, overdiagnosis, and interval cancers among them. This report only introduces the research direction; how immune signatures are measured and what accuracy they achieve needs to be checked against the original data.
+This [repo](https://github.com/latypovt/pedsBrainAge) offers a brain-age estimation model built for pediatric populations. Brain age is an estimate of brain development or aging state derived from brain imaging data, and its gap from chronological age is often used to study neurodevelopmental abnormalities. The project is described as a "Pediatric Brain-age model," making it a good pick for anyone working in neurodevelopmental research. Check the repo's documentation for input data requirements, licensing, and operational status. Also, don't judge an individual's brain health purely from a brain-age gap. The most recent activity was in December 2026, and it currently has 1 star.
 
-### Age Acceleration in Clinical Chemistry Clocks Correlates with Low Muscle Mass
-
-According to [a report by Fight Aging](https://www.fightaging.org/archives/2026/12/age-acceleration-in-clinical-chemistry-clocks-correlates-with-low-muscle-mass), an analysis of a human study found that age acceleration estimated by clinical chemistry clocks correlates with lower muscle mass. Clinical chemistry clocks are models trained on standard blood test markers to estimate how much faster a person's biological age is running compared to their chronological age. This is a secondary summary report rather than the original paper; a population-level correlation doesn't mean muscle loss causes accelerated aging, and a single personal estimate from one of these clocks shouldn't be treated as a health diagnosis.
-
-## **⌘ Top Open-Source Projects**
-
-### lucascamillomd/pyaging: A GPU-Accelerated Toolkit for Aging Clocks
-
-This Python library brings multiple aging clocks together in one package. Aging clocks are models that use markers like blood test results or genetic data to estimate biological age; comparing that to chronological age can reflect how fast someone is aging, making them a standard tool in biological age research. It's suited for researchers and developers doing aging-related data analysis. The repo is on [GitHub](https://github.com/lucascamillomd/pyaging) — worth checking which clocks and input formats it supports. No license information was provided in the input, so verify that before use. The 135 stars and recent activity are observed data points, not an independent validation of accuracy.
-
-### ai-2070/biomarker-tracker: Track Blood Markers Locally and Estimate Biological Age
-
-Per the project's own description, this tool lets you record years of lab results and body data locally, estimate biological age using the PhenoAge algorithm, get plain-language explanations for each marker along with sourced lifestyle research, and optionally add an AI assistant with citation checks. PhenoAge is a biological age algorithm built on standard blood markers. It's aimed at users who want to track their own data long-term — no account, cloud, or telemetry required. The repo is on [GitHub](https://github.com/ai-2070/biomarker-tracker). The features listed above come from the project description and haven't been independently verified; no license was provided in the input, so confirm that before using it.
+---
 
 ## **❓ Related Questions**
 
-### My Biological Age Clock Says I'm "Age-Accelerated" — Can I Take That as Evidence My Health Is Declining?
+### Do fluctuating biological age clock readings mean the clocks are completely useless?
 
-Don't draw conclusions from a single result. Clinical chemistry clocks are statistical models that estimate the gap between biological and chronological age using standard blood markers. [Today's report](https://www.fightaging.org/archives/2026/12/age-acceleration-in-clinical-chemistry-clocks-correlates-with-low-muscle-mass) mentions a correlation with low muscle mass, but that's a population-level correlation from a secondary summary rather than the original paper. If you want to understand how these clocks work and how they're implemented, the [pyaging repo](https://github.com/lucascamillomd/pyaging) is a good place to start.
+Not quite. Miller's criticism targets the practice of treating clock readings as the sole gold standard for "current biological age." The fact that readings shift under short-term stressors like pregnancy or surgery suggests they more likely reflect moment-to-moment physiological state than a stable rate of aging. In his [*EMBO Journal* paper](https://lifespan.io/richard-miller-has-seven-problems-with-geroscience/), he proposes an alternative direction: developing "Aging Rate Indicators" that measure how fast aging happens rather than snapshot age estimates. The Rice University [new study](https://medicalxpress.com/news/2026-12-biological-age-years-breakfast-bedtime.html) on within-day fluctuations backs this up too. A single test result shouldn't be read as a precise measurement of someone's aging, with specific figures pending verification against the original paper.

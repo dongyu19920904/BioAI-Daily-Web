@@ -4,23 +4,23 @@ type: page
 sidebar:
   exclude: true
 ---
-# Get in Touch with Aiwoola
+# Contact Aivora
 
-Thanks for stopping by the Aiwoola AI Daily! We genuinely love hearing your thoughts, ideas, and feedback.
+Thanks for visiting the Aivora AI Daily! We'd love to hear your thoughts and feedback.
 
-Got questions, partnership ideas, or need help with an AI tool account? Reach out to us through any of the channels below.
+Got questions, partnership ideas, or need help with AI tool accounts? Reach out through any of the channels below.
 
 ---
 
-## 📬 Contact Us
+## 📬 Contact Info
 
-### Customer Service on WeChat
+### WeChat Customer Service
 
 **WeChat ID: aiwoola**
 
-Scan the QR code or search for the ID to add our support team. Here's what you can get:
-- 🛒 Advice on purchasing AI tool accounts
-- 💡 Tech support for any usage issues
+Scan the QR code or search the ID to add our support team. Here's what we can help with:
+- 🛒 AI tool account purchase inquiries
+- 💡 Technical support for usage issues
 - 🤝 Business partnership discussions
 - 📰 Content submissions and suggestions
 
@@ -28,25 +28,25 @@ Scan the QR code or search for the ID to add our support team. Here's what you c
 
 **Email: [support@aivora.cn](mailto:support@aivora.cn)**
 
-Best suited for:
+Best for:
 - Detailed technical questions
-- Business partnership proposals
+- Business collaboration proposals
 - Bulk purchase inquiries
 
 ### Official Website
 
 **[https://aivora.cn](https://aivora.cn)**
 
-Swing by the site to check out:
-- The latest account plan pricing
+Head to our site to check out:
+- Latest account package pricing
 - Terms of service and guarantees
-- User guides
+- User guides and documentation
 
 ---
 
 ## ⏰ Service Hours
 
-- **Live support availability**: 9:00 AM - 11:00 PM (GMT+8), every day
-- **Email response time**: within 24 hours
+- **Live support hours**: Daily, 9:00 AM – 11:00 PM (GMT+8)
+- **Email response time**: Within 24 hours
 
-We promise quick replies and real care for every single user! 💪
+We're committed to getting back to you fast and taking good care of every user! 💪
