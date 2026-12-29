@@ -6,21 +6,21 @@ sidebar:
 ---
 # Contact Aivora
 
-Thanks for stopping by the Aivora AI Daily! We'd love to hear your thoughts and feedback.
+Thanks for visiting the Aivora AI Daily! We'd love to hear your thoughts and feedback.
 
-Got questions, partnership ideas, or need help with an AI tool account? Reach out through any of the channels below.
+Got questions, partnership ideas, or need help with AI tool accounts? Here's how to reach us.
 
 ---
 
-## 📬 How to Reach Us
+## 📬 Contact Us
 
-### Customer Service on WeChat
+### WeChat Customer Service
 
 **WeChat ID: aiwoola**
 
-Scan the QR code or search for us to get help with:
-- 🛒 Purchasing AI tool accounts
-- 💡 Technical support for any usage questions
+Scan the QR code or search our ID to get in touch. We can help with:
+- 🛒 AI tool account purchase inquiries
+- 💡 Technical support for usage questions
 - 🤝 Business partnership discussions
 - 📰 Content submissions and suggestions
 
@@ -37,8 +37,8 @@ Best for:
 
 **[https://aivora.cn](https://aivora.cn)**
 
-Visit our website for:
-- The latest account plans and pricing
+Visit our site to check out:
+- Latest account plan pricing
 - Terms of service and guarantees
 - User guides
 
@@ -46,7 +46,7 @@ Visit our website for:
 
 ## ⏰ Service Hours
 
-- **WeChat support hours**: 9:00 - 23:00 daily (GMT+8)
-- **Email response time**: within 24 hours
+- **Customer support hours**: Daily 9:00 AM - 11:00 PM (GMT+8)
+- **Email response time**: Within 24 hours
 
-Fast responses and genuine care for every user, that's our promise! 💪
+We're committed to getting back to you fast and taking good care of every user! 💪
