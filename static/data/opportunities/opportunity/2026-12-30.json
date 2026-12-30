@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-12-30",
+  "report_section": "opportunity",
+  "source_page": "/opportunity/2026-12/2026-12-30/",
+  "extraction_note": "机器提取不等于科学或商业核验；所有主推需继续查一手来源与真实需求。",
+  "extraction_status": "candidates_extracted",
+  "opportunities": [
+    {
+      "schema_version": 1,
+      "opportunity_id": "opp_9a29a4f767d3484c",
+      "report_date": "2026-12-30",
+      "report_section": "opportunity",
+      "title": "年终geroscience盘点:做一份「2026衰老研究年度反转清单」内容",
+      "source_urls": [
+        "https://longevity.technology/news/the-year-geroscience-marked-its-own-homework/"
+      ],
+      "source_verified": false,
+      "state": "needs_primary_source",
+      "state_reason": "已提取报道链接；尚未核验一手论文、试验或项目来源",
+      "target_user": "已有健康/抗衰账号的内容创作者,以及关注长寿投资或geroscience进展的中文读者;不是普通健康科普受众",
+      "demand_claim": "年末创作者需要有深度、有角度的选题素材;反叙事内容容易引发同类读者转发。付费意愿待验证,目前是选题层面的兴趣假设,尚无询价或购买行为支撑",
+      "demand_verified": false,
+      "deliverable_hint": "一篇公众号/小红书文章(「2026年长寿研究哪些结论被自己推翻了」);或一份资料包(3-5个2026年geroscience主要方向的证据评级清单,附原始来源)",
+      "suggested_route": "structured_resource",
+      "risk_flags": [
+        "commercial_hypothesis"
+      ],
+      "hypotheses": {
+        "success_metric": "7天内该条内容自然阅读量超过同账号近期均值1.5倍,或收到至少3条读者问询(询问来源链接或资料包);任一达到,才值得继续做完整年度资料包",
+        "stop_condition": "发布7天后阅读量低于均值、无问询、无转发,说明该角度对当前账号受众无吸引力,不继续投入制作完整资料包",
+        "upgrade_path": "免费清单文章 → 低价资料包(2026年geroscience年度证据评级,含原始链接) → 长期订阅「每月研究方向可信度追踪」"
+      },
+      "primary_source_candidates": []
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "opp_9a29a4f767d3484c:discover_primary_source",
+      "opportunity_id": "opp_9a29a4f767d3484c",
+      "kind": "discover_primary_source",
+      "status": "pending_automation",
+      "description_zh": "自动继续检索一手论文、试验或机构来源",
+      "depends_on": []
+    },
+    {
+      "task_id": "opp_9a29a4f767d3484c:validate_demand",
+      "opportunity_id": "opp_9a29a4f767d3484c",
+      "kind": "validate_demand",
+      "status": "pending_automation",
+      "description_zh": "自动整理真实用户问题与替代方案；缺少行为数据时保持需求未验证",
+      "depends_on": []
+    }
+  ]
+}
