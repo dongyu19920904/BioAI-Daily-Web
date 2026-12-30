@@ -12,7 +12,7 @@
         {{- else -}}
           {{- $url := .URL -}}
           {{- with .PageRef -}}{{- $url = . | relLangURL -}}{{- end -}}
-          <a href="{{ $url }}">{{ .Name }}</a>
+          <a href="{{ $url }}">{{ if and (eq .Identifier "opportunity") (eq site.Language.Lang "en") }}{{ T "opportunity" }}{{ else }}{{ .Name }}{{ end }}</a>
         {{- end -}}
       {{- end -}}
     {{- end -}}

@@ -1,6 +1,16 @@
+{{- if eq .Language.Lang "en" -}}
+  {{- with .Site.GetPage "/opportunity" -}}
+    {{ partial "custom/section-entry-card.html" (dict
+      "page" . "section" "opportunity" "landing" true
+      "defaultTitle" .Title "defaultText" (T "bioOpportunityDeck")
+      "buttonLabel" (T "bioOpportunityRead")
+    ) }}
+  {{- end -}}
+{{- else -}}
 {{ partial "custom/section-entry-card.html" (dict
   "page" . "section" "opportunity"
   "defaultTitle" "AI生命延续学商机日报"
   "defaultText" "从研究与产业信号，找到值得验证的机会。"
   "buttonLabel" "阅读商机日报"
 ) }}
+{{- end -}}

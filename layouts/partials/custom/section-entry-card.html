@@ -11,7 +11,9 @@
 {{- $entryLink := printf "/%s/" $section | relLangURL -}}
 {{- $entryTitle := .defaultTitle -}}
 {{- $entryText := .defaultText -}}
-{{- if gt (len $latest) 0 -}}
+{{- if .landing -}}
+  {{- $entryLink = $pageContext.RelPermalink -}}
+{{- else if gt (len $latest) 0 -}}
   {{- $latestPage := index $latest 0 -}}
   {{- $entryLink = $latestPage.RelPermalink -}}
   {{- $entryTitle = printf "最新一期：%s" $latestPage.Title -}}
