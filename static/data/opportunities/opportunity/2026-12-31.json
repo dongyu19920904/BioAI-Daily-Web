@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-12-31",
+  "report_section": "opportunity",
+  "source_page": "/opportunity/2026-12/2026-12-31/",
+  "extraction_note": "机器提取不等于科学或商业核验；所有主推需继续查一手来源与真实需求。",
+  "extraction_status": "candidates_extracted",
+  "opportunities": [
+    {
+      "schema_version": 1,
+      "opportunity_id": "opp_fc96bfeee5eed29f",
+      "report_date": "2026-12-31",
+      "report_section": "opportunity",
+      "title": "2026抗衰年度盘点:中文内容窗口今天关闭",
+      "source_urls": [
+        "https://lifespan.io/2026-rejuvenation-biotechnology-began-to-look-like-medicine/"
+      ],
+      "source_verified": false,
+      "state": "needs_primary_source",
+      "state_reason": "已提取报道链接；尚未核验一手论文、试验或项目来源",
+      "target_user": "** 已在维护 AI 健康或长寿账号、有固定发布节奏的中文内容创作者;想了解抗衰赛道投资方向的健康博主;关注抗衰但不做科研的\"长寿爱好者\"社群管理者",
+      "demand_claim": "** 年末用户主动搜索年度总结,原始内容全是英文,愿意消费中文整理版;**付费意愿待验证**,目前只能视为内容流量假设",
+      "demand_verified": false,
+      "deliverable_hint": "** 2000字中文年度盘点文章(公众号/小红书);5-8张\"2026年抗衰大事件\"信息卡片;PDF资料包(盘点文章+事件清单)",
+      "suggested_route": "structured_resource",
+      "risk_flags": [
+        "commercial_hypothesis"
+      ],
+      "hypotheses": {
+        "success_metric": "** 48小时内阅读量超过账号近5篇均值的1.5倍,或收到至少3条询问\"在哪看完整版/有没有资料包\"的评论/私信",
+        "stop_condition": "** 48小时阅读量低于账号均值,且无任何询问资料包的互动,说明该选题对当前账号受众无吸引力,不继续制作付费资料包",
+        "upgrade_path": "** 免费盘点文章引流 → 低价PDF资料包(附注释版事件清单)→ 月度\"抗衰进展\"会员通讯"
+      },
+      "primary_source_candidates": []
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "opp_fc96bfeee5eed29f:discover_primary_source",
+      "opportunity_id": "opp_fc96bfeee5eed29f",
+      "kind": "discover_primary_source",
+      "status": "pending_automation",
+      "description_zh": "自动继续检索一手论文、试验或机构来源",
+      "depends_on": []
+    },
+    {
+      "task_id": "opp_fc96bfeee5eed29f:validate_demand",
+      "opportunity_id": "opp_fc96bfeee5eed29f",
+      "kind": "validate_demand",
+      "status": "pending_automation",
+      "description_zh": "自动整理真实用户问题与替代方案；缺少行为数据时保持需求未验证",
+      "depends_on": []
+    }
+  ]
+}
