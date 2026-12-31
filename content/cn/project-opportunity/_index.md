@@ -2,59 +2,59 @@
 linkTitle: '项目商机'
 title: 'AI生命延续学资讯商机项目'
 breadcrumbs: false
-description: '2026-12-28 AI生命延续学资讯商机项目：anbai106/SleepChart（睡眠时长与 23 个生物年龄时钟的 GAM 建模 R 脚本）；可二次开发方向；值得观察。包含试跑入口、复用资产、维护成本与风险边界。'
+description: '2026-12-31 AI生命延续学资讯商机项目：rws-ppg-datasets-vascular：面向血管年龄研究的手机 PPG 数据集；可二次开发方向；值得观察。包含试跑入口、复用资产、维护成本与风险边界。'
 cascade:
   type: docs
-next: /project-opportunity/2026-12/2026-12-28/
+next: /project-opportunity/2026-12/2026-12-31/
 ---
 
 ## 先看结论（可引用项目判断）
 
-- [anbai106/SleepChart](<https://github.com/anbai106/SleepChart>) 是一个公开仓库，自述用途为分享睡眠时长与 23 个生物年龄时钟之间 GAM 建模的 R 脚本，最近活跃信号为 2026-12-26，许可证、数据入口与安装结果待核查。今天能做的只是阅读脚本和 README 并整理要点，适合做可穿戴数据分析类内容与资料库条目；它不提供可直接给个人使用的健康判断结论，研究结论归属原论文，不能当成独立验证。
-- [HigginsChenLab/methylCIPHERv2](<https://github.com/HigginsChenLab/methylCIPHERv2>) 是表观遗传时钟评分工具 methylCIPHER 的重写版，语言为 R，最近活跃信号为 2026-12-20，许可证与数据入口待核查。适合整理成衰老生物标志物工具导航条目，不适合直接当作面向个人的检测或诊断服务素材。
+- [stevanjokic/rws-ppg-datasets-vascular](<https://github.com/stevanjokic/rws-ppg-datasets-vascular>) 是手机摄像头采集的真实世界 PPG 数据集仓库，自述面向血管形态分类与血管年龄回归研究。许可证、README、数据入口与依赖均待核查，今天只能做收藏与 README 试跑记录，不能写成已跑通或可商用。README 自述不是独立医学验证，血管年龄指标不能当作个人健康结论的依据。
+- [Jaaiwanth/brain-age-fairness-xai](<https://github.com/Jaaiwanth/brain-age-fairness-xai>) 自述在 IXI MRI 数据上做脑年龄预测并分析公平性与可解释性。项目偏研究 notebook，许可证与数据流程待核查，今天适合作为文献地图条目收藏，不适合直接试跑成教程。
 
 ## 今日优先项目
 
-### anbai106/SleepChart（睡眠时长与 23 个生物年龄时钟的 GAM 建模 R 脚本）
+### rws-ppg-datasets-vascular：面向血管年龄研究的手机 PPG 数据集
 
-仓库自述只做一件事：分享睡眠时长与多个生物衰老时钟做 GAM 建模的 R 脚本。方向正好落在「可穿戴数据分析 + 生物年龄」的交叉点上，是小体量、可快速拆解的素材。
-- 证据来源：GitHub Trending 项目 anbai106/SleepChart [素材来源](<https://github.com/anbai106/SleepChart>)；类型为项目仓库，最近活跃信号为 2026-12-26 的活动记录，非创建或发布时间。
-- 可信度：中。仓库存在且近期活跃，但许可证、数据可得性、脚本能否独立运行均待核查。
-- 目标鱼塘：关注睡眠与衰老指标的读者、可穿戴设备用户、做健康数据分析内容的自媒体作者。
-- 它解决什么问题：把「睡眠时长」和「生物年龄时钟」两类读者熟悉的指标放进同一统计框架，适合做概念拆解和科普对比。
-- 试跑门槛：中。主要门槛是 R 环境和脚本所依赖的原始数据，数据是否随仓库提供待核查。
-- 许可证与数据：许可证待核查，数据入口待核查，商用限制待核查。
-- 维护成本：低。单仓库 R 脚本，无服务端依赖；后续成本主要是核查依赖包与数据来源。
-- 可做成什么：内容拆解 / 数据清洗脚本学习笔记 / 资料库条目。
-- 可交付物：README 试跑笔记（今天先不跑代码，只读脚本与 README）、3 条要点、一张「睡眠指标 × 衰老时钟」对比表、一条小红书/朋友圈选题。
-- 最低成本验证：今天收藏仓库，读完 README 与主脚本，写出它用了哪些时钟、GAM 建模处理什么关系、数据从哪来（或标记待核查）。
-- 成功指标：24 小时内能写出三条有出处的要点，并确认数据是否可得、许可证是否明确；满足则可进入试跑教程选题池。
-- 停止条件：仓库无 README 或脚本不可读、数据不可得、许可证不明且无响应，任一出现即暂停试跑计划，只保留资料库条目。
-- 二次开发路径：后续可沉淀为「生物年龄时钟相关开源脚本」资料库条目，或做成睡眠数据与衰老指标的工具导航一部分。
-- 售后或合规风险：低。
-- 合规边界：只写信息整理与研究观察，明确这是研究脚本而非健康建议；不输出个人睡眠改善或衰老风险的判断结论；GAM 关联不写成因果。
-- 今天最小动作：收藏仓库链接；读 README 和主 R 脚本；记 3 条要点；拟一条选题「睡眠时长和 23 个生物年龄时钟，一份开源脚本怎么建模」。
+这个仓库方向与本栏长期积累高度重合：手机 PPG、真实世界无约束数据、血管形态分类与血管年龄回归，是可穿戴数据分析与健康硬件观察的现成素材源。星数仅 3，但最近活跃信号为 2026-12-26，符合小众但方向准、最近活跃的保留标准。今天值得做的是许可证与数据授权核查加 README 试跑笔记，而不是训练模型。
+- 证据来源：项目 stevanjokic/rws-ppg-datasets-vascular，GitHub Trending，[<https://github.com/stevanjokic/rws-ppg-datasets-vascular>](<https://github.com/stevanjokic/rws-ppg-datasets-vascular>)
+- 可信度：中（仓库存在且近期活跃，但 README、许可证与数据可得性均未经编辑实测）
+- 目标鱼塘：长寿内容读者、可穿戴数据分析爱好者、健康数据方向的学习者与科研入门者
+- 它解决什么问题：把超百万条无约束手机 PPG 录音整理成可用于血管形态分类与血管年龄回归研究的大规模数据集，降低了该方向研究者找数据的门槛
+- 试跑门槛：中。主要门槛在于数据体量大、下载与预处理流程未知、依赖和安装步骤待核查
+- 许可证与数据：仓库许可证、数据授权、商用限制、数据下载入口均为待核查；确认前不得假设数据可再分发或商用
+- 维护成本：中。数据集类仓库更新频率不高，但整理条目需要一次性人工核对 README、许可证与数据入口
+- 可做成什么：资料库条目、数据清单、内容拆解、可穿戴与 PPG 选题来源
+- 可交付物：README 试跑笔记、PPG 数据集资料库条目、血管年龄研究观察短文
+- 最低成本验证：今天只做三件事，点开仓库确认 README 与许可证字段、记录数据入口是否存在、写 3 条要点笔记
+- 成功指标：24 小时内能明确回答许可证是什么、数据能不能下载、依赖是否写清这三个问题，且记录进资料库
+- 停止条件：仓库无 README 或无许可证、数据需申请且流程不清、数据授权禁止再分发时应暂停，只保留收藏条目
+- 二次开发路径：稳定后可扩展为 PPG 与血管年龄数据集对比表，或 PPG 数据清洗脚本库的素材来源
+- 售后或合规风险：中
+- 合规边界：血管年龄回归属于研究指标，任何二次表达只写研究观察与信息整理，不做个人健康判断或抗衰效果宣称
+- 今天最小动作：收藏仓库、试跑 README、写 3 条要点，登记为数据集资料库候选条目
 
 ## 可二次开发方向
 
-- 表观遗传时钟工具导航条目：以 methylCIPHERv2 [素材来源](<https://github.com/HigginsChenLab/methylCIPHERv2>) 为起点，逐步收录公开的时钟评分工具。可交付物：工具导航页或资料库条目；最低成本验证：今天只登记 methylCIPHERv2 的仓库链接、语言（R）、用途自述，许可证与数据入口标待核查；后续升级：补齐各工具的许可证、输入数据格式和维护状态对比表。
-- 「肌肉与血糖」科普资料包方向：围绕一篇专家综述提出的 sarcometabolic dysfunction 概念 [素材来源](<https://www.news-medical.net/news/20261227/Losing-muscle-as-you-age-may-make-it-harder-to-control-your-blood-sugar.aspx>)，做名词解释加研究类型说明的内容整理。可交付物：一条科普选题或资料库条目；最低成本验证：今天只写一句「这是专家综述提出的概念框架，非临床试验结论」加原文链接；后续升级：整理肌少症相关评估思路的文献地图，并保留「不构成个人建议」的边界表述。
+- PPG 与血管年龄数据集对比表：以本仓库为第一条，逐项填许可证、数据规模、采集方式、入口链接。可交付物为对比表；最低成本验证是今天填满 1 行；后续升级为 PPG 数据集导航页并按月更新。许可证与商用字段未核实前统一写待核查。
+- 脑年龄与公平性研究文献地图：以 [brain-age-fairness-xai](<https://github.com/Jaaiwanth/brain-age-fairness-xai>) 与 PRISM 论文 [<https://papers.cool/arxiv/2612.47923>](<https://papers.cool/arxiv/2612.47923>) 为起点，整理脑年龄预测与阿尔茨海默诊断建模的研究线索条目。可交付物为文献地图条目；最低成本验证是今天写 2 条带链接的条目；后续升级为周报固定栏目。只写研究观察，不做个人疾病相关判断。
 
 ## 值得观察
 
-- jim4226/humanvector-ecg-age-clocks [素材来源](<https://github.com/jim4226/humanvector-ecg-age-clocks>)：自述把生物年龄做成方向性状态空间，涉及 ECG 扰动与跨尺度证据图谱，最近活跃信号为 2026-12-27。暂不推进的原因：语言标注为 HTML，README、许可证、数据入口、依赖全部待核查，自述概念较抽象，试跑门槛与维护成本暂时无法评估。
-- DewduSendanayake 的多模态数字生物标志物焦虑易感性预测仓库 [素材来源](<https://github.com/DewduSendanayake/Multimodal-Digital-Biomarkers-for-Personalized-Anxiety-Vulnerability-and-Escalation-Forecasting>)：仅自述为研究项目仓库，最近活跃信号为 2026-12-25。暂不动的原因：目标鱼塘不清，许可证与数据待核查，且该类研究方向证据阶段不明，内容表达风险高，只登记不展开。
+- PRISM 阿尔茨海默诊断子图学习框架（[<https://papers.cool/arxiv/2612.47923>](<https://papers.cool/arxiv/2612.47923>)）：方向贴合 dementia 读者，但素材只给更新时间，未给原始发表日期与实验阶段细节，且 sMRI 加 GNN 的复现门槛高、数据获取重，暂不试跑，先做文献地图条目跟踪。
+- CellCodex 虚拟细胞扰动预测（[<https://papers.cool/arxiv/2612.48313>](<https://papers.cool/arxiv/2612.48313>)）：training-free 的 LLM 虚拟细胞思路适合写成研究观察短文，但依赖前沿 LLM 且离个人健康交付太远，目标鱼塘暂不清晰，只收藏不改造成工具。
 
 ## 今天别碰
 
-- Eos SENOLYTIX 借壳上市与 PTC-2105 人体研究计划 [素材来源](<https://longevity.technology/news/eos-takes-its-geropeptides-to-the-public-markets/>)：属公司融资与临床早期规划新闻，人体研究计划在 2027 年之后，无项目可试跑，不构成付费或疗效验证；商业判断只能写成待验证假设。
-- MetaVia 的 DA-1726 肝脏脂肪数据 [素材来源](<https://longevity.technology/news/metavias-weight-loss-shot-has-its-eye-on-the-liver/>)：素材明确说明数据来自非常小样本的早期阶段，属临床前/早期信号，不能转成任何面向个人的抗衰或减重效果表述。
-- 本批素材中的焦虑相关研究线索 [素材来源](<https://github.com/DewduSendanayake/Multimodal-Digital-Biomarkers-for-Personalized-Anxiety-Vulnerability-and-Escalation-Forecasting>)：仅有仓库自述，无 README、许可证、数据与结果说明，研究类型、对象和局限均未报告，证据阶段不明；在补齐原研究出处和验证状态前，不进入选题与栏目推荐，只按未验证研究线索登记。
+- rws-ppg-datasets-vascular 的血管年龄回归方向：来源仅为数据集仓库自述，研究用途，素材中无任何临床验证材料，许可证与数据授权待核查。本栏今天只做数据条件核查与研究观察整理，不进入面向个人健康结论的内容表达。
+- 蛋白质环状重排 LLM 对比研究（[<https://papers.cool/arxiv/2612.48402>](<https://papers.cool/arxiv/2612.48402>)）：与 aging 读者鱼塘距离远，专业门槛高，今天不投入。
+- 巨噬细胞老化与脓毒症报道（[<https://www.news-medical.net/news/20261231/Aging-reshapes-macrophages-and-worsens-sepsis-outcomes.aspx>](<https://www.news-medical.net/news/20261231/Aging-reshapes-macrophages-and-worsens-sepsis-outcomes.aspx>)）以及 2026 年复兴生物技术年终综述（[<https://lifespan.io/2026-rejuvenation-biotechnology-began-to-look-like-medicine/>](<https://lifespan.io/2026-rejuvenation-biotechnology-began-to-look-like-medicine/>)）：属于新闻背景层，无用户付费验证材料，只作为选题素材，不进入项目动作。
 
 ## 今日动作
 
-- 今天先试跑：不跑代码；通读 SleepChart 的 README 与主脚本，确认数据与许可证状态 [素材来源](<https://github.com/anbai106/SleepChart>)。
-- 今天先写：SleepChart 的 3 条要点笔记；一条选题，注明研究结论归属原研究、脚本仓库仅提供建模代码。
-- 今天先收藏：methylCIPHERv2 仓库链接，登记进时钟工具资料库候选 [素材来源](<https://github.com/HigginsChenLab/methylCIPHERv2>)；humanvector-ecg-age-clocks 列入观察清单 [素材来源](<https://github.com/jim4226/humanvector-ecg-age-clocks>)。
-- 今天先做表：一张「睡眠/生物年龄/表观遗传时钟相关开源项目」登记表，字段含仓库链接、语言、许可证、数据入口、活跃信号，未核查项统一写待核查。
-- 今天先避开：融资与早期临床新闻的疗效化改写；任何面向个人的健康判断或评分工具表述。
+- 今天先试跑：打开 rws-ppg-datasets-vascular 仓库，核对 README、许可证与数据入口并记笔记。
+- 今天先写：3 条要点，覆盖数据规模自述、活跃时间、待核查字段清单。
+- 今天先收藏：brain-age-fairness-xai 仓库、PRISM 与 CellCodex 论文链接。
+- 今天先做表：PPG 与血管年龄数据集对比表首行，许可证与数据字段暂填待核查。
+- 今天先避开：把 PPG 或脑年龄研究素材用于个人健康判断类表述。
