@@ -4,42 +4,42 @@ type: about
 sidebar:
   exclude: true
 ---
-## 🏠 About the AI Life Extension Daily
+## About the AI Life Extension Daily
 
-> **Your daily briefing on AI + longevity / life extension / aging research**
+> **Your daily news hub for AI + longevity / life extension / aging research**
 
-The AI Life Extension Daily is a daily newsletter platform focused on the intersection of AI with longevity, life extension, aging, biological age, and rejuvenation. It helps investors, product managers, founders, and students stay on top of this niche field without the grind.
+The AI Life Extension Daily is a daily briefing platform focused on the crossover between AI and longevity, life extension, aging, biological age, and rejuvenation. It's built to help investors, product managers, founders, and students keep up with this niche field without burning hours on research.
 
-### 🎯 Who We Are
+### Our Positioning
 
-- **Topic**: AI life extension, covering longevity, life extension, aging, biological age, and rejuvenation
-- **Audience**: Investors, product managers, founders, and students curious about AI + longevity / aging research
-- **Vibe**: Professional but friendly, like a well-connected buddy sharing the latest industry scoop
+- **Topic**: AI-driven life extension, covering longevity, life-extension science, aging, biological age, and rejuvenation
+- **Audience**: Investors, product managers, founders, and students interested in AI + longevity and aging research
+- **Vibe**: Professional but friendly, like a well-connected friend filling you in on the industry
 
-### ⭐ What We Cover
+### What We Cover
 
-Every day, we automatically round up the latest news in AI life extension:
+Every day, we automatically pull together the latest updates in the AI life extension space:
 
-#### 🧬 Core Coverage Areas
+#### Core Coverage Areas
 
-- **🧬 Longevity research**: healthspan, lifespan extension, longevity biology
-- **🕰️ Aging mechanisms**: cellular senescence, mitochondria, autophagy, telomeres, epigenetic clocks
-- **💊 Life extension interventions**: anti-aging drugs, senolytics, biological age interventions, rejuvenation strategies
-- **🤖 AI drug discovery for longevity**: drug screening, molecule generation, target prediction, platform models
-- **📊 Biological age & biomarkers**: biological age clocks, age-related biomarkers, aging assessment
-- **🔬 Tools & platforms**: data platforms, models, and open-source tools serving longevity / aging research
+- **Longevity research**: healthspan, lifespan extension, and the biology of longevity
+- **Aging mechanisms**: cellular senescence, mitochondria, autophagy, telomeres, and epigenetic clocks
+- **Life-extension interventions**: anti-aging drugs, senolytics, biological-age interventions, and rejuvenation strategies
+- **AI-driven longevity drug discovery**: drug screening, molecule generation, target prediction, and foundation models
+- **Biological age and biomarkers**: biological-age clocks, age-related biomarkers, and aging assessments
+- **Related tools and platforms**: data platforms, models, and open-source tools serving longevity and aging research
 
-#### 📡 Where We Source News
+#### News Sources
 
-- 🔥 Trending industry news
-- 📦 Open-source project discoveries
-- 📄 Cutting-edge academic papers
-- 💬 Insights from industry experts
-- 🚀 Product feature updates
+- Hot industry news
+- Open-source project discoveries
+- Cutting-edge academic papers
+- Expert takes from the field
+- Product updates
 
-Everything is automatically scraped, generated, and published by **CloudFlare Workers + AI**, so you get timely, comprehensive coverage.
+Everything is fetched, generated, and published automatically by **CloudFlare Workers + AI**, so coverage stays timely and comprehensive.
 
-### 🔗 Get in Touch
+### Get in Touch
 
 - **Website**: [https://news.aibioo.cn](https://news.aibioo.cn)
 - **Email**: dongyu199209@outlook.com
@@ -47,4 +47,4 @@ Everything is automatically scraped, generated, and published by **CloudFlare Wo
 
 ---
 
-**The AI Life Extension Daily: helping you decode the latest in AI + longevity / life extension / aging research, faster 🧬✨**
+**The AI Life Extension Daily gets you up to speed on the latest in AI + longevity / life extension / aging research, faster 🧬**
