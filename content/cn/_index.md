@@ -1,9 +1,9 @@
 ---
 linkTitle: AI生命延续学日报
-title: 'AI生命延续学日报 2026/12/31'
+title: 'AI生命延续学日报 2027/1/1'
 breadcrumbs: false
-next: /2026-12/2026-12-31
-description: '2026-12-31 AI生命延续学日报：细胞重编程首次在人体眼部产生临床数据；肠道细菌代谢物 TMAO 干扰大脑 RNA 剪接；运动产生的细胞外囊泡可改善阿尔茨海默小鼠记忆。聚焦来源、证据阶段和实际应用距离。'
+next: /2027-01/2027-01-01
+description: '2027-01-01 AI生命延续学日报：水母"逆向发育"分子机制首次在《Cell》发表；实验室培育胰岛细胞移植获 FDA 临床试验许可；AI 科学实验代理跨虚拟与真实实验室的首次系统评测。聚焦来源、证据阶段和实际应用距离。'
 cascade:
   type: docs
 ---
@@ -11,79 +11,93 @@ cascade:
 ## **今日摘要**
 
 ```
-细胞重编程疗法首次进入人体早期试验，初步显示安全信号。
-另有研究发现肠道代谢物或随年龄影响大脑基因加工，证据仍限于小鼠实验和相关性。
-上述人体数据仅来自三名患者且无对照组，只能看安全不能谈疗效。
+水母在压力下退回幼体的逆向发育机制首次被系统解析，成果登上《Cell》。
+基因编辑胰岛细胞移植疗法获准进入临床试验，已有一例早期人体观察信号。
+该糖尿病疗法目前仅一例早期人体数据，单例不能证明疗效与安全。
 ```
 
-## **🔥 今日焦点 TOP 7**
+## **🔥 今日焦点 TOP 9**
 
-### 1. 细胞重编程首次在人体眼部产生临床数据
+### 1. 水母"逆向发育"分子机制首次在《Cell》发表
 
-Life Biosciences 今年公布了其 ER-100 项目的一期中期结果——这是一种基于 OSK 基因组合的基因疗法，通过眼部给药，尝试让已分化的细胞"部分重置"到更年轻的状态。在 3 名青光眼患者的早期观察中，低剂量耐受性良好，2 人出现视野改善信号。据 [Lifespan.io 的年度评述](https://lifespan.io/2026-rejuvenation-biotechnology-began-to-look-like-medicine/)，这是部分细胞重编程策略首次产生人体临床数据，此前仅在啮齿类和灵长类动物中有过测试。样本量极小，尚无对照组，目前只能说明低剂量安全信号，不能得出疗效结论。
+据 [Lifespan.io 的报道](https://lifespan.io/investigating-how-jellyfish-rejuvenate-themselves/)，发表在《Cell》的研究系统解析了灯塔水母（*Turritopsis dohrnii*）如何在压力下从成体退回幼体阶段，研究者将这一过程命名为"逆向整体变形"（ROT）。研究发现，抑制 RAS/PI3K/AKT 信号通路（细胞内控制生长与存活的开关）可直接触发逆向发育；与此同时，与寿命调控相关的 FoxO 通路和 NFI 基因也在这一过程中显著激活，而这些基因在人类基因组中同样存在。研究还发现近亲物种 *Aurelia aurita* 存在类似但更低频的逆向发育，提示该机制有一定的进化保守性。目前这些发现来自水母，涉及的 RAS 通路抑制剂虽已用于癌症治疗，但能否在哺乳动物或人体中诱导类似的细胞重编程，还完全未知。
 
-[![来源配图：2026: Rejuvenation Biotechnology Began to Look Like Medicine](https://lifespan.io/wp-content/uploads/2026/12/2026-December-Editorial-262x187.png)](https://lifespan.io/2026-rejuvenation-biotechnology-began-to-look-like-medicine/)
+![Medusa reverse development](https://lifespan.io/wp-content/uploads/2026/12/Medusa-reverse-development-e1798050783950.png)
 
-### 2. 肠道细菌代谢物 TMAO 干扰大脑 RNA 剪接
+### 2. 实验室培育胰岛细胞移植获 FDA 临床试验许可
 
-RNA 剪接是细胞把遗传信息加工成可用蛋白质的关键步骤。斯坦福大学研究团队在《自然·微生物学》发表的[这项研究](https://lifespan.io/a-gut-microbial-metabolite-alters-rna-splicing-in-the-brain/)发现，随年龄升高的肠道代谢物 TMAO，会压低大脑中多个负责 RNA 剪接的调控基因，包括 Tia1 和 Srrm2。研究者从三项人类大型队列中筛出 872 种随年龄变化的血液代谢物，再经小鼠注射实验缩小到两个候选分子，TMAO 是其中影响最广泛的一个。目前的机制实验在小鼠和培养细胞中进行，行为层面尚无稳定的认知损伤表现，肠道代谢物与人类认知衰退之间是相关而非因果。
+据 [Longevity.Technology 的报道](https://longevity.technology/news/sana-moves-closer-to-an-insulin-free-future-for-diabetes/)，Sana Biotechnology 开发的基因编辑胰岛细胞移植疗法已获 FDA 批准进入临床试验。这类细胞经过基因编辑，目的是让免疫系统无法识别并攻击它们，从而让移植后的患者无需长期服用免疫抑制药物。目前已有一名 1 型糖尿病患者在移植后 14 个月内持续自产胰岛素且未用免疫抑制药，这是该疗法的早期个案信号。这仍是极早期人体数据，单例观察不能证明疗效，扩大规模的安全性和有效性需等待正式试验结果。
 
-[![来源配图：A Gut Microbial Metabolite Alters RNA Splicing in the Brain](https://lifespan.io/wp-content/uploads/2026/12/A-Gut-Microbial-Metabolite-Alters-RNA-Splicing-in-the-Brain-262x187.webp)](https://lifespan.io/a-gut-microbial-metabolite-alters-rna-splicing-in-the-brain/)
+[![来源配图：Sana moves closer to an insulin-free future for diabetes](https://longevity.technology/wp-content/uploads/2026/12/sana-moves-closer-to-an-insulin-free-future-for-diabetes-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/sana-moves-closer-to-an-insulin-free-future-for-diabetes/)
 
-### 3. 运动产生的细胞外囊泡可改善阿尔茨海默小鼠记忆
+### 3. AI 科学实验代理跨虚拟与真实实验室的首次系统评测
 
-细胞外囊泡是细胞分泌的微型"快递包裹"，可携带蛋白质在器官间传递信息。发表于《自然·衰老》的[这项研究](https://lifespan.io/a-potential-molecular-reason-why-exercise-improves-memory/)发现，小鼠游泳锻炼后，血液中囊泡所携带的 FNDC5/鸢尾素蛋白显著增加；将这批囊泡注射给阿尔茨海默模型小鼠后，其物体识别和空间记忆均有改善，而来自久坐小鼠的囊泡则无此效果。研究者随后在年轻男性身上确认，六周高强度间歇训练后血清中 FNDC5/鸢尾素同样上升并与 BDNF（一种保护神经元的蛋白）正相关。下一步计划是在动物中测试富集囊泡作为疗法的可能，尚未进入人体干预阶段。
+[论文索引/摘要](https://papers.cool/arxiv/2612.50691) 介绍了 Agent-Driven Lab（ADL）平台，让 AI 代理用同一套代码同时操控模拟仿真和真实物理仪器，目标是让代理能在虚拟环境调试方案后直接在真实实验室执行。研究用 6 个模型测试了涵盖生物、化学、材料等领域的 60 个任务，发现模型在有明确流程的任务中表现尚可，但在需要根据实验反馈迭代调整的任务上全部失败，5 项跨设备长流程任务得分均为零。用强化学习训练后，Qwen3.8-27B 在仿真任务中平均得分提升 35.9%，并在纳米孔测序操作中完成了从仿真到真实实验室的迁移。这是预印本阶段结果，真实实验室任务测试样本量非常有限。
 
-[![来源配图：A Potential Molecular Reason Why Exercise Improves Memory](https://lifespan.io/wp-content/uploads/2026/12/A-Potential-Molecular-Reason-Why-Exercise-Improves-Memory-262x187.webp)](https://lifespan.io/a-potential-molecular-reason-why-exercise-improves-memory/)
+### 4. 2026 年衰老研究年度综述：哪些方向有实质进展
 
-### 4. 通用大语言模型在蛋白质环形置换预测上超越专用模型
+Fight Aging! 发布了 [2026 年度回顾](https://www.fightaging.org/archives/2026/12/a-look-back-at-2026-progress-towards-the-treatment-of-aging-as-a-medical-condition/)，梳理了过去一年在衰老治疗领域的实质进展：Mitrix Bio 完成了首次人体线粒体移植一期研究；Life Biosciences 启动了首个部分重编程疗法的人体试验并发布初步结果；Cyclarity Therapeutics 报告了清除血管内有毒胆固醇衍生物 7-酮胆固醇的早期人体安全数据；Rubedo Life Sciences 在皮肤炎症的局部抗衰老细胞清除试验中报告了有希望的早期结果。文章同时指出，组合疗法研究几乎空白，从实验室到临床审批平均仍需 15 年，目前大量潜在方向缺乏资金。这是编辑视角的叙述性综述，不是系统性文献回顾。
 
-蛋白质环形置换是指重新安排蛋白质链的首尾连接点，同时保持其功能，这是蛋白质工程中一项具体而有难度的设计任务。[这篇论文](https://papers.cool/arxiv/2612.48402)在 9 种蛋白质、527 个已有实验数据的位点上，对比了 AlphaFold 3、ESMFold2 等专用模型与来自 Claude、GPT、Gemini 系列共 21 种通用模型配置的表现，其中 GPT-6.3-astra 在四项评估指标的综合排名中位居第一，优于全部专用预测器。结果来自预印本，尚待同行评审，且仅针对这一特定蛋白质设计任务，不代表通用模型在所有生物学问题上都更优。
+### 5. 膳食多酚能否治疗阿尔茨海默病？人体试验尚无定论
 
-### 5. CellCodex：无需训练即可预测药物和基因扰动后的细胞基因表达
+据 [News-Medical 的报道](https://www.news-medical.net/news/20261231/Eating-more-flavonoid-rich-foods-may-lower-dementia-risk-but-can-they-help-treat-Alzheimere28099s.aspx)，发表在《Phytotherapy Research》的综述考察了饮食中的多酚类物质（黄酮类化合物是其中一大类，广泛存在于浆果、茶和可可中）对阿尔茨海默病的潜在影响。实验室研究结果较积极，但人体临床试验至今未能显示一致的认知改善效果，主要障碍是多酚在消化道吸收率低、难以穿越血脑屏障到达脑组织。目前只能说多吃富含黄酮食物与降低痴呆风险存在关联，不能得出它能治疗已发生的阿尔茨海默病的结论。
 
-预测一种药物或基因敲除会如何改变细胞内数千个基因的活跃程度（即转录组），是虚拟细胞模型的核心挑战。[这篇预印本](https://papers.cool/arxiv/2612.48313)提出的 CellCodex 框架，调用冻结的 GPT-6.3-Astra 大模型，不针对任务额外训练，通过查询预先整理的实验数据库和参考手册来推断基因表达方向。在 960 个保留扰动测试中（含 560 个基因敲降和 400 个药物处理），基因方向预测的 F1 分数较直接提示模型提升约 2.5 倍，药物方向预测提升约 17.6 倍。结果为预印本，所有测试均在细胞系上进行，与真实人体生理环境差距较大。
+[![来源配图：Eating more flavonoid-rich foods may lower dementia risk, but can they help treat Alzheimer’s?](https://www.news-medical.net/images/news/ImageForNews_855413_17987618142424579.jpg)](https://www.news-medical.net/news/20261231/Eating-more-flavonoid-rich-foods-may-lower-dementia-risk-but-can-they-help-treat-Alzheimere28099s.aspx)
 
-### 6. AI 辅助脑龄估算框架 PRISM 用图神经网络定位阿尔茨海默相关脑区
+### 6. 健康生活习惯与四种眼病风险的关联研究
 
-脑龄估算是用 MRI 图像推断大脑的"生物年龄"，与实际年龄的差值可作为神经健康的参考指标。[这篇论文](https://papers.cool/arxiv/2612.47923)提出 PRISM 框架，通过逐步精简大脑区域连接图（最终只保留原始节点的 26.88%、边的 4.74%），在 ADNI 和 OASIS 数据集上，健康对照与阿尔茨海默患者的分类准确率达到 92.78%，轻度认知障碍的鉴别准确率约 80%。保留下来的核心脑区与已知阿尔茨海默萎缩模式有一定吻合。研究为预印本，分类性能在独立临床队列中尚未验证，脑龄差值是估算指标，不能直接判断个人疾病风险。
+据 [News-Medical 的报道](https://www.news-medical.net/news/20261231/Healthier-habits-linked-to-lower-risk-of-three-eye-diseases-with-one-surprising-exception.aspx)，一项使用英国生物银行 98,658 名成人数据的观察性研究发现，更健康的生活方式与白内障、老年性黄斑变性和糖尿病性视网膜病变的风险降低相关，而与青光眼无明显关联。研究还发现，生物年龄（用各项健康指标估算的身体实际老化程度，有别于实际出生年龄）上的差异，可解释上述关联中约 37% 的部分。这是预印本，尚未经过同行评审，且观察性研究只能说明相关性，不能证明改变习惯直接导致眼病风险下降。
 
-### 7. 衰老使巨噬细胞功能改变，加重脓毒症预后
+[![来源配图：Healthier habits linked to lower risk of three eye diseases, with one surprising exception](https://www.news-medical.net/images/news/ImageForNews_855412_17987598578805397.jpg)](https://www.news-medical.net/news/20261231/Healthier-habits-linked-to-lower-risk-of-three-eye-diseases-with-one-surprising-exception.aspx)
 
-巨噬细胞是人体免疫系统中负责识别和清除病原体的"哨兵细胞"。[News-Medical 的报道](https://www.news-medical.net/news/20261231/Aging-reshapes-macrophages-and-worsens-sepsis-outcomes.aspx)指出，随年龄增长，巨噬细胞的功能发生结构性改变，使老年人在发生脓毒症（即严重感染引发的全身炎症反应）时更容易出现器官衰竭，死亡率显著高于年轻患者。素材为媒体报道级，具体机制和实验数据待查阅原始研究。
+### 7. AI 代理预测细胞因子扰动后的跨组学响应
+
+[论文索引/摘要](https://papers.cool/arxiv/2612.50396) 介绍了 CytoMemOmics，一个带有双重记忆模块的虚拟细胞代理，用于预测细胞因子（免疫细胞分泌的信号蛋白，影响基因表达和蛋白质变化）刺激后细胞在转录组、表面蛋白质组和分泌组三个层面的联合响应。其中"机制记忆"存储已知的信号通路知识，"实验记忆"检索历史实验数据，二者共同辅助预测。在 Parse10M 数据集上，CytoMemOmics 的 Pearson delta 相关系数达到 0.862，超过所有对比基线。这是基于公开数据集的计算评测，尚未在真实细胞实验中独立验证预测结果的生物学准确性。
+
+### 8. AI 蛋白质-配体结合预测模型 Rifit 成功率接近 AlphaFold 3
+
+[论文索引/摘要](https://papers.cool/arxiv/2612.49822) 介绍了 Rifit，一个预测小分子药物如何与蛋白质结合的生成模型。药物发现中，确定药物分子在蛋白质上的结合位置和双方的构象变化（即"诱导契合"）是关键步骤。Rifit 在 PoseBusters 基准测试中，53.6% 的复合物预测结果与实验结构的偏差在 2 埃以内，与 AlphaFold 3 在同一子集上的 69.8% 联合成功率相当（Rifit 为 71.7%）。针对癌症靶点 KRAS G12D，Rifit 以平均每个分子 0.523 GPU 秒的速度处理了近 200 万个候选药物分子。这是回顾性基准评测，实验条件下的表现不等同于真实药物开发中的成功率。
+
+### 9. 2027 年值得关注的长寿领域临床试验
+
+[Longevity.Technology 的报道](https://longevity.technology/news/the-trials-to-watch-in-2027/) 梳理了 2027 年预计将有结果公布的延寿相关临床试验，涉及记忆、运动功能、视力和毛发等多个方向，具体试验名称和数据有待原文核查。临床试验结果公布不等于疗法可用，从结果到监管审批再到临床可及仍有较长距离。
 
 ---
 
 ## **⚡ 产品与功能更新**
 
-### FidOpt：生物医学图像分析的统一评测平台
+### 微整形体检扩张至迈阿密：Princeton Longevity Center 落地豪华地标
 
-生物医学图像分析领域长期存在一个痛点：不同论文各自选数据集、各自划分训练测试集，导致结果无法横向比较。[这篇预印本](https://papers.cool/arxiv/2612.48856)介绍的 FidOpt 平台，把数据集、运行方法和评分规则统一放在一处，目前收录 355 个公开数据集、6786 个测试案例和 74 种方法，支持 AI 智能体自动完成评测流程，评分标准对所有提交者保持一致。平台官网为 fidopt.io，许可证和长期维护状态尚待核查，实际运行结果以平台公开信息为准。
+据 [Longevity.Technology 的报道](https://longevity.technology/news/miamis-newest-longevity-clinic-is-42-floors-up/)，Princeton Longevity Center 计划在迈阿密的一栋42层高楼开设新诊所，提供全天候预防性健康综合检查，面向希望在出现症状前发现问题的人群。这类预防性体检服务本质上是自费消费型医疗，提供的是早期筛查而非疾病治疗，商业开业不代表检查项目经过疗效验证。
 
 ---
 
 ## **🧪 前沿研究**
 
-### 通用分子力场 graFFa 同步学习键合与非键合参数
+### 微塑料与生物衰老关联的证据综述：人体因果关系仍未确立
 
-分子力场是用数学公式模拟原子之间作用力的工具，大规模药物分子模拟的精度高度依赖于它。传统方法通常用机器学习预测键合参数，再搭配经验性的非键合参数，两者来源不统一会限制模型的迁移能力。[这篇预印本](https://papers.cool/arxiv/2612.47270)提出的 graFFa，从量子力学参考数据出发，同时学习两类参数，并通过物理正则化解决参数不唯一的问题。在 FreeSolv 基准上的水合自由能、小肽的 NMR 骨架耦合常数，以及蛋白质大分子的迁移测试中均给出合理结果。研究为预印本，工业规模的分子模拟适用性尚待独立验证。
+[发表在《Frontiers in Public Health》的综述](https://doi.org/10.3389/fpubh.2026.1980684)（经 [Fight Aging! 报道](https://www.fightaging.org/archives/2026/12/reviewing-the-state-of-evidence-for-microplastic-exposure-to-be-harmful/)）汇总了微纳塑料（直径极小、能穿透细胞的塑料颗粒）与衰老相关生物过程的现有证据。体外细胞实验和动物研究显示，高剂量微纳塑料可引发氧化应激、持续炎症和细胞衰老等变化；但目前人体流行病学数据极为有限，实验室所用浓度往往远高于人类实际暴露量，尚不能得出慢性暴露加速人体衰老的因果结论。
+
+### CellExam：大语言模型在五类单细胞分析任务上的能力边界
+
+[论文索引/摘要](https://papers.cool/arxiv/2612.49864) 介绍了 CellExam，一个包含 6,803 道问题的基准测试，覆盖细胞注释、细胞互作、扰动预测等五类常见单细胞分析任务，使用 18 个人类和小鼠公开数据集。测试发现，最优的大语言模型在所有任务中均优于随机基线，但在 13 个子任务中有 9 个被简单的线性模型超越；模型主要依据基因名称而非基因表达数值作答，在需要读取细胞实际测量状态才能回答的任务上表现明显更差。数据集、评测代码和各模型答案均已公开，适合研究者比较不同模型在生命科学推理上的能力边界。
 
 ---
 
 ## **⌘ 开源 TOP 项目**
 
-### vidhya0304/NeuroAgeAI：基于 MRI 的脑龄估算与神经疾病筛查工具
+### MHKhan50/longevity-clock-audit：生物年龄时钟对死亡率预测贡献的独立审计
 
-[NeuroAgeAI](https://github.com/vidhya0304/NeuroAgeAI) 是一个面向研究者的开源项目，利用深度学习对 MRI 图像进行脑龄估算，并尝试辅助神经疾病筛查。脑龄估算是指根据大脑影像推断其生物年龄，与实际年龄的差值常被用作衰老研究的参考指标。仓库主页有项目描述，Stars 数量未列出，许可证和支持的 MRI 数据格式待查阅 README。估算结果属于统计推断，不能替代临床诊断。
+[该仓库](https://github.com/MHKhan50/longevity-clock-audit) 基于美国 NHANES（全国健康和营养调查）公开数据，审计多种生物年龄时钟——即用血液或表观遗传学指标估算身体老化程度的算法——在预测死亡率时比单纯使用实际出生年龄能多贡献多少信息。适合研究人员或对衰老测量方法感兴趣的读者了解不同时钟的实际预测效用，而不只是看论文中的宣传数字。仓库显示 10 stars，最近活跃于 2026 年 12 月 29 日，许可证及运行环境未在描述中说明，使用前建议核查。
 
-### stevanjokic/rws-ppg-datasets-vascular：百万级真实场景 PPG 血管数据集
+### O957/awesome-lifespan-extension：延寿研究资源导航列表
 
-[这个仓库](https://github.com/stevanjokic/rws-ppg-datasets-vascular) 提供两个大规模光体积脉搏波（PPG）数据集，PPG 是通过摄像头捕捉皮肤反光变化来推断血管状态的技术，常见于手机健康应用。数据来源于超过一百万条非约束环境的真实录制，设计用途是推进血管形态分类和血管生物年龄回归的研究。仓库目前有 3 个 Star，许可证信息待核查，数据集能估算血管生物年龄但不等于已验证能预测个人疾病风险。
+[该仓库](https://github.com/O957/awesome-lifespan-extension) 整理了衰老研究领域的资源索引，包括衰老数据库、研究机构、临床试验注册、衰老标志物、表观遗传时钟、相关公司和学习课程，适合刚进入这一领域的研究者或爱好者快速找到可信的一手信息入口。仓库描述未提供具体收录标准，各资源质量需自行判断；最近活跃于 2027 年 1 月 1 日，目前 1 star。
 
 ---
 
 ## **❓ 相关问题**
 
-### 细胞重编程的人体早期数据，能说明这类疗法已经有效吗？
+### 生物年龄和实际年龄不同，能说明我的身体老得更快或更慢吗？
 
-不能。ER-100 的一期数据只来自 3 名患者，且没有对照组，主要目的是评估安全性和耐受性，视野改善属于初步信号。据 [Lifespan.io 的评述](https://lifespan.io/2026-rejuvenation-biotechnology-began-to-look-like-medicine/)，这是部分重编程策略首次在人体产生数据，距离确认疗效还需要更大规模、有对照设计的临床试验。一期安全信号不等于临床疗效。
+不能直接这样解读。生物年龄是用健康指标估算出来的参考值，不同算法得出的结果差异很大，单次测量也会随近期状态波动。[MHKhan50/longevity-clock-audit](https://github.com/MHKhan50/longevity-clock-audit) 的审计项目正是在测这些时钟到底比实际年龄多贡献多少死亡率预测信息——结论尚待查看，但这个问题本身说明研究者自己也在核查时钟的实际价值。单次差值不等于个人健康已经改善或加速衰老，目前没有任何时钟被证实可用于指导个人用药或干预决策。
