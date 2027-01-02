@@ -1,89 +1,103 @@
 ---
 linkTitle: AI生命延续学日报
-title: AI生命延续学日报 2026/12/31
+title: AI生命延续学日报 2027/1/1
 breadcrumbs: false
-next: /en/2026-12/2026-12-31
+next: /en/2027-01/2027-01-01
 description: Daily AI + longevity news and insights, tracking aging biology, rejuvenation,
   biological age, lifespan interventions, and related tools and models.
 cascade:
   type: docs
 ---
-## **Today's Summary**
+## **Today's Digest**
 
 ```
-Cellular reprogramming therapy enters its first human early-stage trial, with preliminary safety signals observed.
-A separate study finds that gut metabolites may influence brain gene processing with age — evidence still limited to mouse experiments and correlations.
-The human data above comes from only three patients with no control group; it speaks to safety, not efficacy.
+The reverse-development mechanism that lets jellyfish retreat to a juvenile state under stress has been systematically decoded for the first time, landing in Cell.
+A gene-edited islet cell transplant therapy has been cleared for clinical trials, with one early human case showing signals.
+That diabetes therapy currently rests on a single early human case — one patient can't prove efficacy or safety.
 ```
 
-## **🔥 Today's Top 7 Highlights**
+## 🔥 **Today's Top 9 Focus Stories**
 
-### 1. Partial Cell Reprogramming Produces Its First Human Clinical Data — In the Eye
+### 1. 🪼 Jellyfish "Reverse Development" Mechanism Hits Cell for the First Time
 
-Life Biosciences published interim Phase 1 results for its ER-100 program this year — an OSK-based gene therapy delivered to the eye that attempts to "partially reset" differentiated cells to a more youthful state. In early observations of 3 glaucoma patients, low doses were well tolerated, and 2 patients showed visual field improvement signals. According to [Lifespan.io's annual review](https://lifespan.io/2026-rejuvenation-biotechnology-began-to-look-like-medicine/), this marks the first time a partial reprogramming strategy has produced human clinical data, having previously been tested only in rodents and primates. The sample size is tiny, there's no control group yet, and the current takeaway is only that low doses appear safe — no efficacy conclusions can be drawn. 🧬
+*Turritopsis dohrnii*, the immortal jellyfish, takes center stage in a new Cell study that systematically decodes how it retreats from adult back to juvenile stage under stress — a process the researchers named "Reverse Ontogeny Transformation" (ROT). As [reported by Lifespan.io](https://lifespan.io/investigating-how-jellyfish-rejuvenate-themselves/), the team found that inhibiting the RAS/PI3K/AKT signaling pathway (the internal switches that control cell growth and survival) can directly trigger reverse development, while the longevity-linked FoxO pathway and NFI genes also light up strongly during the process — and those same genes exist in the human genome. A close relative, *Aurelia aurita*, shows similar but less frequent reverse development, hinting the mechanism is evolutionarily conserved to some degree. All of this comes from jellyfish, though: RAS pathway inhibitors are already used in cancer treatment, but whether they could induce similar cellular reprogramming in mammals or humans remains completely unknown.
 
-[![Source image: 2026: Rejuvenation Biotechnology Began to Look Like Medicine](https://lifespan.io/wp-content/uploads/2026/12/2026-December-Editorial-262x187.png)](https://lifespan.io/2026-rejuvenation-biotechnology-began-to-look-like-medicine/)
+![Medusa reverse development](https://lifespan.io/wp-content/uploads/2026/12/Medusa-reverse-development-e1798050783950.png)
 
-### 2. TMAO — a Gut Bacterial Metabolite — Disrupts RNA Splicing in the Brain
+### 2. 💉 Lab-Grown Islet Cells Get FDA Green Light for Clinical Trials
 
-RNA splicing is the key step where cells process genetic information into usable proteins. A Stanford research team published [this study](https://lifespan.io/a-gut-microbial-metabolite-alters-rna-splicing-in-the-brain/) in *Nature Microbiology*, finding that TMAO — a gut metabolite that rises with age — suppresses several regulatory genes responsible for RNA splicing in the brain, including Tia1 and Srrm2. The researchers screened 872 age-associated blood metabolites from three large human cohorts, then narrowed the field to two candidate molecules via mouse injection experiments; TMAO turned out to have the broadest effect. The mechanistic work was done in mice and cultured cells, no stable cognitive impairment has been demonstrated behaviorally, and the relationship between gut metabolites and human cognitive decline remains correlational, not causal. 🦠
+Sana Biotechnology's gene-edited islet cell transplant therapy has won FDA clearance to enter clinical trials. As [reported by Longevity.Technology](https://longevity.technology/news/sana-moves-closer-to-an-insulin-free-future-for-diabetes/), the cells are gene-edited so the immune system can't recognize and attack them, sparing transplant patients from lifelong immunosuppressant drugs. So far, one type 1 diabetes patient has been producing their own insulin for 14 months post-transplant without immunosuppressants — an encouraging early signal. Still, this is ultra-early human data: a single case proves nothing about efficacy, and scaled-up safety and effectiveness will have to wait for formal trial results.
 
-[![Source image: A Gut Microbial Metabolite Alters RNA Splicing in the Brain](https://lifespan.io/wp-content/uploads/2026/12/A-Gut-Microbial-Metabolite-Alters-RNA-Splicing-in-the-Brain-262x187.webp)](https://lifespan.io/a-gut-microbial-metabolite-alters-rna-splicing-in-the-brain/)
+[![Source image: Sana moves closer to an insulin-free future for diabetes](https://longevity.technology/wp-content/uploads/2026/12/sana-moves-closer-to-an-insulin-free-future-for-diabetes-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/sana-moves-closer-to-an-insulin-free-future-for-diabetes/)
 
-### 3. Exercise-Derived Extracellular Vesicles Improve Memory in Alzheimer's Mice
+### 3. 🤖 AI Science Agents Get Their First Systematic Benchmark Across Virtual and Real Labs
 
-Extracellular vesicles are tiny "delivery packages" secreted by cells that carry proteins between organs. Published in *Nature Aging*, [this study](https://lifespan.io/a-potential-molecular-reason-why-exercise-improves-memory/) found that after mice swam for exercise, vesicles in their blood carried significantly more FNDC5/irisin protein. When those vesicles were injected into Alzheimer's model mice, both object recognition and spatial memory improved — vesicles from sedentary mice had no such effect. The researchers then confirmed in young men that six weeks of high-intensity interval training also raised serum FNDC5/irisin, which correlated positively with BDNF (a neuron-protective protein). Next steps involve testing enriched vesicles as a therapy in animals; human intervention trials haven't started yet. 🏊
+Agent-Driven Lab (ADL), a platform introduced in a [paper index/abstract](https://papers.cool/arxiv/2612.50691), lets AI agents control simulated environments and real physical instruments with the same codebase, with the goal of letting agents debug protocols virtually and then execute them directly in a real lab. Researchers tested 6 models on 60 tasks spanning biology, chemistry, and materials science: models did okay on tasks with clear procedures, but every single one failed on tasks requiring iteration based on experimental feedback, and all 5 long-horizon cross-device tasks scored zero. After reinforcement learning training, Qwen3.8-27B boosted its average simulation score by 35.9% and successfully transferred from simulation to a real lab in nanopore sequencing operations. These are preprint-stage results, and real-lab task samples were very limited.
 
-[![Source image: A Potential Molecular Reason Why Exercise Improves Memory](https://lifespan.io/wp-content/uploads/2026/12/A-Potential-Molecular-Reason-Why-Exercise-Improves-Memory-262x187.webp)](https://lifespan.io/a-potential-molecular-reason-why-exercise-improves-memory/)
+### 4. 📅 The 2026 Aging Research Year in Review: Where Real Progress Actually Happened
 
-### 4. General-Purpose LLMs Outperform Specialized Models on Protein Circular Permutation Prediction
+Fight Aging! published its [2026 annual retrospective](https://www.fightaging.org/archives/2026/12/a-look-back-at-2026-progress-towards-the-treatment-of-aging-as-a-medical-condition/), rounding up the year's substantive gains in treating aging as a medical condition. Mitrix Bio completed the first human phase 1 study of mitochondrial transplant; Life Biosciences launched the first human trial of a partial reprogramming therapy and released preliminary results; Cyclarity Therapeutics reported early human safety data on clearing 7-ketocholesterol, a toxic cholesterol derivative that builds up in blood vessels; and Rubedo Life Sciences reported promising early results from a topical senolytic trial for skin inflammation. The piece also points out the gaps: combination therapy research is nearly nonexistent, the lab-to-approval journey still averages 15 years, and plenty of promising directions remain unfunded. Note this is an editorial narrative review, not a systematic literature survey.
 
-Protein circular permutation means rearranging where a protein chain's ends connect while keeping its function intact — a specific and technically demanding protein engineering task. [This paper](https://papers.cool/arxiv/2612.48402) benchmarked specialized models like AlphaFold 3 and ESMFold2 against 21 general-purpose model configurations from the Claude, GPT, and Gemini families across 9 proteins and 527 experimentally verified sites. GPT-6.3-astra ranked first in the combined scoring across four evaluation metrics, beating all specialized predictors. The results come from a preprint pending peer review, and they apply only to this specific protein design task — don't read this as general models winning at all biology problems. 🤖
+### 5. 🫐 Dietary Polyphenols for Alzheimer's? Human Trials Still Say "We Don't Know"
 
-### 5. CellCodex Predicts Drug and Gene Perturbation Effects on Cell Gene Expression — No Training Required
+A review published in *Phytotherapy Research* examines whether dietary polyphenols — flavonoids being a big subgroup, abundant in berries, tea, and cocoa — could influence Alzheimer's disease. As [reported by News-Medical](https://www.news-medical.net/news/20261231/Eating-more-flavonoid-rich-foods-may-lower-dementia-risk-but-can-they-help-treat-Alzheimere28099s.aspx), lab results look fairly positive, but human clinical trials have yet to show consistent cognitive benefits. The main obstacles: polyphenols absorb poorly in the digestive tract and struggle to cross the blood-brain barrier to reach brain tissue. For now, the honest takeaway is that eating more flavonoid-rich foods correlates with lower dementia risk — that's an association, not evidence it can treat Alzheimer's that has already developed.
 
-Predicting how a drug or gene knockout will shift the activity of thousands of genes in a cell (the transcriptome) is a core challenge for virtual cell models. [This preprint](https://papers.cool/arxiv/2612.48313) introduces the CellCodex framework, which uses a frozen GPT-6.3-Astra model with no task-specific fine-tuning, instead querying pre-compiled experimental databases and reference manuals to infer gene expression direction. Across 960 held-out perturbation tests (560 gene knockdowns and 400 drug treatments), the F1 score for gene direction prediction improved roughly 2.5x over direct prompting, and drug direction prediction improved roughly 17.6x. These are preprint results, all testing was done on cell lines, and the gap to real human physiology is substantial. 🧪
+[![Source image: Eating more flavonoid-rich foods may lower dementia risk, but can they help treat Alzheimer's?](https://www.news-medical.net/images/news/ImageForNews_855413_17987618142424579.jpg)](https://www.news-medical.net/news/20261231/Eating-more-flavonoid-rich-foods-may-lower-dementia-risk-but-can-they-help-treat-Alzheimere28099s.aspx)
 
-### 6. PRISM, an AI-Assisted Brain Age Estimation Framework, Uses Graph Neural Networks to Pinpoint Alzheimer's-Related Brain Regions
+### 6. 👁️ Healthy Habits Linked to Lower Risk of Four Eye Diseases — Mostly
 
-Brain age estimation uses MRI images to infer the brain's "biological age," with the gap from chronological age serving as a reference for neurological health. [This paper](https://papers.cool/arxiv/2612.47923) introduces the PRISM framework, which progressively prunes the brain's regional connectivity graph (retaining only 26.88% of original nodes and 4.74% of edges) to achieve 92.78% classification accuracy between healthy controls and Alzheimer's patients on the ADNI and OASIS datasets, with roughly 80% accuracy for mild cognitive impairment. The retained core brain regions show meaningful overlap with known Alzheimer's atrophy patterns. This is a preprint, classification performance hasn't been validated in an independent clinical cohort, and brain age gap is an estimated indicator — it can't directly assess individual disease risk. 🧠
+An observational study drawing on UK Biobank data from 98,658 adults found that healthier lifestyles correlate with lower risk of cataracts, age-related macular degeneration, and diabetic retinopathy — but show no meaningful link to glaucoma. As [reported by News-Medical](https://www.news-medical.net/news/20261231/Healthier-habits-linked-to-lower-risk-of-three-eye-diseases-with-one-surprising-exception.aspx), the study also found that differences in biological age (an estimate of how aged your body actually is based on health metrics, as opposed to your birthday count) explain roughly 37% of those associations. Caveats worth flagging: this is a preprint that hasn't been peer-reviewed, and observational research shows correlation only — it can't prove that changing your habits directly lowers eye disease risk.
 
-### 7. Aging Rewires Macrophage Function and Worsens Sepsis Outcomes
+[![Source image: Healthier habits linked to lower risk of three eye diseases, with one surprising exception](https://www.news-medical.net/images/news/ImageForNews_855412_17987598578805397.jpg)](https://www.news-medical.net/news/20261231/Healthier-habits-linked-to-lower-risk-of-three-eye-diseases-with-one-surprising-exception.aspx)
 
-Macrophages are the immune system's "sentinel cells," responsible for detecting and clearing pathogens. [This News-Medical report](https://www.news-medical.net/news/20261231/Aging-reshapes-macrophages-and-worsens-sepsis-outcomes.aspx) notes that with age, macrophage function undergoes structural changes that make elderly patients significantly more likely to experience organ failure — and higher mortality — when sepsis (a severe, whole-body inflammatory response to infection) strikes, compared to younger patients. This is media-level coverage; the specific mechanisms and experimental data require checking against the original research. ⚠️
+### 7. 🧬 AI Agent Predicts Cross-Omics Responses After Cytokine Perturbation
 
----
+CytoMemOmics, introduced in a [paper index/abstract](https://papers.cool/arxiv/2612.50396), is a virtual cell agent with a dual-memory setup that predicts how cells jointly respond at three layers — transcriptome, surface proteome, and secretome — after cytokine stimulation (cytokines being the signaling proteins immune cells release, which drive changes in gene expression and proteins). Its "mechanism memory" stores known signaling pathway knowledge, while its "experiment memory" retrieves historical experiment data, and the two work together to inform predictions. On the Parse10M dataset, CytoMemOmics hit a Pearson delta correlation of 0.862, beating every baseline it was compared against. This is a computational benchmark on public datasets, though — the biological accuracy of its predictions hasn't been independently validated in real cell experiments.
 
-## **⚡ Product & Feature Updates**
+### 8. 🧪 Rifit, an AI Protein-Ligand Binding Model, Nears AlphaFold 3 Success Rates
 
-### FidOpt: A Unified Benchmarking Platform for Biomedical Image Analysis
+Rifit, introduced in a [paper index/abstract](https://papers.cool/arxiv/2612.49822), is a generative model that predicts how small-molecule drugs bind to proteins. In drug discovery, figuring out where a drug molecule sits on a protein and how both sides change shape (aka "induced fit") is a crucial step. On the PoseBusters benchmark, Rifit landed within 2 angstroms of experimental structures for 53.6% of complexes, and its joint success rate of 71.7% stacks up against AlphaFold 3's 69.8% on the same subset. For the cancer target KRAS G12D, Rifit churned through nearly 2 million candidate drug molecules at a brisk 0.523 GPU-seconds per molecule on average. Keep in mind this is retrospective benchmarking — performance under test conditions doesn't translate directly to real-world drug development success rates.
 
-Biomedical image analysis has a long-standing problem: different papers each pick their own datasets and train/test splits, making results impossible to compare across studies. [This preprint](https://papers.cool/arxiv/2612.48856) introduces the FidOpt platform, which consolidates datasets, methods, and scoring rules in one place. It currently indexes 355 public datasets, 6,786 test cases, and 74 methods, supports AI agents to run evaluations automatically, and applies consistent scoring standards to all submissions. The platform's website is fidopt.io; licensing and long-term maintenance status still need checking, and actual performance results depend on what the platform publicly reports.
+### 9. 🗓️ Longevity Clinical Trials Worth Watching in 2027
 
----
-
-## **🧪 Frontier Research**
-
-### graFFa, a Universal Molecular Force Field, Learns Bonded and Non-Bonded Parameters Together
-
-A molecular force field is a set of mathematical formulas that simulate the forces between atoms — large-scale drug molecule simulations depend heavily on their accuracy. Traditional approaches typically use machine learning for bonded parameters and empirical methods for non-bonded ones; the mismatch limits transferability. [This preprint](https://papers.cool/arxiv/2612.47270) introduces graFFa, which starts from quantum mechanics reference data and learns both parameter types simultaneously, using physical regularization to resolve non-uniqueness. It produces reasonable results on the FreeSolv benchmark for hydration free energy, NMR backbone coupling constants for small peptides, and transferability tests on larger protein systems. This is a preprint, and applicability to industrial-scale molecular simulation still needs independent validation.
+Longevity.Technology's [roundup of trials to watch](https://longevity.technology/news/the-trials-to-watch-in-2027/) catalogs longevity-related clinical trials expected to read out in 2027, spanning memory, motor function, vision, hair, and more — though specific trial names and figures need checking against the original article. And remember: announced results don't mean an available therapy. From readout to regulatory approval to clinical access is still a long road.
 
 ---
 
-## **⌘ Top Open Source Projects**
+## ⚡ **Product & Feature Updates**
 
-### vidhya0304/NeuroAgeAI: MRI-Based Brain Age Estimation and Neurological Disease Screening Tool
+### 💎 Princeton Longevity Center Brings "Mini Makeover" Health Screening to Miami
 
-[NeuroAgeAI](https://github.com/vidhya0304/NeuroAgeAI) is a research-oriented open-source project that uses deep learning on MRI images for brain age estimation and neurological disease screening assistance. Brain age estimation infers a brain's biological age from imaging, and the gap from chronological age is commonly used as a reference metric in aging research. The repo homepage has a project description; the star count isn't listed, and the license and supported MRI data formats need checking in the README. Estimation results are statistical inferences and can't substitute for clinical diagnosis.
-
-### stevanjokic/rws-ppg-datasets-vascular: A Million-Record Real-World PPG Vascular Dataset
-
-[This repository](https://github.com/stevanjokic/rws-ppg-datasets-vascular) provides two large-scale photoplethysmography (PPG) datasets. PPG is a technique that captures changes in skin light reflection via camera to infer vascular state, commonly seen in mobile health apps. The data comes from over one million recordings in unconstrained real-world settings and is designed to advance research in vascular morphology classification and vascular biological age regression. The repo currently has 3 stars; license information needs verification. The dataset can estimate vascular biological age, but that's not the same as a validated predictor of individual disease risk.
+Princeton Longevity Center plans to open a new clinic on the 42nd floor of a Miami high-rise, offering round-the-clock comprehensive preventive health checkups for people who want to catch problems before symptoms show up. As [reported by Longevity.Technology](https://longevity.technology/news/miamis-newest-longevity-clinic-is-42-floors-up/), this kind of preventive screening is essentially self-pay consumer medicine: what's on offer is early screening, not disease treatment, and a commercial opening doesn't mean the screening programs have been validated for efficacy.
 
 ---
 
-## **❓ Related Questions**
+## 🔬 **Cutting-Edge Research**
 
-### Does Early Human Data from Cell Reprogramming Mean the Therapy Already Works?
+### 🌊 Microplastics and Biological Aging: The Evidence Review — Human Causality Still Unproven
 
-No. ER-100's Phase 1 data comes from just 3 patients with no control group. The primary goal is assessing safety and tolerability, and the visual field improvements are preliminary signals only. According to [Lifespan.io's review](https://lifespan.io/2026-rejuvenation-biotechnology-began-to-look-like-medicine/), this is the first time a partial reprogramming strategy has produced any human data at all — confirming efficacy still requires larger, controlled clinical trials. A Phase 1 safety signal is not a clinical efficacy result. 🔬
+A [review published in Frontiers in Public Health](https://doi.org/10.3389/fpubh.2026.1980684) (covered by [Fight Aging!](https://www.fightaging.org/archives/2026/12/reviewing-the-state-of-evidence-for-microplastic-exposure-to-be-harmful/)) pulls together the existing evidence on micro- and nanoplastics — plastic particles tiny enough to slip inside cells — and aging-related biological processes. In vitro cell experiments and animal studies show that high-dose micro- and nanoplastics can trigger oxidative stress, chronic inflammation, and cellular senescence. But human epidemiological data remains extremely thin, and lab concentrations often run far above what humans actually encounter, so there's no basis yet for a causal claim that chronic exposure accelerates aging in people.
+
+### 🧫 CellExam Maps Where Large Language Models Hit Their Limits on Five Single-Cell Analysis Tasks
+
+CellExam, introduced in a [paper index/abstract](https://papers.cool/arxiv/2612.49864), is a benchmark of 6,803 questions covering five common single-cell analysis tasks — cell annotation, cell-cell interaction, perturbation prediction, and more — built on 18 public human and mouse datasets. Testing revealed that the best-performing large language models beat random baselines across all tasks, yet simple linear models outperformed them on 9 of 13 subtasks. The models mostly answer from gene names rather than gene expression values, and they do noticeably worse on questions that require reading the cell's actual measured state. The dataset, evaluation code, and model answers are all publicly available — handy for researchers comparing where different models' life-science reasoning capabilities end.
+
+---
+
+## ⌘ **Top Open-Source Projects**
+
+### 📊 MHKhan50/longevity-clock-audit: An Independent Audit of What Biological Age Clocks Add to Mortality Prediction
+
+[This repository](https://github.com/MHKhan50/longevity-clock-audit) uses public data from NHANES (the US National Health and Nutrition Examination Survey) to audit a range of biological age clocks — algorithms that estimate how aged a body is from blood or epigenetic markers — and measure how much extra mortality-prediction information they contribute beyond plain chronological age. It's a solid fit for researchers or anyone curious about aging measurement methods who wants to see the actual predictive utility of different clocks rather than the hype numbers from papers. The repo shows 10 stars with recent activity on December 29, 2026; the license and runtime environment aren't specified in the description, so check those before diving in.
+
+### 📚 O957/awesome-lifespan-extension: A Navigation List for Lifespan Extension Research Resources
+
+[This repository](https://github.com/O957/awesome-lifespan-extension) curates an index of aging research resources — aging databases, research institutions, clinical trial registries, aging biomarkers, epigenetic clocks, relevant companies, and learning courses — making it a nice starting point for researchers or hobbyists new to the field to quickly find credible primary sources. The repo description doesn't state inclusion criteria, so you'll need to judge each resource's quality yourself; latest activity was January 1, 2027, and it currently sits at 1 star.
+
+---
+
+## ❓ **Related Questions**
+
+### 🕰️ My Biological Age Differs From My Actual Age — Does That Mean My Body Is Aging Faster or Slower?
+
+Not something you can read that directly. Biological age is a reference value estimated from health metrics, different algorithms can produce wildly different results, and a single measurement can swing with your recent condition. The [MHKhan50/longevity-clock-audit](https://github.com/MHKhan50/longevity-clock-audit) project exists precisely to test how much mortality-prediction info these clocks actually add beyond chronological age — conclusions still pending, but the very existence of the audit shows researchers are checking the clocks' real-world value themselves. A one-off gap doesn't mean your health has improved or your aging has accelerated, and no clock has been validated for guiding personal medication or intervention decisions.

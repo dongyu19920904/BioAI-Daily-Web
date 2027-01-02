@@ -4,23 +4,23 @@ type: page
 sidebar:
   exclude: true
 ---
-# Contact Aivora
+# Get in Touch with Aivora
 
-Thanks for visiting the Aivora AI Daily! We'd love to hear your thoughts and feedback.
+Thanks for checking out the Aivora AI Daily! We'd love to hear your thoughts and feedback.
 
-Got questions, partnership ideas, or need help with AI tool accounts? Reach out through any of the channels below.
+Aivora is happy to help with any questions, partnership ideas, or AI tool account support. Reach out to us through any of the channels below.
 
 ---
 
-## 📬 Contact Us
+## 📬 How to Reach Us
 
-### WeChat Customer Service
+### Customer Service WeChat
 
 **WeChat ID: aiwoola**
 
-Scan the QR code or search the ID to add our support team. Here's what we can help with:
-- 🛒 AI tool account purchase inquiries
-- 💡 Technical support for usage questions
+Scan the QR code or search for us to get:
+- 🛒 Purchase advice for AI tool accounts
+- 💡 Technical support for usage issues
 - 🤝 Business partnership discussions
 - 📰 Content submissions and suggestions
 
@@ -28,17 +28,17 @@ Scan the QR code or search the ID to add our support team. Here's what we can he
 
 **Email: [support@aivora.cn](mailto:support@aivora.cn)**
 
-Best for:
+Best suited for:
 - Detailed technical questions
-- Business partnership proposals
+- Business cooperation proposals
 - Bulk purchase inquiries
 
 ### Official Website
 
 **[https://aivora.cn](https://aivora.cn)**
 
-Head to our site to check out:
-- Latest account plan pricing
+Drop by the official site to learn about:
+- The latest account plans and pricing
 - Terms of service and guarantees
 - User guides
 
@@ -46,7 +46,7 @@ Head to our site to check out:
 
 ## ⏰ Service Hours
 
-- **Live support hours**: Daily, 9:00 AM – 11:00 PM (GMT+8)
-- **Email response time**: Within 24 hours
+- **WeChat support**: 9:00 AM – 11:00 PM (GMT+8), every day
+- **Email response time**: within 24 hours
 
-We're committed to getting back to you fast and taking good care of every user! 💪
+Fast responses and genuine care for every user, that's our promise! 💪
