@@ -1,9 +1,9 @@
 ---
 linkTitle: AI生命延续学日报
-title: 'AI生命延续学日报 2027/1/1'
+title: 'AI生命延续学日报 2027/1/2'
 breadcrumbs: false
-next: /2027-01/2027-01-01
-description: '2027-01-01 AI生命延续学日报：水母"逆向发育"分子机制首次在《Cell》发表；实验室培育胰岛细胞移植获 FDA 临床试验许可；AI 科学实验代理跨虚拟与真实实验室的首次系统评测。聚焦来源、证据阶段和实际应用距离。'
+next: /2027-01/2027-01-02
+description: '2027-01-02 AI生命延续学日报：肾脏衰老细胞与炎症免疫细胞互相推动形成恶性循环，靶向其中一方可打断这个过程；蠕虫实验：大脑对低氧的应激反应通过神经回路影响全身衰老速度；中年避开高血压、糖尿病和吸烟，无痴呆生存期可多近 13 年。聚焦来源、证据阶段和实际应用距离。'
 cascade:
   type: docs
 ---
@@ -11,93 +11,75 @@ cascade:
 ## **今日摘要**
 
 ```
-水母在压力下退回幼体的逆向发育机制首次被系统解析，成果登上《Cell》。
-基因编辑胰岛细胞移植疗法获准进入临床试验，已有一例早期人体观察信号。
-该糖尿病疗法目前仅一例早期人体数据，单例不能证明疗效与安全。
+小鼠研究发现衰老细胞与炎症免疫细胞互相推动肾脏老化，靶向其中一方可打断这一循环。
+中年同时规避高血压、糖尿病和吸烟的人群，无痴呆生存期可延长近13年。
+肾脏研究结果仅来自动物模型，能否在人体中取得相同效果仍需临床试验验证。
 ```
 
-## **🔥 今日焦点 TOP 9**
+## **🔥 今日焦点 TOP 7**
 
-### 1. 水母"逆向发育"分子机制首次在《Cell》发表
+### 1. 肾脏衰老细胞与炎症免疫细胞互相推动形成恶性循环，靶向其中一方可打断这个过程
 
-据 [Lifespan.io 的报道](https://lifespan.io/investigating-how-jellyfish-rejuvenate-themselves/)，发表在《Cell》的研究系统解析了灯塔水母（*Turritopsis dohrnii*）如何在压力下从成体退回幼体阶段，研究者将这一过程命名为"逆向整体变形"（ROT）。研究发现，抑制 RAS/PI3K/AKT 信号通路（细胞内控制生长与存活的开关）可直接触发逆向发育；与此同时，与寿命调控相关的 FoxO 通路和 NFI 基因也在这一过程中显著激活，而这些基因在人类基因组中同样存在。研究还发现近亲物种 *Aurelia aurita* 存在类似但更低频的逆向发育，提示该机制有一定的进化保守性。目前这些发现来自水母，涉及的 RAS 通路抑制剂虽已用于癌症治疗，但能否在哺乳动物或人体中诱导类似的细胞重编程，还完全未知。
+据 [Lifespan.io 的报道](https://lifespan.io/reversing-a-feedback-loop-of-kidney-senescence/)，发表于《细胞报告》的研究揭示了肾脏衰老中一个"此前未被认识"的双向反馈：衰老细胞（不再分裂、改为释放促炎信号的细胞）会驱使巨噬细胞转向炎症状态，而这些炎症巨噬细胞反过来又会损伤肾细胞的 DNA、推动更多细胞进入衰老状态。研究在人类肾脏样本和小鼠模型中均观察到这一循环——老年小鼠肾脏中炎症型巨噬细胞显著多于修复型，给予清除衰老细胞的药物 navitoclax 后，两种巨噬细胞的比例发生逆转。另一组实验中，促使巨噬细胞转向修复状态的 CSF-1fc 蛋白也明显减少了小鼠肾脏纤维化，其关键执行者是巨噬细胞上的蛋白 MerTK。目前结果仍来自动物模型，能否在人体中取得相同效果还需要临床试验验证。
 
-![Medusa reverse development](https://lifespan.io/wp-content/uploads/2026/12/Medusa-reverse-development-e1798050783950.png)
-
-### 2. 实验室培育胰岛细胞移植获 FDA 临床试验许可
-
-据 [Longevity.Technology 的报道](https://longevity.technology/news/sana-moves-closer-to-an-insulin-free-future-for-diabetes/)，Sana Biotechnology 开发的基因编辑胰岛细胞移植疗法已获 FDA 批准进入临床试验。这类细胞经过基因编辑，目的是让免疫系统无法识别并攻击它们，从而让移植后的患者无需长期服用免疫抑制药物。目前已有一名 1 型糖尿病患者在移植后 14 个月内持续自产胰岛素且未用免疫抑制药，这是该疗法的早期个案信号。这仍是极早期人体数据，单例观察不能证明疗效，扩大规模的安全性和有效性需等待正式试验结果。
-
-[![来源配图：Sana moves closer to an insulin-free future for diabetes](https://longevity.technology/wp-content/uploads/2026/12/sana-moves-closer-to-an-insulin-free-future-for-diabetes-hero-1200x800-1-1024x683.png)](https://longevity.technology/news/sana-moves-closer-to-an-insulin-free-future-for-diabetes/)
-
-### 3. AI 科学实验代理跨虚拟与真实实验室的首次系统评测
-
-[论文索引/摘要](https://papers.cool/arxiv/2612.50691) 介绍了 Agent-Driven Lab（ADL）平台，让 AI 代理用同一套代码同时操控模拟仿真和真实物理仪器，目标是让代理能在虚拟环境调试方案后直接在真实实验室执行。研究用 6 个模型测试了涵盖生物、化学、材料等领域的 60 个任务，发现模型在有明确流程的任务中表现尚可，但在需要根据实验反馈迭代调整的任务上全部失败，5 项跨设备长流程任务得分均为零。用强化学习训练后，Qwen3.8-27B 在仿真任务中平均得分提升 35.9%，并在纳米孔测序操作中完成了从仿真到真实实验室的迁移。这是预印本阶段结果，真实实验室任务测试样本量非常有限。
-
-### 4. 2026 年衰老研究年度综述：哪些方向有实质进展
-
-Fight Aging! 发布了 [2026 年度回顾](https://www.fightaging.org/archives/2026/12/a-look-back-at-2026-progress-towards-the-treatment-of-aging-as-a-medical-condition/)，梳理了过去一年在衰老治疗领域的实质进展：Mitrix Bio 完成了首次人体线粒体移植一期研究；Life Biosciences 启动了首个部分重编程疗法的人体试验并发布初步结果；Cyclarity Therapeutics 报告了清除血管内有毒胆固醇衍生物 7-酮胆固醇的早期人体安全数据；Rubedo Life Sciences 在皮肤炎症的局部抗衰老细胞清除试验中报告了有希望的早期结果。文章同时指出，组合疗法研究几乎空白，从实验室到临床审批平均仍需 15 年，目前大量潜在方向缺乏资金。这是编辑视角的叙述性综述，不是系统性文献回顾。
-
-### 5. 膳食多酚能否治疗阿尔茨海默病？人体试验尚无定论
-
-据 [News-Medical 的报道](https://www.news-medical.net/news/20261231/Eating-more-flavonoid-rich-foods-may-lower-dementia-risk-but-can-they-help-treat-Alzheimere28099s.aspx)，发表在《Phytotherapy Research》的综述考察了饮食中的多酚类物质（黄酮类化合物是其中一大类，广泛存在于浆果、茶和可可中）对阿尔茨海默病的潜在影响。实验室研究结果较积极，但人体临床试验至今未能显示一致的认知改善效果，主要障碍是多酚在消化道吸收率低、难以穿越血脑屏障到达脑组织。目前只能说多吃富含黄酮食物与降低痴呆风险存在关联，不能得出它能治疗已发生的阿尔茨海默病的结论。
-
-[![来源配图：Eating more flavonoid-rich foods may lower dementia risk, but can they help treat Alzheimer’s?](https://www.news-medical.net/images/news/ImageForNews_855413_17987618142424579.jpg)](https://www.news-medical.net/news/20261231/Eating-more-flavonoid-rich-foods-may-lower-dementia-risk-but-can-they-help-treat-Alzheimere28099s.aspx)
-
-### 6. 健康生活习惯与四种眼病风险的关联研究
-
-据 [News-Medical 的报道](https://www.news-medical.net/news/20261231/Healthier-habits-linked-to-lower-risk-of-three-eye-diseases-with-one-surprising-exception.aspx)，一项使用英国生物银行 98,658 名成人数据的观察性研究发现，更健康的生活方式与白内障、老年性黄斑变性和糖尿病性视网膜病变的风险降低相关，而与青光眼无明显关联。研究还发现，生物年龄（用各项健康指标估算的身体实际老化程度，有别于实际出生年龄）上的差异，可解释上述关联中约 37% 的部分。这是预印本，尚未经过同行评审，且观察性研究只能说明相关性，不能证明改变习惯直接导致眼病风险下降。
-
-[![来源配图：Healthier habits linked to lower risk of three eye diseases, with one surprising exception](https://www.news-medical.net/images/news/ImageForNews_855412_17987598578805397.jpg)](https://www.news-medical.net/news/20261231/Healthier-habits-linked-to-lower-risk-of-three-eye-diseases-with-one-surprising-exception.aspx)
-
-### 7. AI 代理预测细胞因子扰动后的跨组学响应
-
-[论文索引/摘要](https://papers.cool/arxiv/2612.50396) 介绍了 CytoMemOmics，一个带有双重记忆模块的虚拟细胞代理，用于预测细胞因子（免疫细胞分泌的信号蛋白，影响基因表达和蛋白质变化）刺激后细胞在转录组、表面蛋白质组和分泌组三个层面的联合响应。其中"机制记忆"存储已知的信号通路知识，"实验记忆"检索历史实验数据，二者共同辅助预测。在 Parse10M 数据集上，CytoMemOmics 的 Pearson delta 相关系数达到 0.862，超过所有对比基线。这是基于公开数据集的计算评测，尚未在真实细胞实验中独立验证预测结果的生物学准确性。
-
-### 8. AI 蛋白质-配体结合预测模型 Rifit 成功率接近 AlphaFold 3
-
-[论文索引/摘要](https://papers.cool/arxiv/2612.49822) 介绍了 Rifit，一个预测小分子药物如何与蛋白质结合的生成模型。药物发现中，确定药物分子在蛋白质上的结合位置和双方的构象变化（即"诱导契合"）是关键步骤。Rifit 在 PoseBusters 基准测试中，53.6% 的复合物预测结果与实验结构的偏差在 2 埃以内，与 AlphaFold 3 在同一子集上的 69.8% 联合成功率相当（Rifit 为 71.7%）。针对癌症靶点 KRAS G12D，Rifit 以平均每个分子 0.523 GPU 秒的速度处理了近 200 万个候选药物分子。这是回顾性基准评测，实验条件下的表现不等同于真实药物开发中的成功率。
-
-### 9. 2027 年值得关注的长寿领域临床试验
-
-[Longevity.Technology 的报道](https://longevity.technology/news/the-trials-to-watch-in-2027/) 梳理了 2027 年预计将有结果公布的延寿相关临床试验，涉及记忆、运动功能、视力和毛发等多个方向，具体试验名称和数据有待原文核查。临床试验结果公布不等于疗法可用，从结果到监管审批再到临床可及仍有较长距离。
+![衰老细胞与巨噬细胞的反馈循环示意](https://lifespan.io/wp-content/uploads/2026/12/Senescence-and-macrophages.jpg)
 
 ---
 
-## **⚡ 产品与功能更新**
+### 2. 蠕虫实验：大脑对低氧的应激反应通过神经回路影响全身衰老速度
 
-### 微整形体检扩张至迈阿密：Princeton Longevity Center 落地豪华地标
-
-据 [Longevity.Technology 的报道](https://longevity.technology/news/miamis-newest-longevity-clinic-is-42-floors-up/)，Princeton Longevity Center 计划在迈阿密的一栋42层高楼开设新诊所，提供全天候预防性健康综合检查，面向希望在出现症状前发现问题的人群。这类预防性体检服务本质上是自费消费型医疗，提供的是早期筛查而非疾病治疗，商业开业不代表检查项目经过疗效验证。
+[Fight Aging! 报道](https://www.fightaging.org/archives/2027/01/the-hypoxia-response-slows-aging-in-nematodes-via-neural-mechanisms/)，一项以秀丽隐杆线虫（一种基因图谱完整、常用于衰老研究的微小蠕虫）为对象的研究，厘清了低氧应激延长寿命的神经回路。研究发现，激活低氧感应蛋白 HIF-1 后，关键信号只在特定的血清素神经元（ADF 神经元）中才足以延长寿命，而下游还需要另一类 GABA 神经元（RIS 神经元）接收并传递信号；脑中感知氧气和二氧化碳浓度的神经元也参与这条回路。这说明低氧带来的寿命好处，不是直接作用于全身细胞，而是从大脑发出的神经信号统一协调的。压力应激机制在动物中高度保守，但线虫结果能否推及哺乳动物目前尚不清楚。
 
 ---
 
-## **🧪 前沿研究**
+### 3. 中年避开高血压、糖尿病和吸烟，无痴呆生存期可多近 13 年
 
-### 微塑料与生物衰老关联的证据综述：人体因果关系仍未确立
+[Science Daily 报道](https://www.sciencedaily.com/releases/2026/12/261215075928.htm)，一项研究发现，中年阶段同时规避高血压、糖尿病和吸烟这三项风险因素的人群，与三项均具备者相比，在保持记忆和思维能力的状态下能多生活近 13 年。研究方向指向保护心血管健康作为延长认知健康寿命的策略。目前摘要层面的证据只说明了关联，具体研究设计、样本量和因果关系有待查阅原文核实。
 
-[发表在《Frontiers in Public Health》的综述](https://doi.org/10.3389/fpubh.2026.1980684)（经 [Fight Aging! 报道](https://www.fightaging.org/archives/2026/12/reviewing-the-state-of-evidence-for-microplastic-exposure-to-be-harmful/)）汇总了微纳塑料（直径极小、能穿透细胞的塑料颗粒）与衰老相关生物过程的现有证据。体外细胞实验和动物研究显示，高剂量微纳塑料可引发氧化应激、持续炎症和细胞衰老等变化；但目前人体流行病学数据极为有限，实验室所用浓度往往远高于人类实际暴露量，尚不能得出慢性暴露加速人体衰老的因果结论。
+[![来源配图：Avoiding these three risk factors could mean living 13 more years without dementia](https://www.sciencedaily.com/images/1920/fit-happy-senior-couple-city-park.webp)](https://www.sciencedaily.com/releases/2026/12/261215075928.htm)
 
-### CellExam：大语言模型在五类单细胞分析任务上的能力边界
+---
 
-[论文索引/摘要](https://papers.cool/arxiv/2612.49864) 介绍了 CellExam，一个包含 6,803 道问题的基准测试，覆盖细胞注释、细胞互作、扰动预测等五类常见单细胞分析任务，使用 18 个人类和小鼠公开数据集。测试发现，最优的大语言模型在所有任务中均优于随机基线，但在 13 个子任务中有 9 个被简单的线性模型超越；模型主要依据基因名称而非基因表达数值作答，在需要读取细胞实际测量状态才能回答的任务上表现明显更差。数据集、评测代码和各模型答案均已公开，适合研究者比较不同模型在生命科学推理上的能力边界。
+### 4. 运动后 Klotho 蛋白上升幅度与肌肉力量和最大做功能力相关
+
+[Fight Aging! 报道](https://www.fightaging.org/archives/2027/01/klotho-increase-after-exercise-correlates-with-some-measures-of-physical-fitness/)，一项纳入 20 名年轻人（平均 25 岁）和 19 名老年人（平均 69 岁）的研究显示，一次力竭运动测试后 30 分钟，血液中 Klotho 蛋白（一种与肾脏和大脑功能改善相关、随年龄下降的循环蛋白）中位数上升 8.3%，24 小时后回到基线。整体健身评分越高的人，运动后 Klotho 上升幅度越大；具体而言，上升幅度与最大做功能力（rs = 0.41）和握力（rs = 0.49）相关，但与最大摄氧量无关。校正性别后这些相关性减弱，男性整体反应更强。研究者明确指出，因果方向尚不清楚，需要更大样本研究确认，[论文全文](https://doi.org/10.14814/phy2.71261)可查看具体方法。
+
+---
+
+### 5. 巨核细胞的免疫功能被重新认识，或与衰老中的炎症和骨髓变化有关
+
+[Fight Aging! 的综述摘要](https://www.fightaging.org/archives/2027/01/diverse-roles-for-megakaryocytes-in-aging/)介绍了发表于《血液学》的一篇综述，指出巨核细胞（骨髓中产生血小板的细胞）的功能远不止生产血小板——它们还参与免疫应答、维持造血干细胞的生存环境，并能分泌细胞因子、具备抗原呈递能力。衰老和慢性炎症会驱使巨核细胞走向另一条分化路径，产生具有更强促炎和促凝特性的亚型。这是综述类文章，梳理的是现有研究而非新实验数据，[原文](https://doi.org/10.3324/haematol.2026.302085)可进一步了解各亚型的功能分工。
+
+---
+
+### 6. 蝾螈与小鼠共享部分肢体位置记忆基因，再生医学或能借此寻找突破口
+
+[GEN 的报道](https://www.genengnews.com/topics/translational-medicine/mice-share-some-genes-that-axolotls-use-to-regenerate-limbs/)，麻省理工学院 Whitehead 研究所发表于《自然通讯》的研究，对蝾螈（axolotl，一种能完整再生断肢的两栖动物）和小鼠肢体共绘制了近 30 万个细胞的基因活性空间地图。结果发现，两个物种在肢体对应区域激活的许多基因高度相似，尤其是成体结缔组织中编码"细胞位置信息"的基因——这些基因在发育完成后仍持续活跃，帮助细胞"记住"自己在肢体中的位置。差异主要体现在：蝾螈中部分指导拇指侧与小指侧区分的基因活性比小鼠强得多；研究还发现了一个蝾螈特有、在哺乳动物中已消失的基因 Proxima，功能尚未明确。这说明哺乳动物可能保留了部分再生所需的位置信息系统，但位置信息本身不足以让小鼠再生整条肢体，完整再生还需要更多机制共同作用。
+
+[![来源配图：Mice Share Some Genes That Axolotls Use to Regenerate Limbs](https://www.genengnews.com/wp-content/uploads/2026/12/WhiteHeadInst_AxolotlLimb-300x183.jpg)](https://www.genengnews.com/topics/translational-medicine/mice-share-some-genes-that-axolotls-use-to-regenerate-limbs/)
+
+---
+
+### 7. 夜间室外人工光照强度与脑衰老加速存在关联
+
+[Medical Xpress 报道](https://medicalxpress.com/news/2026-12-brighter-night-neighborhood-linked-faster.html)，研究显示居住地夜间室外人工光照（即城市夜间路灯、广告灯等造成的光污染）强度越高，与脑衰老加速之间存在关联。具体研究设计、样本量和测量方式来自短摘要，详细数据待查阅原文核实；现有证据只说明关联，不代表光照直接导致大脑老化。
 
 ---
 
 ## **⌘ 开源 TOP 项目**
 
-### MHKhan50/longevity-clock-audit：生物年龄时钟对死亡率预测贡献的独立审计
+### lucascamillomd/pyaging：GPU 加速的生物年龄时钟 Python 工具包
 
-[该仓库](https://github.com/MHKhan50/longevity-clock-audit) 基于美国 NHANES（全国健康和营养调查）公开数据，审计多种生物年龄时钟——即用血液或表观遗传学指标估算身体老化程度的算法——在预测死亡率时比单纯使用实际出生年龄能多贡献多少信息。适合研究人员或对衰老测量方法感兴趣的读者了解不同时钟的实际预测效用，而不只是看论文中的宣传数字。仓库显示 10 stars，最近活跃于 2026 年 12 月 29 日，许可证及运行环境未在描述中说明，使用前建议核查。
+[pyaging](https://github.com/lucascamillomd/pyaging) 是一个 Python 库，收录了多种"衰老时钟"算法——衰老时钟是一类通过分析血液或细胞中的生物标志物（如 DNA 甲基化模式）来估算生物年龄的模型，生物年龄与实际年龄的偏差常被用来衡量衰老速度。该工具包针对 GPU 进行了优化，适合需要在大批量样本上批量运行多种时钟的研究者。项目有 135 颗星，最近活跃于 2026 年 12 月下旬；许可证和具体支持的时钟列表可在仓库页面核查。
 
-### O957/awesome-lifespan-extension：延寿研究资源导航列表
+### dayoonkwon/BioAge：多算法生物年龄计算工具
 
-[该仓库](https://github.com/O957/awesome-lifespan-extension) 整理了衰老研究领域的资源索引，包括衰老数据库、研究机构、临床试验注册、衰老标志物、表观遗传时钟、相关公司和学习课程，适合刚进入这一领域的研究者或爱好者快速找到可信的一手信息入口。仓库描述未提供具体收录标准，各资源质量需自行判断；最近活跃于 2027 年 1 月 1 日，目前 1 star。
+[BioAge](https://github.com/dayoonkwon/BioAge) 实现了多种基于血液生物标志物的生物年龄计算算法，适合有编程能力的研究者对比不同算法在同一数据集上的估算结果。项目有 201 颗星，最近活跃于 2026 年 12 月底。生物年龄是估算指标，单次结果不直接等于个人疾病风险，具体算法细节和数据格式要求见仓库文档。
 
 ---
 
 ## **❓ 相关问题**
 
-### 生物年龄和实际年龄不同，能说明我的身体老得更快或更慢吗？
+### 清除衰老细胞的药物（senolytics）目前处于什么阶段，肾病患者能用吗？
 
-不能直接这样解读。生物年龄是用健康指标估算出来的参考值，不同算法得出的结果差异很大，单次测量也会随近期状态波动。[MHKhan50/longevity-clock-audit](https://github.com/MHKhan50/longevity-clock-audit) 的审计项目正是在测这些时钟到底比实际年龄多贡献多少死亡率预测信息——结论尚待查看，但这个问题本身说明研究者自己也在核查时钟的实际价值。单次差值不等于个人健康已经改善或加速衰老，目前没有任何时钟被证实可用于指导个人用药或干预决策。
+本期报道的 navitoclax 实验结果来自小鼠模型，[Lifespan.io 文章](https://lifespan.io/reversing-a-feedback-loop-of-kidney-senescence/)明确指出需要临床试验才能验证此类方案对人体是否有效。目前 senolytics 在人类中仍处于早期临床探索阶段，肾病患者不应自行使用此类药物。
